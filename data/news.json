@@ -1,9 +1,9 @@
 {
   "title": "ワクチン・予防接種ダッシュボード（試行版）",
   "description": "ワクチンの研究開発、予防接種政策、ワクチンコミュニケーションに関する最新情報をモニタリングするダッシュボード。",
-  "generated_at": "2026-11-30T02:39:06.661526+00:00",
-  "item_count": 15,
-  "archive_count": 677,
+  "generated_at": "2026-12-01T09:52:52.453957+00:00",
+  "item_count": 12,
+  "archive_count": 679,
   "days_back": 14,
   "plot_mode_default": "source",
   "feed_status": [
@@ -23,7 +23,7 @@
       "name": "CDC Newsroom",
       "url": "https://tools.cdc.gov/api/v2/resources/media/316422.rss",
       "status": "ok",
-      "seen": 9,
+      "seen": 8,
       "kept": 0
     },
     {
@@ -44,7 +44,7 @@
       "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/biologics/rss.xml",
       "status": "ok",
       "seen": 20,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "EMA News",
@@ -82,36 +82,36 @@
       "name": "PAHO News",
       "url": "https://www.paho.org/en/rss.xml",
       "status": "ok",
-      "seen": 7,
+      "seen": 8,
       "kept": 2
     },
     {
       "name": "The Lancet series",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Athelancet.com%20(trial%20OR%20policy%20OR%20effectiveness%20OR%20safety)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 2,
-      "kept": 1
+      "seen": 0,
+      "kept": 0
     },
     {
       "name": "Lancet Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Athelancet.com%2Fjournals%2Flaninf&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 0,
+      "seen": 1,
       "kept": 0
     },
     {
       "name": "NEJM",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Anejm.org%20(trial%20OR%20effectiveness%20OR%20policy%20OR%20safety)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 1,
       "kept": 0
     },
     {
       "name": "BMJ",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abmj.com%20(policy%20OR%20trial%20OR%20effectiveness%20OR%20communication)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 3,
-      "kept": 1
+      "seen": 9,
+      "kept": 0
     },
     {
       "name": "Vaccine journal",
@@ -152,7 +152,7 @@
       "name": "Nature Immunology vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fni%20(immunogenicity%20OR%20antibody%20OR%20immune%20response%20OR%20trial)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -166,7 +166,7 @@
       "name": "Science vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ascience.org%2Fdoi%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20immunogenicity%20OR%20antibody)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -208,7 +208,7 @@
       "name": "JAMA Internal Medicine vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjamainternalmedicine%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -229,92 +229,92 @@
       "name": "medRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Amedrxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 7,
       "kept": 1
     },
     {
       "name": "bioRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abiorxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 9,
       "kept": 0
     },
     {
       "name": "CIDRAP Vaccines & Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization%20OR%20vaccination)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20confidence%20OR%20communication)%20site%3Acidrap.umn.edu&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 16,
+      "seen": 15,
       "kept": 0
     },
     {
       "name": "Reuters Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 38,
+      "seen": 55,
       "kept": 1
     },
     {
       "name": "AP Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aapnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 12,
+      "seen": 11,
       "kept": 0
     },
     {
       "name": "BBC Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Abbc.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 33,
+      "seen": 64,
       "kept": 0
     },
     {
       "name": "Financial Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aft.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 8,
+      "seen": 7,
       "kept": 0
     },
     {
       "name": "STAT Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Astatnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 4,
+      "seen": 7,
       "kept": 0
     },
     {
       "name": "Nature News Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anature.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 11,
+      "seen": 20,
       "kept": 1
     },
     {
       "name": "Science Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Ascience.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 4,
       "kept": 0
     },
     {
       "name": "New York Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anytimes.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 14,
+      "seen": 9,
       "kept": 0
     },
     {
       "name": "Guardian Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Atheguardian.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 13,
-      "kept": 0
+      "seen": 19,
+      "kept": 1
     },
     {
       "name": "Washington Post Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Awashingtonpost.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 5,
-      "kept": 1
+      "seen": 16,
+      "kept": 0
     },
     {
       "name": "NHK ワクチン / 予防接種",
@@ -327,7 +327,7 @@
       "name": "日経 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Anikkei.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 8,
+      "seen": 12,
       "kept": 0
     },
     {
@@ -341,21 +341,21 @@
       "name": "読売新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Ayomiuri.co.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 21,
+      "seen": 22,
       "kept": 0
     },
     {
       "name": "毎日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Amainichi.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 19,
+      "seen": 16,
       "kept": 0
     },
     {
       "name": "JAMA Network vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 7,
+      "seen": 2,
       "kept": 0
     },
     {
@@ -370,13 +370,13 @@
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fcid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "seen": 1,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Journal of Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fjid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 1,
       "kept": 1
     },
     {
@@ -465,16 +465,146 @@
     }
   ],
   "weekly_ai_summary": {
-    "generated_at": "2026-11-30T02:39:06.661526+00:00",
+    "generated_at": "2026-12-01T09:52:52.453957+00:00",
     "period_days": 7,
-    "policy_count": 4,
-    "academic_count": 4,
+    "policy_count": 2,
+    "academic_count": 1,
     "status": "ok",
     "model": "gpt-4o-mini",
-    "policy_summary": "CPHIA 2026では、アフリカの健康システムの回復と国内投資の重要性が強調され、各国のリーダーが健康の主権を確保するための行動を呼びかけました。また、MHRAは次世代のイノベーションに向けた規制アプローチを示し、患者やイノベーションにとって有益な環境を整備しています。",
-    "academic_summary": "米国で生産された次世代黄熱病ワクチンの安全性と免疫原性に関する第1相試験の結果が報告されました。また、米国におけるロタウイルスワクチンの推奨変更の影響や、オーストラリアにおけるインフルエンザワクチンプログラムの拡大に関する数学的モデル研究も発表されています。"
+    "policy_summary": "アフリカ公衆衛生国際会議（CPHIA）では、スーダンの戦争影響を受けた医療システムの回復を優先し、国内資金調達の約束や地元製造への投資が決定されました。MHRAは、次世代の革新に向けた規制アプローチを示し、イノベーターとの早期の関与を強調しています。",
+    "academic_summary": "米国で生産された次世代生ワクチンの安全性と免疫原性を評価するための第1相臨床試験が実施されました。この試験は、観察者盲検法で行われ、用量範囲を調査しています。"
   },
   "items": [
+    {
+      "id": "30d6dd75a48d0c20",
+      "title": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
+      "summary": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
+      "summary_ai": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
+      "title_original": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
+      "summary_original": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
+      "summary_ai_original": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00alFSdDFGOENxWjBUTzhxYktmSmNpU1ZaQ3REMjA2TWNTUm1yOUp2Q2dRa2ItVUpXNDRBRDlZejRaNVB3Y1lDaGplcUJfck1RVV9OZTM3dFpxUTVNbVdN?oc=5",
+      "source": "Nature News Vaccines / Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 5,
+      "published_at": "2026-11-30T10:15:34+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united kingdom",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "Nature News"
+      },
+      "plot": {
+        "source": {
+          "key": "united kingdom",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "Nature News"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Nature News Vaccines / Immunization"
+      ]
+    },
+    {
+      "id": "9e1b8c4c4ae33c23",
+      "title": "More than 6 million UK adults would refuse vaccinations, study suggests - The Guardian",
+      "summary": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
+      "summary_ai": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
+      "title_original": "More than 6 million UK adults would refuse vaccinations, study suggests - The Guardian",
+      "summary_original": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
+      "summary_ai_original": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMGk5VnN6WXY1M0Z5eXFBc0w0bFByVzB3RmdrenBab08wUllJaS1ZTTkwU0VBa0stU1VSczNoazM0YzI3SWNtSk5nV0ZYWUlYLXRBb014aUJGdml2cUJEbUVtQlZ6ZEM3ejJTTjNQZDFud3BSTzQ2d3UzOG1SaGtmNjVneG4zbkZtZ3FmT2JUb0dVbjdTQl80bENhOHJOVDRPN0hOSEUzZkJkdlZmSVRn?oc=5",
+      "source": "Guardian Vaccines / Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 7,
+      "published_at": "2026-11-30T05:00:00+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "英国",
+      "source_location": {
+        "key": "united kingdom",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "The Guardian"
+      },
+      "plot": {
+        "source": {
+          "key": "united kingdom",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "The Guardian"
+        },
+        "target": {
+          "key": "uk",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "英国"
+        }
+      },
+      "location": {
+        "key": "uk",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "英国"
+      },
+      "region": "Europe",
+      "country": "英国",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Guardian Vaccines / Immunization"
+      ]
+    },
     {
       "id": "d1b4645d96400bb2",
       "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine - Reuters",
@@ -685,141 +815,6 @@
       ]
     },
     {
-      "id": "f2496b1a42635187",
-      "title": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S - Oxford Academic",
-      "summary": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
-      "summary_ai": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
-      "title_original": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S - Oxford Academic",
-      "summary_original": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
-      "summary_ai_original": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkxpeHNHN2Z5cUQ1eG1sU3JvTFZ1Z2lhWmVDT2lNYTk1M0J1ZXNvWUdxTzJvcEh6d0I0NHNrMFZvSXRTUDhnVGRpS3dKNzhpSHdSXzlHV0ZZWmlmNk1IMmhHN1RXcW5GTWZZMjRvTkxfTnU1SmNELW9PaG02LVhOYkdURHRoVWliLUdCTEFvRnMtVWJMNnc?oc=5",
-      "source": "Clinical Infectious Diseases",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 8,
-      "published_at": "2026-11-26T00:00:16+00:00",
-      "topics": [
-        "policy"
-      ],
-      "policy_tags": [
-        "recommendation"
-      ],
-      "vaccines": [
-        "rotavirus"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "Clinical Infectious Diseases"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "Clinical Infectious Diseases"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Clinical Infectious Diseases"
-      ]
-    },
-    {
-      "id": "2b00d39f389c26a6",
-      "title": "Impact of expanded influenza vaccination programs in children and adults in Australia: a mathematical modelling study - medRxiv",
-      "summary": "Impact of expanded influenza vaccination programs in children and adults in Australia: a mathematical modelling study medRxiv",
-      "summary_ai": "Impact of expanded influenza vaccination programs in children and adults in Australia: a mathematical modelling study medRxiv",
-      "title_original": "Impact of expanded influenza vaccination programs in children and adults in Australia: a mathematical modelling study - medRxiv",
-      "summary_original": "Impact of expanded influenza vaccination programs in children and adults in Australia: a mathematical modelling study medRxiv",
-      "summary_ai_original": "Impact of expanded influenza vaccination programs in children and adults in Australia: a mathematical modelling study medRxiv",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2eExudWNwbXJkTGNNZDRCMDkyOHZQRmVNejdrd2lTYTZHaWhncEJJY1dzeURJMlRUMERBNXljVGN6Szlpckd4NjZSYjBMamFBNC1IT3BPR084aGtOaEI2Y3QydjM1UUVPYVJweERWcw?oc=5",
-      "source": "medRxiv vaccines",
-      "source_type": "preprint",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-11-25T01:19:09+00:00",
-      "topics": [
-        "policy",
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "オーストラリア",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "medRxiv"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "medRxiv"
-        },
-        "target": {
-          "key": "australia",
-          "name_ja": "オーストラリア",
-          "lat": -35.2809,
-          "lng": 149.13,
-          "region": "Oceania",
-          "label": "オーストラリア"
-        }
-      },
-      "location": {
-        "key": "australia",
-        "name_ja": "オーストラリア",
-        "lat": -35.2809,
-        "lng": 149.13,
-        "region": "Oceania",
-        "label": "オーストラリア"
-      },
-      "region": "Oceania",
-      "country": "オーストラリア",
-      "lat": -35.2809,
-      "lng": 149.13,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "medRxiv vaccines"
-      ]
-    },
-    {
       "id": "a12afd2a4cf8d93a",
       "title": "MHRA sets out regulatory approach to next generation innovation",
       "summary": "A round-up of the agency's announcements during London Life Sciences Week 2026, including at the inaugural DIA-MHRA Global Summit.",
@@ -964,161 +959,25 @@
       ]
     },
     {
-      "id": "6f75a6c8a81e8d38",
-      "title": "The enlarging scope and globalization of vaccine hesitancy",
-      "summary": "The enlarging scope and globalization of vaccine hesitancy",
-      "summary_ai": "The enlarging scope and globalization of vaccine hesitancy",
-      "title_original": "The enlarging scope and globalization of vaccine hesitancy",
-      "summary_original": "The enlarging scope and globalization of vaccine hesitancy",
-      "summary_ai_original": "The enlarging scope and globalization of vaccine hesitancy",
+      "id": "ee61c320e40f7087",
+      "title": "The Impact on Clinicians of Recent Changes to the U.S. Immunization Schedule - medRxiv",
+      "summary": "The Impact on Clinicians of Recent Changes to the U.S. Immunization Schedule medRxiv",
+      "summary_ai": "The Impact on Clinicians of Recent Changes to the U.S. Immunization Schedule medRxiv",
+      "title_original": "The Impact on Clinicians of Recent Changes to the U.S. Immunization Schedule - medRxiv",
+      "summary_original": "The Impact on Clinicians of Recent Changes to the U.S. Immunization Schedule medRxiv",
+      "summary_ai_original": "The Impact on Clinicians of Recent Changes to the U.S. Immunization Schedule medRxiv",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUbzhnUjNzOHRLbzRqV0FPcDNtVklBdmRtblJCSkVLNTdQNHVyNjNkdnJnS1lrZEgxbzJvODgyRXhQMWw5dEZzSFFPMTcwMllUcmNyT3ZPOVBnMm1wVW5Z?oc=5",
-      "source": "Nature News Vaccines / Immunization",
-      "source_type": "media",
-      "source_tier": "Tier 2",
-      "source_priority": 5,
-      "published_at": "2026-11-23T21:11:03+00:00",
-      "topics": [
-        "communication"
-      ],
-      "policy_tags": [
-        "communication"
-      ],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united kingdom",
-        "name_ja": "英国",
-        "lat": 51.5074,
-        "lng": -0.1278,
-        "region": "Europe",
-        "label": "Nature News"
-      },
-      "plot": {
-        "source": {
-          "key": "united kingdom",
-          "name_ja": "英国",
-          "lat": 51.5074,
-          "lng": -0.1278,
-          "region": "Europe",
-          "label": "Nature News"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Nature News Vaccines / Immunization"
-      ]
-    },
-    {
-      "id": "5da4cc51c5fa53b9",
-      "title": "免疫介在性炎症疾患患者における SARS-CoV-2 mRNAワクチンの有効性に対する免疫抑制療法の影響 - BMJ Open",
-      "summary": "免疫介在性炎症疾患患者における SARS-CoV-2 mRNAワクチンの有効性に対する免疫抑制療法の影響 BMJ Open",
-      "summary_ai": "免疫介在性炎症疾患患者における SARS-CoV-2 mRNAワクチンの有効性に対する免疫抑制療法の影響 BMJ Open",
-      "title_original": "Impact of immunosuppressive therapy on SARS- CoV- 2 mRNA vaccine effectiveness in patients with immune- mediated inflammatory diseases - BMJ Open",
-      "summary_original": "Impact of immunosuppressive therapy on SARS- CoV- 2 mRNA vaccine effectiveness in patients with immune- mediated inflammatory diseases BMJ Open",
-      "summary_ai_original": "Impact of immunosuppressive therapy on SARS- CoV- 2 mRNA vaccine effectiveness in patients with immune- mediated inflammatory diseases BMJ Open",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sTDJzVkVyamtLenduMEtQcVR6SWFtYUEwZnNEbXZWUk44UGtRR1U3UEpWQjBVSFF1UEZ2NEdwTGZJNWpOZ1dKYXdfQVVicWpCMjVHZmFxcVJqUF83WFR6MTM1dlFWS2p0QWJaaTBR?oc=5",
-      "source": "BMJ",
-      "source_type": "academic",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kZGkyX05KZkNxdXNvNHV0VHNVZTkzRnBvTzdUZF9iczlYOGtpNGxJLVVUMjNhWnZGcmMxRUxGTGE0a2p2MHl2ZTRVZWZ5bXhJNkRTY210Tzc2enZRYm01UXFRMVA2S1k1aDJsMzRsUQ?oc=5",
+      "source": "medRxiv vaccines",
+      "source_type": "preprint",
       "source_tier": "Tier 3",
-      "source_priority": 8,
-      "published_at": "2026-11-23T13:40:32+00:00",
+      "source_priority": 7,
+      "published_at": "2026-11-24T01:57:04+00:00",
       "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [
-        "covid"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united kingdom",
-        "name_ja": "英国",
-        "lat": 51.5074,
-        "lng": -0.1278,
-        "region": "Europe",
-        "label": "BMJ / London"
-      },
-      "plot": {
-        "source": {
-          "key": "united kingdom",
-          "name_ja": "英国",
-          "lat": 51.5074,
-          "lng": -0.1278,
-          "region": "Europe",
-          "label": "BMJ / London"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "BMJ"
-      ]
-    },
-    {
-      "id": "558aa72821ab3b00",
-      "title": "ワクチンおよび関連生物由来製品諮問委員会の名簿",
-      "summary": "これはワクチンおよび関連生物由来製品諮問委員会の名簿です。",
-      "summary_ai": "空席専門知識: グローバルヘルス、遺伝学 任期: 2022/02/01 – 2030/01/30 臨床・医療研究政策部門ディレクター 所長室科学政策室 国立衛生研究所ベセスダ、メリーランド州 専門分野: 小児科、感染症 任期: 2025/02/01 - 2029/01/31 学科教授",
-      "title_original": "Roster of the Vaccines and Related Biological Products Advisory Committee",
-      "summary_original": "This is the Roster of the Vaccines and Related Biological Products Advisory Committee",
-      "summary_ai_original": "Vacant Expertise: Global Health, Genetics Term: 02/01/2022 – 01/30/2030 Director, Division of Clinical and Healthcare Research Policy Office of Science Policy, Office of the Director National Institutes of Health Bethesda, MD Expertise: Pediatrics, Infectious Diseases Term: 02/01/2025 - 01/31/2029 Professor, Department",
-      "article_text_original": "As part of the Food and Drug Administration's (FDA's) ongoing efforts to recruit qualified experts with minimal conflicts of interest who are interested in serving on FDA advisory committees, FDA is requesting nominations for members to serve on its advisory committees. Current Number of Vacancies: 9 Note, one or more vacancies may be in the nomination process or a final appointment may have been made. The names listed below are advisory committee members who have active appointments required to participate in committee meetings, including an unexpired appointment as a Special Government Employee where applicable. Vacant Expertise: Global Health, Genetics Term: 02/01/2022 – 01/30/2030 Director, Division of Clinical and Healthcare Research Policy Office of Science Policy, Office of the Director National Institutes of Health Bethesda, MD Expertise: Pediatrics, Infectious Diseases Term: 02/01/2025 - 01/31/2029 Professor, Department of International Health Director, Center for Immunization Research Johns Hopkins Bloomberg School of Public Health Baltimore, MD 21205 Expertise: Pediatrics, Infectious Diseases Term: 06/21/2019 - 01/31/2027 Clinical Professor Pediatrics - Infectious Diseases Stanford Medicine Children’s Health Stanford, CA 94305 Expertise: Industry Representative (Alternate) Scientific Assoc. Vice President, Global Regulatory Affairs and Clinical Safety, MRL, Vaccines and Infectious Diseases Merck & Co., Inc. North Wales, PA 19454 Expertise: Pediatrics, Vaccines Term: 02/01/2024 - 01/31/2028 Medical Officer Immunization Services Division National Center for Emerging and Zoonotic Infectious Diseases Centers for Disease Control and Prevention Atlanta, GA 30329 Expertise: Pediatrics, Infectious Diseases Term: 02/01/2025 - 01/31/2029 Associate Professor of Pediatrics, Infectious Diseases Molecular Virology and Microbiology Texas Children’s Hospital Baylor College of Medicine Houston, TX 77030 Expertise: Allergy & Immunology Term: 07/05/2024 - 1/31/2028 Chief, Asthma, Allergy, and Immunology Division School of Medicine University of Virginia Charlottesville, VA 22903 Expertise: Pediatrics, Infectious Diseases Term: 02/01/2025 - 01/31/2029 Dean and Professor Lyda Hill Deanship of the School of Public Health UT Southwestern Medical Center Dallas, TX 75225 LCDR Cicely C. Reese, PharmD Center for Biologics Evaluation & Research Food and Drug Administration Silver Spring, MD 20993 E-mail: CBERVRBPAC@fda.hhs.gov ** Consumer Representative *** Industry Representative ~ Alternate Industry Representative",
-      "link": "http://www.fda.gov/advisory-committees/vaccines-and-related-biological-products-advisory-committee/roster-vaccines-and-related-biological-products-advisory-committee",
-      "source": "FDA Vaccines / Biologics",
-      "source_type": "official",
-      "source_tier": "Tier 1",
-      "source_priority": 9,
-      "published_at": "2026-11-22T20:47:19+00:00",
-      "topics": [
-        "policy",
-        "research"
+        "policy"
       ],
       "policy_tags": [
-        "recommendation",
-        "safety"
+        "schedule"
       ],
       "vaccines": [],
       "variants": [],
@@ -1129,7 +988,7 @@
         "lat": 38.9072,
         "lng": -77.0369,
         "region": "North America",
-        "label": "FDA / Silver Spring"
+        "label": "medRxiv"
       },
       "plot": {
         "source": {
@@ -1138,7 +997,7 @@
           "lat": 38.9072,
           "lng": -77.0369,
           "region": "North America",
-          "label": "FDA / Silver Spring"
+          "label": "medRxiv"
         },
         "target": {
           "key": "unknown",
@@ -1163,7 +1022,74 @@
       "lng": 0.0,
       "duplicate_count": 1,
       "duplicate_sources": [
-        "FDA Vaccines / Biologics"
+        "medRxiv vaccines"
+      ]
+    },
+    {
+      "id": "48f3692c46d48a0c",
+      "title": "インフルエンザワクチンの免疫原性と有効性に対する予防接種前鎮痛薬の影響 - オックスフォード・アカデミック",
+      "summary": "インフルエンザワクチンの免疫原性と有効性に対する予防接種前鎮痛薬の影響 オックスフォード・アカデミック",
+      "summary_ai": "インフルエンザワクチンの免疫原性と有効性に対する予防接種前鎮痛薬の影響 オックスフォード・アカデミック",
+      "title_original": "The Effect of Prevaccination Analgesics on Influenza Vaccine Immunogenicity and Effectiveness - Oxford Academic",
+      "summary_original": "The Effect of Prevaccination Analgesics on Influenza Vaccine Immunogenicity and Effectiveness Oxford Academic",
+      "summary_ai_original": "The Effect of Prevaccination Analgesics on Influenza Vaccine Immunogenicity and Effectiveness Oxford Academic",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wbkFWbktSTjAwU0xkV05Sdi1tTmFmRkJlblQ4YkNzV2VWLUg4b0JsbXZRLVEtWkVnaFpCWml6RHZhQXhUcldFZUk1NmRHcWdPbWhtdENhbjVXMDU2eFZUbFNvclpZT2s?oc=5",
+      "source": "Journal of Infectious Diseases",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 8,
+      "published_at": "2026-11-22T16:28:56+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "influenza"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "Journal of Infectious Diseases"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "Journal of Infectious Diseases"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Journal of Infectious Diseases"
       ]
     },
     {
@@ -1239,71 +1165,6 @@
       ]
     },
     {
-      "id": "ef87bc49e93362d6",
-      "title": "Birth Cohort Effects in Adults Associated With Influenza A(H1N1)pdm09 Vaccine Effectiveness - Oxford Academic",
-      "summary": "Birth Cohort Effects in Adults Associated With Influenza A(H1N1)pdm09 Vaccine Effectiveness Oxford Academic",
-      "summary_ai": "Birth Cohort Effects in Adults Associated With Influenza A(H1N1)pdm09 Vaccine Effectiveness Oxford Academic",
-      "title_original": "Birth Cohort Effects in Adults Associated With Influenza A(H1N1)pdm09 Vaccine Effectiveness - Oxford Academic",
-      "summary_original": "Birth Cohort Effects in Adults Associated With Influenza A(H1N1)pdm09 Vaccine Effectiveness Oxford Academic",
-      "summary_ai_original": "Birth Cohort Effects in Adults Associated With Influenza A(H1N1)pdm09 Vaccine Effectiveness Oxford Academic",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tWF9QSU1oRWg1OGpWdmhmeTh4VjNJUEVrYzhyNFdraFFzc2k0TlByR3hnUUNYTFNoWjNFNC0zQ3g3TGp1T0hlR3pWakttZ0QtV2NmRUVyQUYxN3JlRU1PWG41V2xlYVlENXJKdVFLbl84dw?oc=5",
-      "source": "Journal of Infectious Diseases",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 8,
-      "published_at": "2026-11-19T05:37:43+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "Journal of Infectious Diseases"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "Journal of Infectious Diseases"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Journal of Infectious Diseases"
-      ]
-    },
-    {
       "id": "c61a96ad921c97e4",
       "title": "Safety and immunogenicity of the LC16m8 vaccine against mpox during outbreak deployment in Colombia: a hybrid, multicentre, open-label, randomised controlled trial and observational cohort study",
       "summary": "Safety and immunogenicity of the LC16m8 vaccine against mpox during outbreak deployment in Colombia: a hybrid, multicentre, open-label, randomised controlled trial and observational cohort study",
@@ -1313,10 +1174,10 @@
       "summary_ai_original": "Safety and immunogenicity of the LC16m8 vaccine against mpox during outbreak deployment in Colombia: a hybrid, multicentre, open-label, randomised controlled trial and observational cohort study",
       "article_text_original": "",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSTF1Yi1VaHJGTEdydjlOREsxQmJUbUFMUGd5UFNHVWJ4b05DWXNtWWxpN0NnZGg4M1FEd0piSVYyQ3VkUGZoVjRtVGZiQTQ4Wjh0YVowb001VkE3eVJ2bFNYLVM1MUplRVhCY0p2cU8zazJRcmZBLVZSSFdjZjc0a3YySVg0dHRtLTc4SDlCWFVnSVR1?oc=5",
-      "source": "The Lancet series",
+      "source": "EBioMedicine vaccines",
       "source_type": "academic",
       "source_tier": "Tier 3",
-      "source_priority": 8,
+      "source_priority": 7,
       "published_at": "2026-11-18T08:00:00+00:00",
       "topics": [
         "research"
@@ -1336,7 +1197,7 @@
         "lat": 51.5074,
         "lng": -0.1278,
         "region": "Europe",
-        "label": "The Lancet / London"
+        "label": "EBioMedicine"
       },
       "plot": {
         "source": {
@@ -1345,7 +1206,7 @@
           "lat": 51.5074,
           "lng": -0.1278,
           "region": "Europe",
-          "label": "The Lancet / London"
+          "label": "EBioMedicine"
         },
         "target": {
           "key": "colombia",
@@ -1368,10 +1229,9 @@
       "country": "コロンビア",
       "lat": 4.711,
       "lng": -74.0721,
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicate_sources": [
-        "EBioMedicine vaccines",
-        "The Lancet series"
+        "EBioMedicine vaccines"
       ]
     },
     {
@@ -1444,71 +1304,6 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "PAHO News"
-      ]
-    },
-    {
-      "id": "41f6a24fde265af0",
-      "title": "Leukemia vaccine passes key trial, adding to breakthrough year for cancer drugs - The Washington Post",
-      "summary": "Leukemia vaccine passes key trial, adding to breakthrough year for cancer drugs The Washington Post",
-      "summary_ai": "Leukemia vaccine passes key trial, adding to breakthrough year for cancer drugs The Washington Post",
-      "title_original": "Leukemia vaccine passes key trial, adding to breakthrough year for cancer drugs - The Washington Post",
-      "summary_original": "Leukemia vaccine passes key trial, adding to breakthrough year for cancer drugs The Washington Post",
-      "summary_ai_original": "Leukemia vaccine passes key trial, adding to breakthrough year for cancer drugs The Washington Post",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX2g0R1N2YjdZbGhhdmduT1VCa2RmZ0pScWhETjVaYTRUOUszXzRuYnM3SldxSWVuX0VnVG56TW5MVDdWM3ZQUEVDb3RKazJHVFBMYjMzWnhFdXFHRm5hSWpvRDdBYmF2aEhjNFNnZ2t2NjFsSk5RbnVYVEFldEg4RURQRDJpbnd5OVUteklQUGdaQi0tNEkzWV9vMzJoQ2hUQzY3SUJ6Qm9EcFkxdjZueW93a1ZzWndRUHBTNkJn?oc=5",
-      "source": "Washington Post Vaccines / Immunization",
-      "source_type": "media",
-      "source_tier": "Tier 2",
-      "source_priority": 7,
-      "published_at": "2026-11-17T08:00:00+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "Washington Post"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "Washington Post"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Washington Post Vaccines / Immunization"
       ]
     }
   ]
