@@ -1,9 +1,9 @@
 {
   "title": "ワクチン・予防接種ダッシュボード（試行版）",
   "description": "ワクチンの研究開発、予防接種政策、ワクチンコミュニケーションに関する最新情報をモニタリングするダッシュボード。",
-  "generated_at": "2026-12-02T16:44:02.771372+00:00",
-  "item_count": 13,
-  "archive_count": 683,
+  "generated_at": "2026-12-03T20:58:00.248490+00:00",
+  "item_count": 17,
+  "archive_count": 690,
   "days_back": 14,
   "plot_mode_default": "source",
   "feed_status": [
@@ -57,7 +57,7 @@
       "url": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency.atom",
       "status": "ok",
       "seen": 20,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Health Canada Recalls and Safety Alerts",
@@ -75,21 +75,21 @@
       "name": "Africa CDC News",
       "url": "https://africacdc.org/feed/",
       "status": "ok",
-      "seen": 7,
-      "kept": 2
+      "seen": 8,
+      "kept": 3
     },
     {
       "name": "PAHO News",
       "url": "https://www.paho.org/en/rss.xml",
       "status": "ok",
-      "seen": 8,
+      "seen": 7,
       "kept": 1
     },
     {
       "name": "The Lancet series",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Athelancet.com%20(trial%20OR%20policy%20OR%20effectiveness%20OR%20safety)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 0,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -103,15 +103,15 @@
       "name": "NEJM",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Anejm.org%20(trial%20OR%20effectiveness%20OR%20policy%20OR%20safety)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 2,
       "kept": 0
     },
     {
       "name": "BMJ",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abmj.com%20(policy%20OR%20trial%20OR%20effectiveness%20OR%20communication)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 10,
-      "kept": 0
+      "seen": 3,
+      "kept": 2
     },
     {
       "name": "Vaccine journal",
@@ -145,7 +145,7 @@
       "name": "Nature Microbiology vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fnmicrobiol%20(effectiveness%20OR%20safety%20OR%20immunogenicity%20OR%20variant%20OR%20pathogen)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -166,7 +166,7 @@
       "name": "Science vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ascience.org%2Fdoi%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20immunogenicity%20OR%20antibody)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -194,7 +194,7 @@
       "name": "JAMA vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjama%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 12,
+      "seen": 11,
       "kept": 1
     },
     {
@@ -208,7 +208,7 @@
       "name": "JAMA Internal Medicine vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjamainternalmedicine%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 0,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -229,42 +229,42 @@
       "name": "medRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Amedrxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
-      "kept": 0
+      "seen": 4,
+      "kept": 2
     },
     {
       "name": "bioRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abiorxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 6,
+      "seen": 5,
       "kept": 0
     },
     {
       "name": "CIDRAP Vaccines & Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization%20OR%20vaccination)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20confidence%20OR%20communication)%20site%3Acidrap.umn.edu&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 18,
+      "seen": 12,
       "kept": 1
     },
     {
       "name": "Reuters Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 35,
-      "kept": 1
+      "seen": 37,
+      "kept": 2
     },
     {
       "name": "AP Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aapnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 7,
+      "seen": 4,
       "kept": 0
     },
     {
       "name": "BBC Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Abbc.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 66,
+      "seen": 67,
       "kept": 0
     },
     {
@@ -278,43 +278,43 @@
       "name": "STAT Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Astatnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 4,
+      "seen": 10,
       "kept": 0
     },
     {
       "name": "Nature News Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anature.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 12,
-      "kept": 1
+      "seen": 27,
+      "kept": 0
     },
     {
       "name": "Science Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Ascience.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 5,
+      "seen": 7,
       "kept": 0
     },
     {
       "name": "New York Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anytimes.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 10,
+      "seen": 9,
       "kept": 0
     },
     {
       "name": "Guardian Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Atheguardian.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 12,
+      "seen": 17,
       "kept": 1
     },
     {
       "name": "Washington Post Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Awashingtonpost.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 23,
-      "kept": 0
+      "seen": 22,
+      "kept": 1
     },
     {
       "name": "NHK ワクチン / 予防接種",
@@ -327,7 +327,7 @@
       "name": "日経 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Anikkei.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 11,
+      "seen": 8,
       "kept": 0
     },
     {
@@ -341,22 +341,22 @@
       "name": "読売新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Ayomiuri.co.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 27,
+      "seen": 32,
       "kept": 1
     },
     {
       "name": "毎日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Amainichi.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 10,
+      "seen": 7,
       "kept": 0
     },
     {
       "name": "JAMA Network vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 8,
-      "kept": 3
+      "seen": 3,
+      "kept": 1
     },
     {
       "name": "JAMA Pediatrics vaccines",
@@ -369,7 +369,7 @@
       "name": "Clinical Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fcid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 2,
       "kept": 1
     },
     {
@@ -377,14 +377,14 @@
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fjid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "seen": 1,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Open Forum Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fofid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 0,
-      "kept": 0
+      "seen": 5,
+      "kept": 1
     },
     {
       "name": "Emerging Infectious Diseases",
@@ -397,14 +397,14 @@
       "name": "Pediatrics journal",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Apublications.aap.org%2Fpediatrics&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
       "name": "PLOS journals vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajournals.plos.org%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20uptake%20OR%20policy)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 5,
+      "seen": 4,
       "kept": 0
     },
     {
@@ -453,7 +453,7 @@
       "name": "Journal of Travel Medicine vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fjtm&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 0,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -465,38 +465,38 @@
     }
   ],
   "weekly_ai_summary": {
-    "generated_at": "2026-12-02T16:44:02.771372+00:00",
+    "generated_at": "2026-12-03T20:58:00.248490+00:00",
     "period_days": 7,
-    "policy_count": 2,
-    "academic_count": 3,
+    "policy_count": 3,
+    "academic_count": 5,
     "status": "ok",
     "model": "gpt-4o-mini",
-    "policy_summary": "北海道ではHPV予防接種が低迷しており、行政と医療の連携による啓発が急務とされています。アフリカではCPHIA 2026において、健康システムの回復や国内資金調達の強化が合意されました。",
-    "academic_summary": "DANFLU-2試験ではインフルエンザワクチンの投与量と心血管の結果に関する研究が行われています。また、HPVワクチンの接種開始年齢に関するクラスター無作為化試験が実施されました。"
+    "policy_summary": "ワクチンに対する信頼がパンデミックの低迷から回復しているが、共和党支持者の間では依然として低い。北海道ではHPV予防接種が低迷しており、行政と医療の連携による啓発が急務とされている。",
+    "academic_summary": "9歳から10歳でのHPVワクチン接種開始が11歳から12歳での接種と比較される臨床試験が行われた。アメリカとカナダにおける肺炎球菌ワクチンプログラムの人口効果の比較が、今後の免疫政策に関する考察を提供している。"
   },
   "items": [
     {
-      "id": "55636d2fb08c9b07",
-      "title": "DANFLU-2—A Nested Clinical Trial of Influenza Vaccine Dose and Cardiovascular Outcomes",
-      "summary": "DANFLU-2—A Nested Clinical Trial of Influenza Vaccine Dose and Cardiovascular Outcomes",
-      "summary_ai": "DANFLU-2—A Nested Clinical Trial of Influenza Vaccine Dose and Cardiovascular Outcomes",
-      "title_original": "DANFLU-2—A Nested Clinical Trial of Influenza Vaccine Dose and Cardiovascular Outcomes",
-      "summary_original": "DANFLU-2—A Nested Clinical Trial of Influenza Vaccine Dose and Cardiovascular Outcomes",
-      "summary_ai_original": "DANFLU-2—A Nested Clinical Trial of Influenza Vaccine Dose and Cardiovascular Outcomes",
+      "id": "436175149ddc4b52",
+      "title": "Vaccine confidence rebounds from pandemic low, but not among Republicans - The Washington Post",
+      "summary": "Vaccine confidence rebounds from pandemic low, but not among Republicans The Washington Post",
+      "summary_ai": "Vaccine confidence rebounds from pandemic low, but not among Republicans The Washington Post",
+      "title_original": "Vaccine confidence rebounds from pandemic low, but not among Republicans - The Washington Post",
+      "summary_original": "Vaccine confidence rebounds from pandemic low, but not among Republicans The Washington Post",
+      "summary_ai_original": "Vaccine confidence rebounds from pandemic low, but not among Republicans The Washington Post",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFpVVUx0bWZzM0tuUmtGSWxnVFlTcHJDaDJsbWY1eS14aHlINFpfWU10TTg4VmpsWEZNQnV5c3RmeENNOXJmd2FFdi1HQjJTSWM3elJEWjRYalFFak5hRWtPenBWWm52RUhzQkZoWlVjbG5XZWdQYWFKOEJDTkRoT0phN0k0ajFqYmIwbW9XeVlxUkNraDhHTjB1blptdGI2YkloemFoSS1MYngwSFNRa21CeVo2UEhFcjVjbDduSnRWWWM?oc=5",
-      "source": "JAMA Network vaccines",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 8,
-      "published_at": "2026-12-02T16:34:45+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDBkZ25uaTNscElPNmlOOHdaVHBmNHJJaGluQm95UHhpaVpyMDNCMTRBTENVSDNhdWZQWC1IaWJ5akY4TUx3dU9QU05BYmJ6bTV0ZTNGQk1LM0VmdXVLaGQwLWgtQkFZWWpMYkNIMUhwN2tsUmMteUhHal9Da29rdWNHM2FkanBTcW82d1ZMRTdMc3RlbFJ1Sm9FTTJVcngwSU1GcEF6LVZEMUV0MEFvd01senk?oc=5",
+      "source": "Washington Post Vaccines / Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 7,
+      "published_at": "2026-12-03T20:31:33+00:00",
       "topics": [
-        "research"
+        "communication"
       ],
-      "policy_tags": [],
-      "vaccines": [
-        "influenza"
+      "policy_tags": [
+        "communication"
       ],
+      "vaccines": [],
       "variants": [],
       "target_country": "不明",
       "source_location": {
@@ -505,7 +505,7 @@
         "lat": 38.9072,
         "lng": -77.0369,
         "region": "North America",
-        "label": "JAMA Network"
+        "label": "Washington Post"
       },
       "plot": {
         "source": {
@@ -514,7 +514,7 @@
           "lat": 38.9072,
           "lng": -77.0369,
           "region": "North America",
-          "label": "JAMA Network"
+          "label": "Washington Post"
         },
         "target": {
           "key": "unknown",
@@ -537,9 +537,74 @@
       "country": "不明",
       "lat": 20.0,
       "lng": 0.0,
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicate_sources": [
-        "JAMA Network vaccines"
+        "Washington Post Vaccines / Immunization"
+      ]
+    },
+    {
+      "id": "f4ce1aa119c801b3",
+      "title": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke - Reuters",
+      "summary": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke Reuters",
+      "summary_ai": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke Reuters",
+      "title_original": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke - Reuters",
+      "summary_original": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke Reuters",
+      "summary_ai_original": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke Reuters",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMnRKR3g1b0NKSmJwd2hhbUNiNjYySEd3cERiREMwWkRwQzF0RDBkSHlnSEllbzVKX05tWTY2ODFyOU4tWUpnamJZR2dmN1JCc2FIX0xmQnMwU1RXNUNRRTlYdU9kSjRGel81N290alRGalpEMUE3NHVmNWxJZThielowMDhBM01SM0VqZ2J4eExkYzdVZnNkcGxVZ2tLWXpEQ01NODBmTGR5enR4WWcySHdRRTFZOXdVLVdvcE9EVmY0SEg0Ul9uRzhiZzdibHRnRGlYYl9qdUdoalE?oc=5",
+      "source": "Reuters Vaccines / Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 7,
+      "published_at": "2026-12-03T14:49:44+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united kingdom",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "Reuters"
+      },
+      "plot": {
+        "source": {
+          "key": "united kingdom",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "Reuters"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Reuters Vaccines / Immunization"
       ]
     },
     {
@@ -608,6 +673,71 @@
       "duplicate_sources": [
         "JAMA Network vaccines",
         "JAMA vaccines"
+      ]
+    },
+    {
+      "id": "cea8e4c07978bc2c",
+      "title": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy - Oxford Academic",
+      "summary": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
+      "summary_ai": "Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
+      "title_original": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy - Oxford Academic",
+      "summary_original": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
+      "summary_ai_original": "Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2ZhNTNXNEpOSjZTUkhyeEoybEpUMTVVTVBnM0p2YS1QMEJXMWlvM2FzYkN6UEh4aXNybGFHTTRhcksyeHdja3RyX1JMM1BJYXc5S3BFdzRSZHVpUFF1amlGQUx1cHY0enZMYzhVU1pOTTJRTFpKX0NHV3ZWQWtqWEJNQks2c2pSTEh1Sw?oc=5",
+      "source": "Open Forum Infectious Diseases",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "topics": [
+        "policy"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "米国",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "Open Forum Infectious Diseases"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "Open Forum Infectious Diseases"
+        },
+        "target": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "米国"
+        }
+      },
+      "location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "米国"
+      },
+      "region": "North America",
+      "country": "米国",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Open Forum Infectious Diseases"
       ]
     },
     {
@@ -742,6 +872,140 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "読売新聞 ワクチン / 予防接種"
+      ]
+    },
+    {
+      "id": "dd2d5a10647537c9",
+      "title": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation - medRxiv",
+      "summary": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation medRxiv",
+      "summary_ai": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation medRxiv",
+      "title_original": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation - medRxiv",
+      "summary_original": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation medRxiv",
+      "summary_ai_original": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation medRxiv",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vbkx6ay1Fa1Vta09lZkQ2SjlUVTZiZzRRd0tTWFExV19idjltR1MwSG9UajFhYmE5V1h6YjN5QjhOTGc0SlE1dUN1QkpZckNVV3lXWFZ5ZXh1NjdwcEZpMVdQQ1FTUW8xcG5JZjBraw?oc=5",
+      "source": "medRxiv vaccines",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-11-30T05:48:06+00:00",
+      "topics": [
+        "communication"
+      ],
+      "policy_tags": [
+        "communication"
+      ],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "medRxiv"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "medRxiv"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "medRxiv vaccines"
+      ]
+    },
+    {
+      "id": "0e8baf521c422a37",
+      "title": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial - medRxiv",
+      "summary": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial medRxiv",
+      "summary_ai": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial medRxiv",
+      "title_original": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial - medRxiv",
+      "summary_original": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial medRxiv",
+      "summary_ai_original": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial medRxiv",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoSXlfbjlfUHp5RHJ4N2dBR1FrLVlrX0U2ZGpSdjdPZGlISVQyTzhiY1lPRHZqOUFwa05jNFExaHNxY1Z5RXJRVDJKVG5kNmF5Qjhnc3BjZG9ka3l4Y0Y0ZUs2ZTJCT1k2a1R6ZU9INA?oc=5",
+      "source": "medRxiv vaccines",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-11-30T05:48:06+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "malaria"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "medRxiv"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "medRxiv"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "medRxiv vaccines"
       ]
     },
     {
@@ -952,6 +1216,73 @@
       ]
     },
     {
+      "id": "529f05f2b2175539",
+      "title": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma - The Journal for ImmunoTherapy of Cancer",
+      "summary": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma The Journal for ImmunoTherapy of Cancer",
+      "summary_ai": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma The Journal for ImmunoTherapy of Cancer",
+      "title_original": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma - The Journal for ImmunoTherapy of Cancer",
+      "summary_original": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma The Journal for ImmunoTherapy of Cancer",
+      "summary_ai_original": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma The Journal for ImmunoTherapy of Cancer",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iTF9WRTNPcWk3akpXRFV1ZDFOLVRPLXpNbnFoUDhIZkt2N2lUTW5GT003TlZ3bkJiamNodVZUYWhMbklWUjVwNTUwQnp5anQ5cWM3SThrcw?oc=5",
+      "source": "BMJ",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 8,
+      "published_at": "2026-11-26T22:31:32+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "influenza"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united kingdom",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "BMJ / London"
+      },
+      "plot": {
+        "source": {
+          "key": "united kingdom",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "BMJ / London"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "BMJ"
+      ]
+    },
+    {
       "id": "8e9885df952fd40d",
       "title": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S - Oxford Academic",
       "summary": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
@@ -1018,79 +1349,6 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "Clinical Infectious Diseases"
-      ]
-    },
-    {
-      "id": "a12afd2a4cf8d93a",
-      "title": "MHRA sets out regulatory approach to next generation innovation",
-      "summary": "A round-up of the agency's announcements during London Life Sciences Week 2026, including at the inaugural DIA-MHRA Global Summit.",
-      "summary_ai": "Across London Life Sciences Week, we have shown how the MHRA is changing the way we work: engaging earlier with innovators, giving greater regulatory clarity and working with trusted international partners to tackle shared challenges. That is good for patients, good for innovation and good for the UK’s position as a gl",
-      "title_original": "MHRA sets out regulatory approach to next generation innovation",
-      "summary_original": "A round-up of the agency's announcements during London Life Sciences Week 2026, including at the inaugural DIA-MHRA Global Summit.",
-      "summary_ai_original": "Across London Life Sciences Week, we have shown how the MHRA is changing the way we work: engaging earlier with innovators, giving greater regulatory clarity and working with trusted international partners to tackle shared challenges. That is good for patients, good for innovation and good for the UK’s position as a gl",
-      "article_text_original": "MHRA sets out regulatory approach to next generation innovation A round-up of the agency's announcements during London Life Sciences Week 2026, including at the inaugural DIA-MHRA Global Summit. London Life Sciences Week is a collaborative effort, connecting over 5000 attendees at over 100 events across the capital. It is co-produced by London & Partners and the BioIndustry Association and supported by the Office for Life Sciences, Office for Investment and the Medicines and Healthcare products Regulatory Agency. Jefferies is the platinum sponsor. During London Life Sciences Week 2026, the Medicines and Healthcare products Regulatory Agency (MHRA) has announced a package of new initiatives. These are designed to give innovators earlier support, anticipate the scientific and regulatory challenges of emerging technologies, and strengthen the UK’s environment for developing new medicines and healthcare products. Many of the announcements were made at the inaugural DIA-MHRA Global Summit, held in London on 16 and 17 November. The MHRA and the Drug Information Association (DIA) hosted the summit jointly. It brought together international regulators, industry leaders, researchers, healthcare professionals and patient representatives to explore how global collaboration can support innovation and help it reach patients faster. Across women’s health, clinical research, AI, manufacturing, advanced therapeutics and rare disease, the week showed how better regulation means better evidence, clearer routes for innovators and greater potential for patient benefit. MHRA Chief Executive Lawrence Tallon said: “Science and technology are moving quickly, and regulation needs to anticipate what is coming rather than simply respond to it. Across London Life Sciences Week, we have shown how the MHRA is changing the way we work: engaging earlier with innovators, giving greater regulatory clarity and working with trusted international partners to tackle shared challenges. Our aim is simple: to maintain high standards of safety while creating the conditions in which promising new medicines and technologies can be developed, tested and reach patients sooner. That is good for patients, good for innovation and good for the UK’s position as a global life sciences leader.” Closing evidence gaps in women’s health On 16 November, the MHRA launched a new Women’s Health Programme. It aims to support innovation in women’s health and to improve understanding of how the risks and benefits of medicines and medical devices may differ for women. Women make up 51% of the population but have historically been underrepresented in clinical research. An MHRA analysis of all 4,616 UK clinical trial applications submitted between 2019 and 2023 found that pregnant women were represented in just 1.1% of trials, and breastfeeding women in 0.6%. The programme will bring together patients, researchers, healthcare professionals and industry to strengthen the available evidence, while maintaining the MHRA’s standards of safety, quality and effectiveness. It was shaped by patients, including through the MHRA’s Patient and Public Community and a focus group delivered by the Patients Association. Read more: MHRA launches new programme to tackle evidence gaps on women’s health The UK-Singapore Regulatory Innovation Corridor goes live The UK-Singapore Regulatory Innovation Corridor has entered its first live phase. The MHRA and Singapore’s Health Sciences Authority (HSA) are working together with Apriori Bio, a Flagship Pioneering company, on an AI-enabled approach to selecting influenza vaccine antigens. The aim is to better predict how influenza viruses will evolve and to inform vaccines that offer broader and longer-lasting protection. Earlier, coordinated engagement between two trusted regulators can help address scientific and regulatory questions about emerging technologies sooner. Each authority keeps its own responsibilities and standards. Experience from this initial phase will inform its future development, with a view to broaden participation from 2027. Modernising the regulation of gene therapies On 19 November, the government published its response to the consultation on the regulation of gene therapy medicinal products. The consultation was led jointly by the MHRA and the Department of Health in Northern Ireland. The response confirms plans to modernise the legal definition of gene therapy medicinal products so that certain synthetic gene therapies and novel genome-editing treatments can be regulated under the UK’s established advanced therapies framework. The proposals were supported by 83% of respondents. The changes will give developers greater certainty about how their medicines are classified and what regulatory requirements apply. The existing approval process and the standards for safety, quality and efficacy will not change, and medicines that are already licensed will not need to be reclassified. The changes are subject to international notification procedures and parliamentary approval. They will amend the Human Medicines Regulations 2012. MHRA Executive Director Operations, Julian Beach, said: “Scientific advances are opening up new possibilities for innovative gene therapies, and it is important that regulation keeps pace. By providing greater certainty for developers, we can help attract investment, strengthen the UK’s position as a leader in life sciences and support the development of potentially life-saving new treatments for patients.” Read more: Government backs modernisation of gene therapy definitions - GOV.UK AdvanceGxP: earlier support for advanced manufacturing On 18 November, Science, Innovation and Investment Minister Chris McDonald MP announced a new MHRA service, AdvanceGxP, in his closing speech at the summit. AdvanceGxP will give developers earlier practical support on how Good Practice standards apply to new manufacturing technologies. These include personalised treatments made at or near hospitals and clinics, manufacturing in space, and the use of AI, robotics and automation. The MHRA has secured funding from the Office for Life Sciences to recruit a specialist team and develop and test the service, which will initially focus on advanced manufacturing. The MHRA’s Chief Executive, Lawrence Tallon, said: “We want the UK to be a place where the next generation of innovative medicines can be developed and made. Giving developers practical support earlier can help solve problems before they cause delays, build confidence to invest and make it easier for promising new approaches to grow and scale here.” Read more: New MHRA service to support medicines innovation and strengthen UK manufacturing - GOV.UK A significant step forward for international regulatory collaboration : ACCESS The Access Consortium, which brings together the regulators of Australia, Canada, Singapore, Switzerland and the UK, has agreed to use a new Trusted Regulatory Space. This is a secure platform that will allow closer and more efficient work-sharing between the five authorities. At their meeting in London during the week, the Access Heads of Agencies also endorsed plans to strengthen work-sharing procedures for new active substances, building on growing collaboration and industry engagement in 2026. Work-sharing helps regulators to reduce duplication and address common challenges together. Each authority keeps its own responsibilities and standards and makes its own decisions on whether to authorise a medicine in its own country. The MHRA holds the Access Chair for 2026 and will hand it to Australia’s Therapeutic Goods Administration (TGA) in 2027. MHRA Chief Executive and Access Chair for 2026, Lawrence Tallon, said: “Access is moving from ambition into practical delivery. By reducing unnecessary duplication and increasing regulatory cooperation, we support faster access to safe and effective medicines for patients, as set out in our Growth Manifesto.”] Professor Tony Lawler, Head of the TGA and incoming Access Chair for 2027, said: “International collaboration between regulators is increasingly important as we respond to a rapidly evolving global medicines environment. I look forward to building on this strong foundation and continuing to strengthen practical cooperation across our five agencies.” International cooperation: Saudi Arabia The MHRA and the Saudi Food and Drug Authority (SFDA) have signed a Memorandum of Understanding (MoU) to strengthen their regulatory partnership. The MoU was signed at the DIA-MHRA Global Summit by MHRA Chief Executive Lawrence Tallon and His Excellency Prof Hisham Saad Aldjadhey, Chief Executive Officer of the SFDA. The MoU provides a framework for closer cooperation, including exchanging regulatory and scientific information and expertise, and technical capacity building. It covers medicines, biologics, medical devices, advanced therapies and other products within the two regulators’ remits. The two organisations have also identified an initial programme of work. This includes rare diseases, AI-enabled medical devices, pharmacopoeia and regulatory standards, and regulatory science. On rare diseases, the MHRA and SFDA intend to explore a joint white paper, which will consider how the UK’s and Saudi Arabia’s complementary strengths in areas including genomics, clinical research and healthcare data could support the development of therapies for conditions affecting small and dispersed patient populations. Working together helps regulators learn from one another, keep pace with fast-moving science and technology, and find ways to make regulation more efficient while maintaining robust standards. The MoU is a framework for cooperation and is not legally binding. Each authority keeps its own responsibilities and standards. What this means for innovators The MHRA is creating opportunities for earlier engagement and clearer regulatory support as new technologies emerge. Innovators developing eligible technologies can follow the progress of the programmes above and explore the relevant routes as they become available. By combining scientific expertise with international collaboration, the MHRA is working to anticipate what is coming and to help promising innovation translate into benefits for patients.",
-      "link": "https://www.gov.uk/government/news/mhra-sets-out-regulatory-approach-to-next-generation-innovation",
-      "source": "MHRA",
-      "source_type": "official",
-      "source_tier": "Tier 1",
-      "source_priority": 8,
-      "published_at": "2026-11-24T15:02:39+00:00",
-      "topics": [
-        "policy",
-        "research"
-      ],
-      "policy_tags": [
-        "approval",
-        "communication",
-        "financing",
-        "safety"
-      ],
-      "vaccines": [
-        "influenza"
-      ],
-      "variants": [],
-      "target_country": "シンガポール",
-      "source_location": {
-        "key": "united kingdom",
-        "name_ja": "英国",
-        "lat": 51.5074,
-        "lng": -0.1278,
-        "region": "Europe",
-        "label": "MHRA / London"
-      },
-      "plot": {
-        "source": {
-          "key": "united kingdom",
-          "name_ja": "英国",
-          "lat": 51.5074,
-          "lng": -0.1278,
-          "region": "Europe",
-          "label": "MHRA / London"
-        },
-        "target": {
-          "key": "singapore",
-          "name_ja": "シンガポール",
-          "lat": 1.3521,
-          "lng": 103.8198,
-          "region": "Asia",
-          "label": "シンガポール"
-        }
-      },
-      "location": {
-        "key": "singapore",
-        "name_ja": "シンガポール",
-        "lat": 1.3521,
-        "lng": 103.8198,
-        "region": "Asia",
-        "label": "シンガポール"
-      },
-      "region": "Asia",
-      "country": "シンガポール",
-      "lat": 1.3521,
-      "lng": 103.8198,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "MHRA"
       ]
     },
     {
@@ -1165,27 +1423,99 @@
       ]
     },
     {
-      "id": "6f75a6c8a81e8d38",
-      "title": "The enlarging scope and globalization of vaccine hesitancy",
-      "summary": "The enlarging scope and globalization of vaccine hesitancy",
-      "summary_ai": "The enlarging scope and globalization of vaccine hesitancy",
-      "title_original": "The enlarging scope and globalization of vaccine hesitancy",
-      "summary_original": "The enlarging scope and globalization of vaccine hesitancy",
-      "summary_ai_original": "The enlarging scope and globalization of vaccine hesitancy",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUbzhnUjNzOHRLbzRqV0FPcDNtVklBdmRtblJCSkVLNTdQNHVyNjNkdnJnS1lrZEgxbzJvODgyRXhQMWw5dEZzSFFPMTcwMllUcmNyT3ZPOVBnMm1wVW5Z?oc=5",
-      "source": "Nature News Vaccines / Immunization",
-      "source_type": "media",
-      "source_tier": "Tier 2",
-      "source_priority": 5,
-      "published_at": "2026-11-23T21:11:03+00:00",
+      "id": "b203032395d3e625",
+      "title": "Africa CDC Launches Health Law and Preparedness Consortium to Strengthen Preparedness and Response",
+      "summary": "New initiative connects legal expertise, research and public health practice to advance Africa’s health security and sovereignty. Addis Ababa, Ethiopia, 24 November 2026 – A newly established health law and preparedness consortium will support African countries in addressing legal, regulatory and institutional barriers to timely and effective responses to public health emergencies. Launched at the […] The post Africa CDC Launches Health Law and Preparedness Consortium to Strengthen Preparedness and Response appeared first on Africa CDC .",
+      "summary_ai": "Launched at the Fifth International Conference on Public Health in Africa (CPHIA 2026) at the Addis International Convention Centre by the Africa Centres for Disease Control and Prevention (Africa CDC), through its Division of Legal Affairs and Dispute Settlement, in collaboration with the Coalition for Epidemic Prepar",
+      "title_original": "Africa CDC Launches Health Law and Preparedness Consortium to Strengthen Preparedness and Response",
+      "summary_original": "New initiative connects legal expertise, research and public health practice to advance Africa’s health security and sovereignty. Addis Ababa, Ethiopia, 24 November 2026 – A newly established health law and preparedness consortium will support African countries in addressing legal, regulatory and institutional barriers to timely and effective responses to public health emergencies. Launched at the […] The post Africa CDC Launches Health Law and Preparedness Consortium to Strengthen Preparedness and Response appeared first on Africa CDC .",
+      "summary_ai_original": "Launched at the Fifth International Conference on Public Health in Africa (CPHIA 2026) at the Addis International Convention Centre by the Africa Centres for Disease Control and Prevention (Africa CDC), through its Division of Legal Affairs and Dispute Settlement, in collaboration with the Coalition for Epidemic Prepar",
+      "article_text_original": "New initiative connects legal expertise, research and public health practice to advance Africa’s health security and sovereignty. Addis Ababa, Ethiopia, 24 November 2026 – A newly established health law and preparedness consortium will support African countries in addressing legal, regulatory and institutional barriers to timely and effective responses to public health emergencies. Launched at the Fifth International Conference on Public Health in Africa (CPHIA 2026) at the Addis International Convention Centre by the Africa Centres for Disease Control and Prevention (Africa CDC), through its Division of Legal Affairs and Dispute Settlement, in collaboration with the Coalition for Epidemic Preparedness Innovations (CEPI), the Africa CDC Health Law and Preparedness Consortium brings together legal experts, academics, researchers, public health professionals and regional and international institutions. Investments in laboratories, vaccines, surveillance, health financing and the health workforce depend on enabling legal frameworks. The Consortium will support countries address legal barriers to timely decision-making, emergency funding, cross-border health data sharing, deployment of response personnel and access to vaccines, medicines and other lifesaving medical countermeasures. “Strong legal and institutional frameworks are fundamental to Africa’s health security and sovereignty. Our Member States must be equipped not only with the scientific and technical capacities to respond to public health threats, but also with the enabling legal frameworks that allow them to act swiftly, effectively and collectively,” said Dr Raji Tajudeen, Acting Deputy Director General of Africa CDC. Turning legal preparedness into action The Consortium will focus on three priority areas: - Legal preparedness assessments and reform: Supporting Member States to review existing laws, institutional mandates and regulatory arrangements, identify gaps and prioritise reforms. - Research, legal cooperation and implementation support: Drawing on academic evidence, comparative legal research and country experiences to develop practical legislative, policy and regulatory solutions. - Capacity building in health law and preparedness: Strengthening the skills of legal advisers, regulators, researchers, public health professionals and institutions to apply legal frameworks effectively. Monina Vierneza, General Counsel and Executive Director for Legal, Compliance, Risk and Assurance at CEPI, stressed the importance of delivering practical results for countries. “The establishment of this Consortium is only the beginning,” she said. “Its success should be measured not by the number of meetings we convene or reports we produce, but by whether its work helps countries solve real problems, strengthen their legal and institutional frameworks and respond more effectively when the next health threat emerges.” Connecting legal expertise to country needs The launch brought together Member State representatives, legal practitioners, academics, researchers, public health experts and development partners from all five regions of Africa, as well as North America and international organisations, reflecting common law, civil law and mixed legal traditions. Participating academic institutions included the University of Kinshasa (Democratic Republic of the Congo), the University of Global Health Equity (Rwanda), Addis Ababa University (Ethiopia), the University of Carthage (Tunisia), Makerere University (Uganda), the University of the Western Cape (South Africa) and the University of Ibadan (Nigeria). Representation from partner institutions, included the International Development Law Organization (IDLO), University of Singapore, the University of Ottawa and Toronto Metropolitan University (Canada), the Pan American Health Organization (PAHO), UNICEF, the United States Centers for Disease Control and Prevention (US CDC) and the O’Neill Institute for National and Global Health Law at Georgetown University (United States). Discussions covered right to health, health data governance and cross-border data sharing, artificial intelligence, intellectual property, technology transfer, equitable access to medicines and medical technologies, and legal preparedness in conflict-affected settings. Participants emphasised the importance of practical training, comparative legal research and stronger collaboration between legal and public health professionals to identify and address barriers before emergencies occur. Bethlehem Arega, Acting Head of Legal Affairs and Dispute Settlement at Africa CDC, cited Rwanda’s response to the 2024 Marburg virus disease outbreak as an example of how effective legal and regulatory arrangements can enable timely decisions during emergencies, including the authorisation of clinical trials. “Lawyers are usually called into the room when there is a dispute. We want to change that. We see law as an enabler of public health, and legal expertise must be part of preparedness before an emergency occurs, during the response and afterwards, when countries assess what worked, what failed and what must change” she said. She added that emergency powers must be exercised lawfully and proportionately, with appropriate safeguards to protect individual rights while advancing public health. Strengthening Africa’s voice in global health law Despite considerable legal expertise across African universities, research institutions, governments and regional bodies, opportunities for sustained collaboration and knowledge exchange remain limited. The Consortium seeks to establish a complementary and collaborative system of academic and institutional cooperation, built on joint research, knowledge sharing Health and institutional cooperation. It will strengthen African legal expertise, promote solutions adapted to national contexts, advance Member State ownership and amplify Africa’s voice in shaping regional and global health law and governance. We recognise that international academic and institutional partners have a critical role to play in shaping a shared agenda, facilitating the exchange of knowledge and expertise, and connecting African experiences with lessons and innovations from other regions. The Consortium therefore seeks to build bridges between institutions and bodies of knowledge in Africa and beyond, complementing existing efforts, and fostering a mutually reinforcing exchange of experience, expertise and solutions. The initiative builds on the work of Africa CDC’s Division of Legal Affairs and Dispute Settlement, which advises on institutional agreements, partnerships and governance, and supports Member States in strengthening their legal preparedness for public health emergencies, including addressing gaps in compliance with the International Health Regulations, in line with Article 3(c) of the Africa CDC Statute. Africa CDC will work with Member States and partners to develop the Consortium’s 2027–2029 roadmap, outlining collaborative research priorities and practical implementation arrangements. The first coordination meeting is planned for early 2027. Aligned with the CPHIA 2026 theme, “Africa’s Health Security and Sovereignty: Transformation from Health Dependency and Vulnerability to Ownership and Resilience,” the initiative reinforces Africa CDC’s commitment to ensuring that scientific, technical and operational preparedness is supported by effective legal and institutional frameworks. END About Africa CDC The Africa Centres for Disease Control and Prevention (Africa CDC) is the African Union’s autonomous public health agency. Established in 2016 and launched in 2017, it works with Member States to strengthen public health systems and improve disease prevention, preparedness and emergency response. Headquartered in Addis Ababa, it operates through five Regional Coordinating Centres. For more information, visit: http://www.africacdc.org and follow Africa CDC on LinkedIn, X, Facebook, and YouTube. Media enquiries: Directorate of Communications and Public Information, Africa CDC | Email: communications@africacdc.org",
+      "link": "https://africacdc.org/news-item/africa-cdc-launches-health-law-and-preparedness-consortium-to-strengthen-preparedness-and-response/",
+      "source": "Africa CDC News",
+      "source_type": "official",
+      "source_tier": "Tier 1",
+      "source_priority": 8,
+      "published_at": "2026-11-24T07:27:34+00:00",
       "topics": [
-        "communication"
+        "communication",
+        "policy",
+        "research"
       ],
       "policy_tags": [
-        "communication"
+        "approval",
+        "communication",
+        "financing",
+        "outbreak_response"
       ],
       "vaccines": [],
+      "variants": [],
+      "target_country": "シンガポール",
+      "source_location": {
+        "key": "ethiopia",
+        "name_ja": "エチオピア",
+        "lat": 8.9806,
+        "lng": 38.7578,
+        "region": "Africa",
+        "label": "Africa CDC / Addis Ababa"
+      },
+      "plot": {
+        "source": {
+          "key": "ethiopia",
+          "name_ja": "エチオピア",
+          "lat": 8.9806,
+          "lng": 38.7578,
+          "region": "Africa",
+          "label": "Africa CDC / Addis Ababa"
+        },
+        "target": {
+          "key": "singapore",
+          "name_ja": "シンガポール",
+          "lat": 1.3521,
+          "lng": 103.8198,
+          "region": "Asia",
+          "label": "シンガポール"
+        }
+      },
+      "location": {
+        "key": "singapore",
+        "name_ja": "シンガポール",
+        "lat": 1.3521,
+        "lng": 103.8198,
+        "region": "Asia",
+        "label": "シンガポール"
+      },
+      "region": "Asia",
+      "country": "シンガポール",
+      "lat": 1.3521,
+      "lng": 103.8198,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Africa CDC News"
+      ]
+    },
+    {
+      "id": "5da4cc51c5fa53b9",
+      "title": "免疫介在性炎症疾患患者における SARS-CoV-2 mRNAワクチンの有効性に対する免疫抑制療法の影響 - BMJ Open",
+      "summary": "免疫介在性炎症疾患患者における SARS-CoV-2 mRNAワクチンの有効性に対する免疫抑制療法の影響 BMJ Open",
+      "summary_ai": "免疫介在性炎症疾患患者における SARS-CoV-2 mRNAワクチンの有効性に対する免疫抑制療法の影響 BMJ Open",
+      "title_original": "Impact of immunosuppressive therapy on SARS- CoV- 2 mRNA vaccine effectiveness in patients with immune- mediated inflammatory diseases - BMJ Open",
+      "summary_original": "Impact of immunosuppressive therapy on SARS- CoV- 2 mRNA vaccine effectiveness in patients with immune- mediated inflammatory diseases BMJ Open",
+      "summary_ai_original": "Impact of immunosuppressive therapy on SARS- CoV- 2 mRNA vaccine effectiveness in patients with immune- mediated inflammatory diseases BMJ Open",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sTDJzVkVyamtLenduMEtQcVR6SWFtYUEwZnNEbXZWUk44UGtRR1U3UEpWQjBVSFF1UEZ2NEdwTGZJNWpOZ1dKYXdfQVVicWpCMjVHZmFxcVJqUF83WFR6MTM1dlFWS2p0QWJaaTBR?oc=5",
+      "source": "BMJ",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 8,
+      "published_at": "2026-11-23T13:46:48+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "covid"
+      ],
       "variants": [],
       "target_country": "不明",
       "source_location": {
@@ -1194,7 +1524,7 @@
         "lat": 51.5074,
         "lng": -0.1278,
         "region": "Europe",
-        "label": "Nature News"
+        "label": "BMJ / London"
       },
       "plot": {
         "source": {
@@ -1203,7 +1533,7 @@
           "lat": 51.5074,
           "lng": -0.1278,
           "region": "Europe",
-          "label": "Nature News"
+          "label": "BMJ / London"
         },
         "target": {
           "key": "unknown",
@@ -1228,74 +1558,7 @@
       "lng": 0.0,
       "duplicate_count": 1,
       "duplicate_sources": [
-        "Nature News Vaccines / Immunization"
-      ]
-    },
-    {
-      "id": "48f3692c46d48a0c",
-      "title": "インフルエンザワクチンの免疫原性と有効性に対する予防接種前鎮痛薬の影響 - オックスフォード・アカデミック",
-      "summary": "インフルエンザワクチンの免疫原性と有効性に対する予防接種前鎮痛薬の影響 オックスフォード・アカデミック",
-      "summary_ai": "インフルエンザワクチンの免疫原性と有効性に対する予防接種前鎮痛薬の影響 オックスフォード・アカデミック",
-      "title_original": "The Effect of Prevaccination Analgesics on Influenza Vaccine Immunogenicity and Effectiveness - Oxford Academic",
-      "summary_original": "The Effect of Prevaccination Analgesics on Influenza Vaccine Immunogenicity and Effectiveness Oxford Academic",
-      "summary_ai_original": "The Effect of Prevaccination Analgesics on Influenza Vaccine Immunogenicity and Effectiveness Oxford Academic",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wbkFWbktSTjAwU0xkV05Sdi1tTmFmRkJlblQ4YkNzV2VWLUg4b0JsbXZRLVEtWkVnaFpCWml6RHZhQXhUcldFZUk1NmRHcWdPbWhtdENhbjVXMDU2eFZUbFNvclpZT2s?oc=5",
-      "source": "Journal of Infectious Diseases",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 8,
-      "published_at": "2026-11-22T16:28:56+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [
-        "influenza"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "Journal of Infectious Diseases"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "Journal of Infectious Diseases"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Journal of Infectious Diseases"
+        "BMJ"
       ]
     },
     {
