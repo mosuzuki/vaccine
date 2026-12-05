@@ -1,9 +1,9 @@
 {
   "title": "ワクチン・予防接種ダッシュボード（試行版）",
   "description": "ワクチンの研究開発、予防接種政策、ワクチンコミュニケーションに関する最新情報をモニタリングするダッシュボード。",
-  "generated_at": "2026-12-04T10:36:49.333427+00:00",
-  "item_count": 22,
-  "archive_count": 691,
+  "generated_at": "2026-12-05T02:52:19.249369+00:00",
+  "item_count": 20,
+  "archive_count": 692,
   "days_back": 14,
   "plot_mode_default": "source",
   "feed_status": [
@@ -23,7 +23,7 @@
       "name": "CDC Newsroom",
       "url": "https://tools.cdc.gov/api/v2/resources/media/316422.rss",
       "status": "ok",
-      "seen": 7,
+      "seen": 8,
       "kept": 0
     },
     {
@@ -82,14 +82,14 @@
       "name": "PAHO News",
       "url": "https://www.paho.org/en/rss.xml",
       "status": "ok",
-      "seen": 7,
-      "kept": 1
+      "seen": 8,
+      "kept": 0
     },
     {
       "name": "The Lancet series",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Athelancet.com%20(trial%20OR%20policy%20OR%20effectiveness%20OR%20safety)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -152,7 +152,7 @@
       "name": "Nature Immunology vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fni%20(immunogenicity%20OR%20antibody%20OR%20immune%20response%20OR%20trial)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -194,8 +194,8 @@
       "name": "JAMA vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjama%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 11,
-      "kept": 1
+      "seen": 4,
+      "kept": 3
     },
     {
       "name": "JAMA Network Open vaccines",
@@ -222,98 +222,98 @@
       "name": "Human Vaccines & Immunotherapeutics",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Atandfonline.com%20%22Human%20Vaccines%20%26%20Immunotherapeutics%22&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
       "name": "medRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Amedrxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 6,
-      "kept": 2
+      "seen": 3,
+      "kept": 0
     },
     {
       "name": "bioRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abiorxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 5,
       "kept": 0
     },
     {
       "name": "CIDRAP Vaccines & Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization%20OR%20vaccination)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20confidence%20OR%20communication)%20site%3Acidrap.umn.edu&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 22,
+      "seen": 16,
       "kept": 1
     },
     {
       "name": "Reuters Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 29,
+      "seen": 28,
       "kept": 2
     },
     {
       "name": "AP Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aapnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 4,
+      "seen": 100,
       "kept": 0
     },
     {
       "name": "BBC Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Abbc.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 62,
+      "seen": 54,
       "kept": 0
     },
     {
       "name": "Financial Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aft.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 5,
+      "seen": 1,
       "kept": 0
     },
     {
       "name": "STAT Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Astatnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 19,
+      "seen": 21,
       "kept": 0
     },
     {
       "name": "Nature News Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anature.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 12,
+      "seen": 11,
       "kept": 1
     },
     {
       "name": "Science Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Ascience.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 5,
+      "seen": 4,
       "kept": 0
     },
     {
       "name": "New York Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anytimes.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 4,
+      "seen": 7,
       "kept": 0
     },
     {
       "name": "Guardian Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Atheguardian.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 24,
+      "seen": 17,
       "kept": 2
     },
     {
       "name": "Washington Post Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Awashingtonpost.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 13,
+      "seen": 12,
       "kept": 1
     },
     {
@@ -327,36 +327,36 @@
       "name": "日経 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Anikkei.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 9,
+      "seen": 10,
       "kept": 0
     },
     {
       "name": "朝日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Aasahi.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 11,
+      "seen": 10,
       "kept": 0
     },
     {
       "name": "読売新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Ayomiuri.co.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 28,
+      "seen": 20,
       "kept": 1
     },
     {
       "name": "毎日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Amainichi.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 9,
+      "seen": 6,
       "kept": 0
     },
     {
       "name": "JAMA Network vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 15,
-      "kept": 1
+      "seen": 5,
+      "kept": 3
     },
     {
       "name": "JAMA Pediatrics vaccines",
@@ -369,7 +369,7 @@
       "name": "Clinical Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fcid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 2,
       "kept": 1
     },
     {
@@ -377,20 +377,20 @@
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fjid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "seen": 1,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Open Forum Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fofid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 5,
+      "seen": 1,
       "kept": 1
     },
     {
       "name": "Emerging Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Awwwnc.cdc.gov%2Feid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -404,7 +404,7 @@
       "name": "PLOS journals vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajournals.plos.org%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20uptake%20OR%20policy)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 6,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -465,16 +465,86 @@
     }
   ],
   "weekly_ai_summary": {
-    "generated_at": "2026-12-04T10:36:49.333427+00:00",
+    "generated_at": "2026-12-05T02:52:19.249369+00:00",
     "period_days": 7,
-    "policy_count": 3,
+    "policy_count": 2,
     "academic_count": 5,
     "status": "ok",
     "model": "gpt-4o-mini",
-    "policy_summary": "ワクチンへの信頼がパンデミックの低迷から回復しているが、共和党支持者の間では依然として低い。北海道ではHPV予防接種が低迷しており、行政と医療の連携による啓発が急務とされている。",
-    "academic_summary": "HPVワクチン接種の開始年齢に関する臨床試験が行われた。アメリカとカナダにおける肺炎球菌ワクチンプログラムの人口効果の比較が、今後の免疫政策に関する考察を提供している。"
+    "policy_summary": "ワクチンに対する信頼がパンデミックの低迷から回復しているが、共和党支持者の間では依然として低迷している。北海道ではHPV予防接種の接種率が低く、行政と医療の連携による啓発が急務である。",
+    "academic_summary": "米国の健康な乳児に対する髄膜球菌B型ワクチン（4CMenB）と13価肺炎球菌ワクチンの同時接種に関する安全性と免疫原性の研究が行われた。HPVワクチン接種の開始時期に関するクラスター無作為化臨床試験も実施されている。"
   },
   "items": [
+    {
+      "id": "3b3439fc86c014e8",
+      "title": "Safety and Immunogenicity of Meningococcal Serogroup B Vaccine (4CMenB) and 13-Valent Pneumococcal Vaccine Administered Concomitantly With Routine Infant Vaccines to Healthy United States Infants: A Randomized, Controlled Clinical Study - Oxford Academic",
+      "summary": "Safety and Immunogenicity of Meningococcal Serogroup B Vaccine (4CMenB) and 13-Valent Pneumococcal Vaccine Administered Concomitantly With Routine Infant Vaccines to Healthy United States Infants: A Randomized, Controlled Clinical Study Oxford Academic",
+      "summary_ai": "Safety and Immunogenicity of Meningococcal Serogroup B Vaccine (4CMenB) and 13-Valent Pneumococcal Vaccine Administered Concomitantly With Routine Infant Vaccines to Healthy United States Infants: A Randomized, Controlled Clinical Study Oxford Academic",
+      "title_original": "Safety and Immunogenicity of Meningococcal Serogroup B Vaccine (4CMenB) and 13-Valent Pneumococcal Vaccine Administered Concomitantly With Routine Infant Vaccines to Healthy United States Infants: A Randomized, Controlled Clinical Study - Oxford Academic",
+      "summary_original": "Safety and Immunogenicity of Meningococcal Serogroup B Vaccine (4CMenB) and 13-Valent Pneumococcal Vaccine Administered Concomitantly With Routine Infant Vaccines to Healthy United States Infants: A Randomized, Controlled Clinical Study Oxford Academic",
+      "summary_ai_original": "Safety and Immunogenicity of Meningococcal Serogroup B Vaccine (4CMenB) and 13-Valent Pneumococcal Vaccine Administered Concomitantly With Routine Infant Vaccines to Healthy United States Infants: A Randomized, Controlled Clinical Study Oxford Academic",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSzZwbllUc3N6aTVuZjd2V2ZRb3VqeHR1eURpZDYwbjNjTDctRjBITUxxcGVvbnN3azlLdWNYakNGNVpteWlfd29YSk1yT2NZMEJFZUxKSjFrMmNkVmZqdTE3RlFVcVhrU3NLQVNYdzNhY0xvY1FtdUtZeGZqc3gzT2xnbjk?oc=5",
+      "source": "Open Forum Infectious Diseases",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-04T11:05:23+00:00",
+      "topics": [
+        "policy",
+        "research"
+      ],
+      "policy_tags": [
+        "safety"
+      ],
+      "vaccines": [
+        "pneumococcal"
+      ],
+      "variants": [],
+      "target_country": "米国",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "Open Forum Infectious Diseases"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "Open Forum Infectious Diseases"
+        },
+        "target": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "米国"
+        }
+      },
+      "location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "米国"
+      },
+      "region": "North America",
+      "country": "米国",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Open Forum Infectious Diseases"
+      ]
+    },
     {
       "id": "cc24dde53ea7a718",
       "title": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds - The Guardian",
@@ -808,71 +878,6 @@
       ]
     },
     {
-      "id": "cea8e4c07978bc2c",
-      "title": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy - Oxford Academic",
-      "summary": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
-      "summary_ai": "Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
-      "title_original": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy - Oxford Academic",
-      "summary_original": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
-      "summary_ai_original": "Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2ZhNTNXNEpOSjZTUkhyeEoybEpUMTVVTVBnM0p2YS1QMEJXMWlvM2FzYkN6UEh4aXNybGFHTTRhcksyeHdja3RyX1JMM1BJYXc5S3BFdzRSZHVpUFF1amlGQUx1cHY0enZMYzhVU1pOTTJRTFpKX0NHV3ZWQWtqWEJNQks2c2pSTEh1Sw?oc=5",
-      "source": "Open Forum Infectious Diseases",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "topics": [
-        "policy"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "米国",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "Open Forum Infectious Diseases"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "Open Forum Infectious Diseases"
-        },
-        "target": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "米国"
-        }
-      },
-      "location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "米国"
-      },
-      "region": "North America",
-      "country": "米国",
-      "lat": 38.9072,
-      "lng": -77.0369,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Open Forum Infectious Diseases"
-      ]
-    },
-    {
       "id": "24c1617a8fb1b8fc",
       "title": "Under 25% of older adults seeking care for non-RSV respiratory illness got an RSV vaccine, study finds - CIDRAP",
       "summary": "Under 25% of older adults seeking care for non-RSV respiratory illness got an RSV vaccine, study finds CIDRAP",
@@ -1007,25 +1012,95 @@
       ]
     },
     {
-      "id": "dd2d5a10647537c9",
-      "title": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation - medRxiv",
-      "summary": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation medRxiv",
-      "summary_ai": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation medRxiv",
-      "title_original": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation - medRxiv",
-      "summary_original": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation medRxiv",
-      "summary_ai_original": "Implementation of the Bristol Community Approach to improve vaccine confidence - A realist evaluation medRxiv",
+      "id": "d733afb6b58771c9",
+      "title": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
+      "summary": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
+      "summary_ai": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
+      "title_original": "COVID-19 Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season",
+      "summary_original": "COVID-19 Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season",
+      "summary_ai_original": "COVID-19 Vaccine Effectiveness and Safety for the 2026-2027 Respiratory Season",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vbkx6ay1Fa1Vta09lZkQ2SjlUVTZiZzRRd0tTWFExV19idjltR1MwSG9UajFhYmE5V1h6YjN5QjhOTGc0SlE1dUN1QkpZckNVV3lXWFZ5ZXh1NjdwcEZpMVdQQ1FTUW8xcG5JZjBraw?oc=5",
-      "source": "medRxiv vaccines",
-      "source_type": "preprint",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1NoTzh3SlFmaFptODNfWnU4NV9fZnhyV3llcG1vQWh6MENqUDR2MHJwb1hmY19IQ2l1ZWZKWmpubHRSTjlwTUhnNkV3OGVwZEh4M2ZZQkxuZ09nRm1aQmNnZ2pfR1NiTy1ZMS1mT0dLZjFnSXhBcEg3RUFucjdCOWt2dk5uMHFNZl9IWWo1bjhBSmljWmJnVnZxUGZfdVlkemo0Z0Nhbw?oc=5",
+      "source": "JAMA vaccines",
+      "source_type": "academic",
       "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-11-30T05:48:06+00:00",
+      "source_priority": 9,
+      "published_at": "2026-12-01T16:10:05+00:00",
       "topics": [
-        "communication"
+        "research"
       ],
       "policy_tags": [
-        "communication"
+        "safety"
+      ],
+      "vaccines": [
+        "covid"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "JAMA"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "JAMA"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "JAMA Network vaccines",
+        "JAMA vaccines"
+      ]
+    },
+    {
+      "id": "be0ee4aae0ecf49b",
+      "title": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
+      "summary": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
+      "summary_ai": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
+      "title_original": "RSV Immunization Effectiveness and Safety for the 2026-2027 Respiratory Season",
+      "summary_original": "RSV Immunization Effectiveness and Safety for the 2026-2027 Respiratory Season",
+      "summary_ai_original": "RSV Immunization Effectiveness and Safety for the 2026-2027 Respiratory Season",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSlFYb1RQYkkyM3Q3NmdyOUlNQ24xaTY0R2hjeFM2REdvd3lKTjF1Q3d2MTFVeS1OZnJKcmpmWEx4NVdXbmFYNDlBNDZidHJLOE0yR0ZRbHRBdXR6RTNMamhTX2pDTVd1N2NEN3M3aFJob005ME1CYlVNM0l5WUtJUHh2Qmg1SVJzVk1rX0htX1hNbGpwQjlZQ2VHb0gxNVktalVlMjQzQVc?oc=5",
+      "source": "JAMA vaccines",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 9,
+      "published_at": "2026-12-01T16:09:58+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [
+        "safety"
       ],
       "vaccines": [],
       "variants": [],
@@ -1036,7 +1111,7 @@
         "lat": 38.9072,
         "lng": -77.0369,
         "region": "North America",
-        "label": "medRxiv"
+        "label": "JAMA"
       },
       "plot": {
         "source": {
@@ -1045,7 +1120,7 @@
           "lat": 38.9072,
           "lng": -77.0369,
           "region": "North America",
-          "label": "medRxiv"
+          "label": "JAMA"
         },
         "target": {
           "key": "unknown",
@@ -1068,76 +1143,10 @@
       "country": "不明",
       "lat": 20.0,
       "lng": 0.0,
-      "duplicate_count": 1,
+      "duplicate_count": 2,
       "duplicate_sources": [
-        "medRxiv vaccines"
-      ]
-    },
-    {
-      "id": "0e8baf521c422a37",
-      "title": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial - medRxiv",
-      "summary": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial medRxiv",
-      "summary_ai": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial medRxiv",
-      "title_original": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial - medRxiv",
-      "summary_original": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial medRxiv",
-      "summary_ai_original": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial medRxiv",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoSXlfbjlfUHp5RHJ4N2dBR1FrLVlrX0U2ZGpSdjdPZGlISVQyTzhiY1lPRHZqOUFwa05jNFExaHNxY1Z5RXJRVDJKVG5kNmF5Qjhnc3BjZG9ka3l4Y0Y0ZUs2ZTJCT1k2a1R6ZU9INA?oc=5",
-      "source": "medRxiv vaccines",
-      "source_type": "preprint",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-11-30T05:48:06+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [
-        "malaria"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "medRxiv"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "medRxiv"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "medRxiv vaccines"
+        "JAMA Network vaccines",
+        "JAMA vaccines"
       ]
     },
     {
@@ -1825,145 +1834,6 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "Nature News Vaccines / Immunization"
-      ]
-    },
-    {
-      "id": "48f3692c46d48a0c",
-      "title": "インフルエンザワクチンの免疫原性と有効性に対する予防接種前鎮痛薬の影響 - オックスフォード・アカデミック",
-      "summary": "インフルエンザワクチンの免疫原性と有効性に対する予防接種前鎮痛薬の影響 オックスフォード・アカデミック",
-      "summary_ai": "インフルエンザワクチンの免疫原性と有効性に対する予防接種前鎮痛薬の影響 オックスフォード・アカデミック",
-      "title_original": "The Effect of Prevaccination Analgesics on Influenza Vaccine Immunogenicity and Effectiveness - Oxford Academic",
-      "summary_original": "The Effect of Prevaccination Analgesics on Influenza Vaccine Immunogenicity and Effectiveness Oxford Academic",
-      "summary_ai_original": "The Effect of Prevaccination Analgesics on Influenza Vaccine Immunogenicity and Effectiveness Oxford Academic",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wbkFWbktSTjAwU0xkV05Sdi1tTmFmRkJlblQ4YkNzV2VWLUg4b0JsbXZRLVEtWkVnaFpCWml6RHZhQXhUcldFZUk1NmRHcWdPbWhtdENhbjVXMDU2eFZUbFNvclpZT2s?oc=5",
-      "source": "Journal of Infectious Diseases",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 8,
-      "published_at": "2026-11-22T16:28:56+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [
-        "influenza"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "Journal of Infectious Diseases"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "Journal of Infectious Diseases"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Journal of Infectious Diseases"
-      ]
-    },
-    {
-      "id": "1568132a2a080fd6",
-      "title": "PAHO Director reaffirms cooperation with Peru to strengthen the health system and address health priorities",
-      "summary": "PAHO Director reaffirms cooperation with Peru to strengthen the health system and address health priorities Cristina Mitchell 20 Nov 2026",
-      "summary_ai": "Barbosa highlighted several key areas of cooperation, including emergency preparedness and response, particularly in relation to the El Niño phenomenon; strengthening Primary Health Care (PHC); improving care for noncommunicable diseases (NCDs) and mental health; the digital transformation of health systems; and access",
-      "title_original": "PAHO Director reaffirms cooperation with Peru to strengthen the health system and address health priorities",
-      "summary_original": "PAHO Director reaffirms cooperation with Peru to strengthen the health system and address health priorities Cristina Mitchell 20 Nov 2026",
-      "summary_ai_original": "Barbosa highlighted several key areas of cooperation, including emergency preparedness and response, particularly in relation to the El Niño phenomenon; strengthening Primary Health Care (PHC); improving care for noncommunicable diseases (NCDs) and mental health; the digital transformation of health systems; and access",
-      "article_text_original": "Lima, Peru, 20 November 2026 (PAHO) – The Director of the Pan American Health Organization (PAHO), Dr. Jarbas Barbosa, concluded his first official visit to Peru, during which he held meetings with government authorities, congressional representatives, and international organizations to advance shared health priorities, strengthen technical cooperation, and address urgent challenges such as dengue and measles. During his visit, which took place from 16 to 19 November, Dr. Barbosa highlighted several key areas of cooperation, including emergency preparedness and response, particularly in relation to the El Niño phenomenon; strengthening Primary Health Care (PHC); improving care for noncommunicable diseases (NCDs) and mental health; the digital transformation of health systems; and access to vaccines, medicines, and health technologies. “PAHO’s strength lies in how we can contribute to improving the health of countries across the Region. Rather than supporting a country in what it already knows how to do, it is about supporting it to innovate,” the Director said. Agreements to strengthen primary health care and prevent noncommunicable diseases One of the main outcomes of the visit was the signing of two documents aimed at strengthening primary health care and advancing the prevention, early detection, and comprehensive care of NCDs. Dr. Barbosa, together with Minister of Health Luis Dyer Fernández, Inter-American Development Bank (IDB) Health Specialist Ian Mac Arthur, and World Bank Senior Specialist Karina Olivas, participated in the signing of the Record of Establishment of the Consultative Roundtable of the Alliance for Primary Health Care in Peru. The PAHO Director and the Minister of Health also signed the Joint Declaration of the “Better Care for NCDs” initiative. “Primary health care is the best platform for advancing the control of noncommunicable diseases and improving mental health. This initiative allows us to translate our commitment to universal health into concrete action, bringing it closer to individuals and communities,” Dr. Barbosa said. “It is about accompanying countries as they integrate training, process improvements, and access to new technologies, such as telehealth, to work more efficiently and guarantee the right to health.” Health technologies and innovation to improve access to health care During his visit, the Director also participated in the 17th Meeting of the Health Technology Assessment Network of the Americas (RedETSA), held in Lima. The network supports countries in developing their capacity to assess and incorporate health technologies—including medicines, medical devices, strategic supplies, and new treatments—based on the available scientific evidence. At the opening of the meeting, Dr. Barbosa highlighted the opportunities offered by artificial intelligence, digital technologies, and advanced therapies to improve health and quality of life. He also underscored the importance of evaluating these innovations to guide investment decisions and ensure more efficient use of resources. “Health technology assessment provides the knowledge needed to guide innovation in treatments and health policies, remove barriers to access, and make spending more efficient,” he said. “Count on PAHO to support you in the important contribution you are making to ensure equitable access to health innovations for the entire population.” Dengue and measles: responding to immediate public health challenges The prevention and control of dengue and measles featured prominently in the Director's discussions with Peruvian authorities. In response to the increase in dengue cases and deaths in the context of the El Niño phenomenon, PAHO recommended strengthening vector surveillance, preparing health services to effectively manage an increase in cases, and promoting communication strategies that engage communities in preventing and controlling the transmitting mosquito. Dr. Barbosa recalled that while dengue vaccination can help prevent severe forms of the disease, it must be part of a comprehensive response that includes surveillance and vector control. Regarding measles, the Director stressed the importance of increasing vaccination coverage, identifying and actively reaching out to children who have not completed their immunization schedules, and strengthening surveillance to interrupt transmission. Cooperation with national authorities Dr. Barbosa discussed these issues with Minister of Health Luis Dyer Fernández, as well as Vice Minister of Public Health María Sofía Cuba, Vice Minister of Health Services and Insurance Carlos Espinoza, and directors from the Ministry of Health. In addition to meeting with Vice Minister of Foreign Affairs Eric Anderson Machado, the Director met with the President of Congress, Miguel Ángel Torres Morales. Together with the Minister of Health and PAHO/WHO Representative in Peru, Dr. Gustavo Mery, they discussed opportunities for technical cooperation offered by PAHO in the area of digital health transformation, among other priorities. During a meeting with representatives of the health committees of the Congress of the Republic, Dr. Barbosa also highlighted the importance of prioritizing investment in health, strengthening vaccination coverage, particularly against measles, and expanding the multisectoral response to anemia and efforts to address mental health across all population groups. “Senators and members of Congress are important allies in ensuring the right to health. A law has great power to ensure that people can effectively access health services. PAHO seeks to support the country in achieving this,” he said. The Director's agenda also included a meeting with the Executive President of the Social Health Insurance system (EsSalud), Dr. Zulema Tomás, and her technical team to explore opportunities to expand cooperation between the two institutions. PAHO reaffirmed its willingness to support EsSalud in procuring quality medicines and medical supplies through the Regional Revolving Funds. The discussions also addressed the potential of digital transformation, telemedicine, and access to strategic medical equipment to strengthen the response capacity of health facilities and improve care for the millions of people covered by the country's social health insurance system. At the conclusion of his first official visit to Peru, the PAHO Director reaffirmed the Organization's commitment to continuing its work with the country, making its technical cooperation available to support national priorities and initiatives that advance more accessible, resilient health systems capable of responding to the needs of the entire population.",
-      "link": "https://www.paho.org/en/news/20-11-2026-paho-director-reaffirms-cooperation-peru-strengthen-health-system-and-address",
-      "source": "PAHO News",
-      "source_type": "official",
-      "source_tier": "Tier 1",
-      "source_priority": 8,
-      "published_at": "2026-11-20T22:38:03+00:00",
-      "topics": [
-        "communication",
-        "policy",
-        "research"
-      ],
-      "policy_tags": [
-        "communication",
-        "outbreak_response",
-        "recommendation",
-        "schedule"
-      ],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "ペルー",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "PAHO / Washington DC"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "PAHO / Washington DC"
-        },
-        "target": {
-          "key": "peru",
-          "name_ja": "ペルー",
-          "lat": -12.0464,
-          "lng": -77.0428,
-          "region": "South America",
-          "label": "ペルー"
-        }
-      },
-      "location": {
-        "key": "peru",
-        "name_ja": "ペルー",
-        "lat": -12.0464,
-        "lng": -77.0428,
-        "region": "South America",
-        "label": "ペルー"
-      },
-      "region": "South America",
-      "country": "ペルー",
-      "lat": -12.0464,
-      "lng": -77.0428,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "PAHO News"
       ]
     }
   ]
