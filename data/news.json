@@ -1,9 +1,9 @@
 {
   "title": "ワクチン・予防接種ダッシュボード（試行版）",
   "description": "ワクチンの研究開発、予防接種政策、ワクチンコミュニケーションに関する最新情報をモニタリングするダッシュボード。",
-  "generated_at": "2026-12-06T02:15:24.978027+00:00",
-  "item_count": 16,
-  "archive_count": 692,
+  "generated_at": "2026-12-07T02:27:33.505501+00:00",
+  "item_count": 20,
+  "archive_count": 695,
   "days_back": 14,
   "plot_mode_default": "source",
   "feed_status": [
@@ -23,7 +23,7 @@
       "name": "CDC Newsroom",
       "url": "https://tools.cdc.gov/api/v2/resources/media/316422.rss",
       "status": "ok",
-      "seen": 9,
+      "seen": 8,
       "kept": 0
     },
     {
@@ -75,7 +75,7 @@
       "name": "Africa CDC News",
       "url": "https://africacdc.org/feed/",
       "status": "ok",
-      "seen": 7,
+      "seen": 6,
       "kept": 3
     },
     {
@@ -103,7 +103,7 @@
       "name": "NEJM",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Anejm.org%20(trial%20OR%20effectiveness%20OR%20policy%20OR%20safety)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 2,
       "kept": 0
     },
     {
@@ -145,7 +145,7 @@
       "name": "Nature Microbiology vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fnmicrobiol%20(effectiveness%20OR%20safety%20OR%20immunogenicity%20OR%20variant%20OR%20pathogen)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 0,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -194,7 +194,7 @@
       "name": "JAMA vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjama%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 2,
       "kept": 2
     },
     {
@@ -243,28 +243,28 @@
       "name": "CIDRAP Vaccines & Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization%20OR%20vaccination)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20confidence%20OR%20communication)%20site%3Acidrap.umn.edu&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 16,
+      "seen": 15,
       "kept": 0
     },
     {
       "name": "Reuters Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 23,
+      "seen": 20,
       "kept": 2
     },
     {
       "name": "AP Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aapnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 68,
+      "seen": 75,
       "kept": 0
     },
     {
       "name": "BBC Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Abbc.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 43,
+      "seen": 39,
       "kept": 0
     },
     {
@@ -278,42 +278,42 @@
       "name": "STAT Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Astatnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 20,
+      "seen": 21,
       "kept": 0
     },
     {
       "name": "Nature News Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anature.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 8,
+      "seen": 9,
       "kept": 1
     },
     {
       "name": "Science Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Ascience.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 1,
       "kept": 0
     },
     {
       "name": "New York Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anytimes.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 7,
+      "seen": 9,
       "kept": 0
     },
     {
       "name": "Guardian Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Atheguardian.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 19,
-      "kept": 1
+      "seen": 18,
+      "kept": 2
     },
     {
       "name": "Washington Post Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Awashingtonpost.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 13,
+      "seen": 14,
       "kept": 1
     },
     {
@@ -327,36 +327,36 @@
       "name": "日経 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Anikkei.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 8,
+      "seen": 6,
       "kept": 0
     },
     {
       "name": "朝日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Aasahi.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 11,
+      "seen": 10,
       "kept": 0
     },
     {
       "name": "読売新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Ayomiuri.co.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 98,
+      "seen": 93,
       "kept": 1
     },
     {
       "name": "毎日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Amainichi.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 7,
+      "seen": 10,
       "kept": 0
     },
     {
       "name": "JAMA Network vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 3,
-      "kept": 1
+      "seen": 1,
+      "kept": 0
     },
     {
       "name": "JAMA Pediatrics vaccines",
@@ -383,8 +383,8 @@
       "name": "Open Forum Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fofid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
-      "kept": 1
+      "seen": 4,
+      "kept": 4
     },
     {
       "name": "Emerging Infectious Diseases",
@@ -404,7 +404,7 @@
       "name": "PLOS journals vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajournals.plos.org%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20uptake%20OR%20policy)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 0,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -465,14 +465,14 @@
     }
   ],
   "weekly_ai_summary": {
-    "generated_at": "2026-12-06T02:15:24.978027+00:00",
+    "generated_at": "2026-12-07T02:27:33.505501+00:00",
     "period_days": 7,
     "policy_count": 2,
-    "academic_count": 4,
+    "academic_count": 7,
     "status": "ok",
     "model": "gpt-4o-mini",
-    "policy_summary": "ワクチンに対する信頼がパンデミックの低迷から回復しているが、共和党支持者の間では依然として低い。北海道ではHPV予防接種の接種率が低迷しており、行政と医療の連携による啓発が急務とされている。",
-    "academic_summary": "メニンギョコッカスB型ワクチン（4CMenB）と13価肺炎球菌ワクチンを健康なアメリカの乳児に同時接種した際の安全性と免疫原性に関するランダム化対照試験が報告された。9〜10歳でのHPVワクチン接種開始が11〜12歳と比較して効果的であることを示すクラスターランダム化臨床試験も実施された。"
+    "policy_summary": "ワクチンに対する信頼がパンデミックの低迷から回復しているが、共和党支持者の間では依然として低迷している。北海道ではHPV予防接種が低迷しており、行政と医療の連携による啓発が急務とされている。",
+    "academic_summary": "米国の健康な乳児に対する髄膜球菌B型ワクチン（4CMenB）と13価肺炎球菌ワクチンの同時接種に関する研究が発表された。HPVワクチンの接種開始年齢を9-10歳に変更した場合の接種率への影響を調査した結果も報告されている。"
   },
   "items": [
     {
@@ -624,7 +624,7 @@
       "source_type": "media",
       "source_tier": "Tier 2",
       "source_priority": 7,
-      "published_at": "2026-12-04T00:00:00+00:00",
+      "published_at": "2026-12-03T16:01:05+00:00",
       "topics": [
         "communication"
       ],
@@ -743,7 +743,7 @@
       ]
     },
     {
-      "id": "ecacd2f066de1e71",
+      "id": "a5f776bfe1a46320",
       "title": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "summary": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "summary_ai": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
@@ -751,12 +751,12 @@
       "summary_original": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "summary_ai_original": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kZEZBb2NJVTllVkFDVGpNTWFieUd2RVVsaC1oRG1OUm9LUGk2VWdCc2RFZUVpc054YVhHeFREZmNDSXpqRHZkVVZUR2MzYkVKSWVkVkwzd0pxbmd1RU5hZ1J0bUo4V1R6?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FVWZydEEwU2NsOUxDLUF0QXZsVm0xaVNCV2VmY3BDWVBwdk9pd1NfRDc5OFAya0RwdVpMRVlzZ2lBN1FFVFNiUkpJQ21WWE54VmJ4RlptMnozMkZrcVBsTUtXVDZ3ZzZRUVViVVE0aFQ5b0xEcV9od1FRNVFhZw?oc=5",
       "source": "JAMA vaccines",
       "source_type": "academic",
       "source_tier": "Tier 3",
       "source_priority": 9,
-      "published_at": "2026-12-02T16:26:16+00:00",
+      "published_at": "2026-12-02T16:26:22+00:00",
       "topics": [
         "research"
       ],
@@ -804,9 +804,8 @@
       "country": "不明",
       "lat": 20.0,
       "lng": 0.0,
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicate_sources": [
-        "JAMA Network vaccines",
         "JAMA vaccines"
       ]
     },
@@ -875,6 +874,205 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "Journal of Travel Medicine vaccines"
+      ]
+    },
+    {
+      "id": "4443a6d9b84312f9",
+      "title": "LB-2401.5. Immunogenicity of a 25-Valent Pneumococcal Conjugate Vaccine Compared with PCV20 in Healthy Infants: Evaluating A Candidate to Improve Pneumococcal Coverage in a Phase 2 Trial - Oxford Academic",
+      "summary": "LB-2401.5. Immunogenicity of a 25-Valent Pneumococcal Conjugate Vaccine Compared with PCV20 in Healthy Infants: Evaluating A Candidate to Improve Pneumococcal Coverage in a Phase 2 Trial Oxford Academic",
+      "summary_ai": "Immunogenicity of a 25-Valent Pneumococcal Conjugate Vaccine Compared with PCV20 in Healthy Infants: Evaluating A Candidate to Improve Pneumococcal Coverage in a Phase 2 Trial Oxford Academic",
+      "title_original": "LB-2401.5. Immunogenicity of a 25-Valent Pneumococcal Conjugate Vaccine Compared with PCV20 in Healthy Infants: Evaluating A Candidate to Improve Pneumococcal Coverage in a Phase 2 Trial - Oxford Academic",
+      "summary_original": "LB-2401.5. Immunogenicity of a 25-Valent Pneumococcal Conjugate Vaccine Compared with PCV20 in Healthy Infants: Evaluating A Candidate to Improve Pneumococcal Coverage in a Phase 2 Trial Oxford Academic",
+      "summary_ai_original": "Immunogenicity of a 25-Valent Pneumococcal Conjugate Vaccine Compared with PCV20 in Healthy Infants: Evaluating A Candidate to Improve Pneumococcal Coverage in a Phase 2 Trial Oxford Academic",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3U19EQ0ZiYUhCNEpPOFViWEVCYkk3Z0pEcDRjZVpJaG5PVXNpTlZkd2hTR2wzWHhaZmxTenlLaGFJRXZQMWNaZW5NV01BZWxmXzl4TjN0LURJTDNSWGd5UW5maWVUem9uNXVNdUtnN0ZuSG9WWFJYU0R4elFMQQ?oc=5",
+      "source": "Open Forum Infectious Diseases",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "pneumococcal"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "Open Forum Infectious Diseases"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "Open Forum Infectious Diseases"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Open Forum Infectious Diseases"
+      ]
+    },
+    {
+      "id": "1bfefa76d5e3344c",
+      "title": "OA-2318.5. Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial - Oxford Academic",
+      "summary": "OA-2318.5. Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial Oxford Academic",
+      "summary_ai": "Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial Oxford Academic",
+      "title_original": "OA-2318.5. Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial - Oxford Academic",
+      "summary_original": "OA-2318.5. Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial Oxford Academic",
+      "summary_ai_original": "Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial Oxford Academic",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51enBSbGgyYUdPaml3emVPVER6R2R6U1FtM3FhZ3Bsdm5nUHd5RlMxbWdRaEplVXBpLXM2RlBaV0txem84T1JFNHdNY3dvQ1ljVURyRU1oZmVWMnNHRzVMRjZtd1FpRjhwakhWdUdvSzlCZzdTNS02enNIQ0pwZw?oc=5",
+      "source": "Open Forum Infectious Diseases",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "Open Forum Infectious Diseases"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "Open Forum Infectious Diseases"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Open Forum Infectious Diseases"
+      ]
+    },
+    {
+      "id": "ec7674f90374ec3b",
+      "title": "OA-2252.1. Efficacy and Safety of the LB6V Lyme Disease Vaccine Candidate: Results From a Phase 3 Study in Participants ≥5 Years of Age - Oxford Academic",
+      "summary": "OA-2252.1. Efficacy and Safety of the LB6V Lyme Disease Vaccine Candidate: Results From a Phase 3 Study in Participants ≥5 Years of Age Oxford Academic",
+      "summary_ai": "Efficacy and Safety of the LB6V Lyme Disease Vaccine Candidate: Results From a Phase 3 Study in Participants ≥5 Years of Age Oxford Academic",
+      "title_original": "OA-2252.1. Efficacy and Safety of the LB6V Lyme Disease Vaccine Candidate: Results From a Phase 3 Study in Participants ≥5 Years of Age - Oxford Academic",
+      "summary_original": "OA-2252.1. Efficacy and Safety of the LB6V Lyme Disease Vaccine Candidate: Results From a Phase 3 Study in Participants ≥5 Years of Age Oxford Academic",
+      "summary_ai_original": "Efficacy and Safety of the LB6V Lyme Disease Vaccine Candidate: Results From a Phase 3 Study in Participants ≥5 Years of Age Oxford Academic",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PbUF2dVk2TjYzUUNXeFB0bGZ1SktiT21wZThFSHdJLXZvS0lMejRWMjd5WGtRU2xMUngtSko5MVBCVzU5bVdMZmVNRTBScl9sSjE1ZUtnX0ZYdGc3bWp3YzZxRXBGbzBBTWpTN01LQXY0UWxDNF94WTdtZmZpQQ?oc=5",
+      "source": "Open Forum Infectious Diseases",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [
+        "safety"
+      ],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "Open Forum Infectious Diseases"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "Open Forum Infectious Diseases"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Open Forum Infectious Diseases"
       ]
     },
     {
@@ -1012,36 +1210,34 @@
       ]
     },
     {
-      "id": "d1b4645d96400bb2",
-      "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine - Reuters",
-      "summary": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine Reuters",
-      "summary_ai": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine Reuters",
-      "title_original": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine - Reuters",
-      "summary_original": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine Reuters",
-      "summary_ai_original": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine Reuters",
+      "id": "9e1b8c4c4ae33c23",
+      "title": "More than 6 million UK adults would refuse vaccinations, study suggests - The Guardian",
+      "summary": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
+      "summary_ai": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
+      "title_original": "More than 6 million UK adults would refuse vaccinations, study suggests - The Guardian",
+      "summary_original": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
+      "summary_ai_original": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ2VVd3Q2dmtEemNJeUY3RUwwaUF1VTc5cXRTaDdYdXB2SDZFczdaZTY0ZnlDUWI4MV9JSlZ1SjZmRkVzUFVRbXM0OWtwTWVMWXVjUUhHbXdxa2tORC15bENvNVBMT0M4WFZZWmx5QlFKOE1FS25iRWFMYnhSMmU2LWhQYVB2bDJ0djJhbjVYaHEzbGdzazhoSUFjbGdSVVFGd3NtQWl5M3VEYjBBU2lrX3VrMHdLSGg3SHZheWM0SXpkb08tc0MxdFhoMnZUdWp3TDVVNW1aRQ?oc=5",
-      "source": "Reuters Vaccines / Immunization",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMGk5VnN6WXY1M0Z5eXFBc0w0bFByVzB3RmdrenBab08wUllJaS1ZTTkwU0VBa0stU1VSczNoazM0YzI3SWNtSk5nV0ZYWUlYLXRBb014aUJGdml2cUJEbUVtQlZ6ZEM3ejJTTjNQZDFud3BSTzQ2d3UzOG1SaGtmNjVneG4zbkZtZ3FmT2JUb0dVbjdTQl80bENhOHJOVDRPN0hOSEUzZkJkdlZmSVRn?oc=5",
+      "source": "Guardian Vaccines / Immunization",
       "source_type": "media",
       "source_tier": "Tier 2",
       "source_priority": 7,
-      "published_at": "2026-11-27T16:12:45+00:00",
+      "published_at": "2026-11-30T05:00:00+00:00",
       "topics": [
         "research"
       ],
       "policy_tags": [],
-      "vaccines": [
-        "ebola"
-      ],
+      "vaccines": [],
       "variants": [],
-      "target_country": "ウガンダ",
+      "target_country": "英国",
       "source_location": {
         "key": "united kingdom",
         "name_ja": "英国",
         "lat": 51.5074,
         "lng": -0.1278,
         "region": "Europe",
-        "label": "Reuters"
+        "label": "The Guardian"
       },
       "plot": {
         "source": {
@@ -1050,32 +1246,32 @@
           "lat": 51.5074,
           "lng": -0.1278,
           "region": "Europe",
-          "label": "Reuters"
+          "label": "The Guardian"
         },
         "target": {
-          "key": "uganda",
-          "name_ja": "ウガンダ",
-          "lat": 0.3476,
-          "lng": 32.5825,
-          "region": "Africa",
-          "label": "ウガンダ"
+          "key": "uk",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "英国"
         }
       },
       "location": {
-        "key": "uganda",
-        "name_ja": "ウガンダ",
-        "lat": 0.3476,
-        "lng": 32.5825,
-        "region": "Africa",
-        "label": "ウガンダ"
+        "key": "uk",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "英国"
       },
-      "region": "Africa",
-      "country": "ウガンダ",
-      "lat": 0.3476,
-      "lng": 32.5825,
+      "region": "Europe",
+      "country": "英国",
+      "lat": 51.5074,
+      "lng": -0.1278,
       "duplicate_count": 1,
       "duplicate_sources": [
-        "Reuters Vaccines / Immunization"
+        "Guardian Vaccines / Immunization"
       ]
     },
     {
@@ -1151,6 +1347,73 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "Africa CDC News"
+      ]
+    },
+    {
+      "id": "d1b4645d96400bb2",
+      "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine - Reuters",
+      "summary": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine Reuters",
+      "summary_ai": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine Reuters",
+      "title_original": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine - Reuters",
+      "summary_original": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine Reuters",
+      "summary_ai_original": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine Reuters",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ2VVd3Q2dmtEemNJeUY3RUwwaUF1VTc5cXRTaDdYdXB2SDZFczdaZTY0ZnlDUWI4MV9JSlZ1SjZmRkVzUFVRbXM0OWtwTWVMWXVjUUhHbXdxa2tORC15bENvNVBMT0M4WFZZWmx5QlFKOE1FS25iRWFMYnhSMmU2LWhQYVB2bDJ0djJhbjVYaHEzbGdzazhoSUFjbGdSVVFGd3NtQWl5M3VEYjBBU2lrX3VrMHdLSGg3SHZheWM0SXpkb08tc0MxdFhoMnZUdWp3TDVVNW1aRQ?oc=5",
+      "source": "Reuters Vaccines / Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 7,
+      "published_at": "2026-11-27T08:00:00+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "ebola"
+      ],
+      "variants": [],
+      "target_country": "ウガンダ",
+      "source_location": {
+        "key": "united kingdom",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "Reuters"
+      },
+      "plot": {
+        "source": {
+          "key": "united kingdom",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "Reuters"
+        },
+        "target": {
+          "key": "uganda",
+          "name_ja": "ウガンダ",
+          "lat": 0.3476,
+          "lng": 32.5825,
+          "region": "Africa",
+          "label": "ウガンダ"
+        }
+      },
+      "location": {
+        "key": "uganda",
+        "name_ja": "ウガンダ",
+        "lat": 0.3476,
+        "lng": 32.5825,
+        "region": "Africa",
+        "label": "ウガンダ"
+      },
+      "region": "Africa",
+      "country": "ウガンダ",
+      "lat": 0.3476,
+      "lng": 32.5825,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Reuters Vaccines / Immunization"
       ]
     },
     {
