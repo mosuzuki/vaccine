@@ -1,9 +1,9 @@
 {
   "title": "ワクチン・予防接種ダッシュボード（試行版）",
   "description": "ワクチンの研究開発、予防接種政策、ワクチンコミュニケーションに関する最新情報をモニタリングするダッシュボード。",
-  "generated_at": "2026-12-08T07:04:02.088283+00:00",
-  "item_count": 20,
-  "archive_count": 696,
+  "generated_at": "2026-12-09T05:36:54.739786+00:00",
+  "item_count": 19,
+  "archive_count": 699,
   "days_back": 14,
   "plot_mode_default": "source",
   "feed_status": [
@@ -23,7 +23,7 @@
       "name": "CDC Newsroom",
       "url": "https://tools.cdc.gov/api/v2/resources/media/316422.rss",
       "status": "ok",
-      "seen": 8,
+      "seen": 7,
       "kept": 0
     },
     {
@@ -75,8 +75,8 @@
       "name": "Africa CDC News",
       "url": "https://africacdc.org/feed/",
       "status": "ok",
-      "seen": 6,
-      "kept": 3
+      "seen": 4,
+      "kept": 1
     },
     {
       "name": "PAHO News",
@@ -103,7 +103,7 @@
       "name": "NEJM",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Anejm.org%20(trial%20OR%20effectiveness%20OR%20policy%20OR%20safety)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -145,7 +145,7 @@
       "name": "Nature Microbiology vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fnmicrobiol%20(effectiveness%20OR%20safety%20OR%20immunogenicity%20OR%20variant%20OR%20pathogen)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -194,21 +194,21 @@
       "name": "JAMA vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjama%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 7,
-      "kept": 2
+      "seen": 5,
+      "kept": 1
     },
     {
       "name": "JAMA Network Open vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjamanetworkopen%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 2,
       "kept": 0
     },
     {
       "name": "JAMA Internal Medicine vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjamainternalmedicine%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -229,70 +229,70 @@
       "name": "medRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Amedrxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 4,
-      "kept": 1
+      "seen": 1,
+      "kept": 0
     },
     {
       "name": "bioRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abiorxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 4,
+      "seen": 2,
       "kept": 0
     },
     {
       "name": "CIDRAP Vaccines & Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization%20OR%20vaccination)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20confidence%20OR%20communication)%20site%3Acidrap.umn.edu&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 18,
-      "kept": 0
+      "seen": 22,
+      "kept": 1
     },
     {
       "name": "Reuters Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 12,
-      "kept": 2
+      "seen": 43,
+      "kept": 4
     },
     {
       "name": "AP Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aapnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 94,
+      "seen": 29,
       "kept": 0
     },
     {
       "name": "BBC Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Abbc.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 50,
+      "seen": 39,
       "kept": 0
     },
     {
       "name": "Financial Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aft.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 3,
       "kept": 0
     },
     {
       "name": "STAT Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Astatnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 26,
+      "seen": 17,
       "kept": 0
     },
     {
       "name": "Nature News Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anature.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 21,
+      "seen": 26,
       "kept": 0
     },
     {
       "name": "Science Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Ascience.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 9,
       "kept": 0
     },
     {
@@ -306,14 +306,14 @@
       "name": "Guardian Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Atheguardian.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 36,
-      "kept": 2
+      "seen": 44,
+      "kept": 1
     },
     {
       "name": "Washington Post Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Awashingtonpost.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 14,
+      "seen": 17,
       "kept": 1
     },
     {
@@ -327,28 +327,28 @@
       "name": "日経 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Anikkei.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 14,
+      "seen": 10,
       "kept": 0
     },
     {
       "name": "朝日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Aasahi.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 9,
+      "seen": 7,
       "kept": 0
     },
     {
       "name": "読売新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Ayomiuri.co.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 94,
+      "seen": 48,
       "kept": 1
     },
     {
       "name": "毎日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Amainichi.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 11,
+      "seen": 8,
       "kept": 0
     },
     {
@@ -404,7 +404,7 @@
       "name": "PLOS journals vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajournals.plos.org%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20uptake%20OR%20policy)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -446,7 +446,7 @@
       "name": "Cochrane vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Acochranelibrary.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 0,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -460,50 +460,52 @@
       "name": "SSRN vaccine preprints",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Apapers.ssrn.com%20(effectiveness%20OR%20safety%20OR%20policy%20OR%20trial)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
-      "kept": 0
+      "seen": 2,
+      "kept": 1
     }
   ],
   "weekly_ai_summary": {
-    "generated_at": "2026-12-08T07:04:02.088283+00:00",
+    "generated_at": "2026-12-09T05:36:54.739786+00:00",
     "period_days": 7,
-    "policy_count": 3,
-    "academic_count": 8,
+    "policy_count": 2,
+    "academic_count": 6,
     "status": "ok",
     "model": "gpt-4o-mini",
-    "policy_summary": "北海道ではHPV予防接種が低迷しており、行政と医療の連携による啓発が急務とされています。また、ワクチンに対する信頼はパンデミックの低迷から回復しているものの、特に共和党支持者の間では依然として低い状況です。",
-    "academic_summary": "複数の研究がHPVワクチンの接種開始年齢や肺炎球菌ワクチンの免疫原性についての結果を示しています。特に、HPVワクチンの接種開始を9-10歳に変更することが接種率に与える影響についての研究が行われています。"
+    "policy_summary": "M-M-R IIワクチンは、12ヶ月以上の個人に対する麻疹、流行性耳下腺炎、風疹の予防のための活性免疫化を目的として承認されました。パンデミックの低迷からワクチンへの信頼が回復していますが、共和党支持者の間では依然として低い状況です。",
+    "academic_summary": "メニンギコックスB型ワクチン（4CMenB）と13価肺炎球菌ワクチンを健康なアメリカの乳児に同時接種した際の安全性と免疫原性についての無作為化対照試験が報告されています。また、HPVワクチンの接種開始年齢を9-10歳に変更した場合の接種率への影響についての研究も行われています。"
   },
   "items": [
     {
-      "id": "d440550b9a4884b9",
-      "title": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
-      "summary": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
-      "summary_ai": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
-      "title_original": "Heterogeneity in pre-vaccination population immunity can contribute to variability in vaccine effectiveness estimates - medRxiv",
-      "summary_original": "Heterogeneity in pre-vaccination population immunity can contribute to variability in vaccine effectiveness estimates medRxiv",
-      "summary_ai_original": "Heterogeneity in pre-vaccination population immunity can contribute to variability in vaccine effectiveness estimates medRxiv",
+      "id": "775efbca3df15690",
+      "title": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China - CIDRAP",
+      "summary": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China CIDRAP",
+      "summary_ai": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China CIDRAP",
+      "title_original": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China - CIDRAP",
+      "summary_original": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China CIDRAP",
+      "summary_ai_original": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China CIDRAP",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QLUtLQnJWbHc3bTdKMUFmZ0dVWXptZTdEcWtvdGExSE1vdUR2Wi1TMExCZlh6d2dWM3U1U0dRRnJxb1dfS3d0VnAwLTlYSkx1ZGM3MHYzSHNLSmdzd09JY0VTaFV4VXZmTkpqVEZZZw?oc=5",
-      "source": "medRxiv vaccines",
-      "source_type": "preprint",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-12-07T21:32:19+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTC1oOTdXT2JvQmFKbEdyZ0gwekMzQkxaRHplVWF5TnhCN2ZIaEQxZzVhWEk2SGdQQVRCcUZPTzljNGVMMy10bnVPamhWbEhXZmFMTGR1bFZKSlQwX3Z4b1NNWVJYNkZSZEZYNTVJX1B0VjlUZGh2VVU0bzFIcHRVRXNxQVNvUUFFMmNwcVllamFZVXBvb0RmUnBVREllaU5UcjgzWDRfWlA2dzJqeGhBaEJPMHFPS29QSWM1NUN1Zk84OHRa?oc=5",
+      "source": "CIDRAP Vaccines & Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 8,
+      "published_at": "2026-12-08T17:37:00+00:00",
       "topics": [
         "research"
       ],
       "policy_tags": [],
-      "vaccines": [],
+      "vaccines": [
+        "ebola"
+      ],
       "variants": [],
-      "target_country": "不明",
+      "target_country": "中国",
       "source_location": {
         "key": "united states",
         "name_ja": "米国",
         "lat": 38.9072,
         "lng": -77.0369,
         "region": "North America",
-        "label": "medRxiv"
+        "label": "CIDRAP / Minnesota"
       },
       "plot": {
         "source": {
@@ -512,32 +514,164 @@
           "lat": 38.9072,
           "lng": -77.0369,
           "region": "North America",
-          "label": "medRxiv"
+          "label": "CIDRAP / Minnesota"
         },
         "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
+          "key": "china",
+          "name_ja": "中国",
+          "lat": 39.9042,
+          "lng": 116.4074,
+          "region": "Asia",
+          "label": "中国"
         }
       },
       "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
+        "key": "china",
+        "name_ja": "中国",
+        "lat": 39.9042,
+        "lng": 116.4074,
+        "region": "Asia",
+        "label": "中国"
       },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
+      "region": "Asia",
+      "country": "中国",
+      "lat": 39.9042,
+      "lng": 116.4074,
       "duplicate_count": 1,
       "duplicate_sources": [
-        "medRxiv vaccines"
+        "CIDRAP Vaccines & Immunization"
+      ]
+    },
+    {
+      "id": "fa245ef2bbe61248",
+      "title": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC - Reuters",
+      "summary": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC Reuters",
+      "summary_ai": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC Reuters",
+      "title_original": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC - Reuters",
+      "summary_original": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC Reuters",
+      "summary_ai_original": "Moderna's Bundibugyo Ebola vaccine enters trial in DRC Reuters",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0VacGg3Z2ZSYjVyS0p3VENEMUpwcGdmSVNSbDdrQkVlcHpLelpSYWhfbEs1UmhKNzdYQUg3b0dWN3E4NUo2WVFrUVVKZ1NzUUxBRVRfLUhqVDVxZ0dsZExidGtaMWZMamdpQ0IwUTNWMU9OWEloWEhZMlZBRDgycndKNXhOX0thZXRxRGR0bzBxVlYtTVVTZEJZOEw5Y0p3a0QwTXFGOFNpS3NQTjc5QVFjOXBmVFplSHFLdHl5dw?oc=5",
+      "source": "Reuters Vaccines / Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 7,
+      "published_at": "2026-12-08T12:29:06+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "ebola"
+      ],
+      "variants": [],
+      "target_country": "コンゴ民主共和国",
+      "source_location": {
+        "key": "united kingdom",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "Reuters"
+      },
+      "plot": {
+        "source": {
+          "key": "united kingdom",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "Reuters"
+        },
+        "target": {
+          "key": "drc",
+          "name_ja": "コンゴ民主共和国",
+          "lat": -4.4419,
+          "lng": 15.2663,
+          "region": "Africa",
+          "label": "コンゴ民主共和国"
+        }
+      },
+      "location": {
+        "key": "drc",
+        "name_ja": "コンゴ民主共和国",
+        "lat": -4.4419,
+        "lng": 15.2663,
+        "region": "Africa",
+        "label": "コンゴ民主共和国"
+      },
+      "region": "Africa",
+      "country": "コンゴ民主共和国",
+      "lat": -4.4419,
+      "lng": 15.2663,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Reuters Vaccines / Immunization"
+      ]
+    },
+    {
+      "id": "9c95f634378466a9",
+      "title": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch - Reuters",
+      "summary": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch Reuters",
+      "summary_ai": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch Reuters",
+      "title_original": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch - Reuters",
+      "summary_original": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch Reuters",
+      "summary_ai_original": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch Reuters",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM2g0NXpjdWcydFVGVEItRTFqem9HU2s2bUlvT3kxTDBvTnk5T05CRGRJd0N2RjBSR3FSSmgybEJ6b2tncFF6Wm5uTVI3WE40LVRha21UN3dhS3YzbW9EYk1JRFFQTlRXekNpa29MdV9EeTZ2amJadlJ6aEc4Y0R6RmtpQVBHMHJWV1J6T3h0aklWUlVqZmpHazlXZEpybk12c2hCZUpUTXNONWNUMWhteE1BdmtyelN2a1Vyd25mY0lVOEdwVVUxSVprNVhnOFVXYzNXWlpEX3cwbXRlX3o0MFJNRUlGZw?oc=5",
+      "source": "Reuters Vaccines / Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 7,
+      "published_at": "2026-12-08T09:49:25+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "インド",
+      "source_location": {
+        "key": "united kingdom",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "Reuters"
+      },
+      "plot": {
+        "source": {
+          "key": "united kingdom",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "Reuters"
+        },
+        "target": {
+          "key": "india",
+          "name_ja": "インド",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "region": "Asia",
+          "label": "インド"
+        }
+      },
+      "location": {
+        "key": "india",
+        "name_ja": "インド",
+        "lat": 28.6139,
+        "lng": 77.209,
+        "region": "Asia",
+        "label": "インド"
+      },
+      "region": "Asia",
+      "country": "インド",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Reuters Vaccines / Immunization"
       ]
     },
     {
@@ -876,7 +1010,7 @@
       ]
     },
     {
-      "id": "ecacd2f066de1e71",
+      "id": "a5f776bfe1a46320",
       "title": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "summary": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "summary_ai": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
@@ -884,12 +1018,12 @@
       "summary_original": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "summary_ai_original": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kZEZBb2NJVTllVkFDVGpNTWFieUd2RVVsaC1oRG1OUm9LUGk2VWdCc2RFZUVpc054YVhHeFREZmNDSXpqRHZkVVZUR2MzYkVKSWVkVkwzd0pxbmd1RU5hZ1J0bUo4V1R6?oc=5",
-      "source": "JAMA vaccines",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FVWZydEEwU2NsOUxDLUF0QXZsVm0xaVNCV2VmY3BDWVBwdk9pd1NfRDc5OFAya0RwdVpMRVlzZ2lBN1FFVFNiUkpJQ21WWE54VmJ4RlptMnozMkZrcVBsTUtXVDZ3ZzZRUVViVVE0aFQ5b0xEcV9od1FRNVFhZw?oc=5",
+      "source": "JAMA Network vaccines",
       "source_type": "academic",
       "source_tier": "Tier 3",
-      "source_priority": 9,
-      "published_at": "2026-12-02T16:26:16+00:00",
+      "source_priority": 8,
+      "published_at": "2026-12-02T16:26:22+00:00",
       "topics": [
         "research"
       ],
@@ -905,7 +1039,7 @@
         "lat": 38.9072,
         "lng": -77.0369,
         "region": "North America",
-        "label": "JAMA"
+        "label": "JAMA Network"
       },
       "plot": {
         "source": {
@@ -914,7 +1048,7 @@
           "lat": 38.9072,
           "lng": -77.0369,
           "region": "North America",
-          "label": "JAMA"
+          "label": "JAMA Network"
         },
         "target": {
           "key": "unknown",
@@ -1277,138 +1411,6 @@
       ]
     },
     {
-      "id": "be0ee4aae0ecf49b",
-      "title": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
-      "summary": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
-      "summary_ai": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
-      "title_original": "RSV Immunization Effectiveness and Safety for the 2026-2027 Respiratory Season",
-      "summary_original": "RSV Immunization Effectiveness and Safety for the 2026-2027 Respiratory Season",
-      "summary_ai_original": "RSV Immunization Effectiveness and Safety for the 2026-2027 Respiratory Season",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSlFYb1RQYkkyM3Q3NmdyOUlNQ24xaTY0R2hjeFM2REdvd3lKTjF1Q3d2MTFVeS1OZnJKcmpmWEx4NVdXbmFYNDlBNDZidHJLOE0yR0ZRbHRBdXR6RTNMamhTX2pDTVd1N2NEN3M3aFJob005ME1CYlVNM0l5WUtJUHh2Qmg1SVJzVk1rX0htX1hNbGpwQjlZQ2VHb0gxNVktalVlMjQzQVc?oc=5",
-      "source": "JAMA vaccines",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 9,
-      "published_at": "2026-12-01T16:09:58+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [
-        "safety"
-      ],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "JAMA"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "JAMA"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "JAMA vaccines"
-      ]
-    },
-    {
-      "id": "9e1b8c4c4ae33c23",
-      "title": "More than 6 million UK adults would refuse vaccinations, study suggests - The Guardian",
-      "summary": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
-      "summary_ai": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
-      "title_original": "More than 6 million UK adults would refuse vaccinations, study suggests - The Guardian",
-      "summary_original": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
-      "summary_ai_original": "More than 6 million UK adults would refuse vaccinations, study suggests The Guardian",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMGk5VnN6WXY1M0Z5eXFBc0w0bFByVzB3RmdrenBab08wUllJaS1ZTTkwU0VBa0stU1VSczNoazM0YzI3SWNtSk5nV0ZYWUlYLXRBb014aUJGdml2cUJEbUVtQlZ6ZEM3ejJTTjNQZDFud3BSTzQ2d3UzOG1SaGtmNjVneG4zbkZtZ3FmT2JUb0dVbjdTQl80bENhOHJOVDRPN0hOSEUzZkJkdlZmSVRn?oc=5",
-      "source": "Guardian Vaccines / Immunization",
-      "source_type": "media",
-      "source_tier": "Tier 2",
-      "source_priority": 7,
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "英国",
-      "source_location": {
-        "key": "united kingdom",
-        "name_ja": "英国",
-        "lat": 51.5074,
-        "lng": -0.1278,
-        "region": "Europe",
-        "label": "The Guardian"
-      },
-      "plot": {
-        "source": {
-          "key": "united kingdom",
-          "name_ja": "英国",
-          "lat": 51.5074,
-          "lng": -0.1278,
-          "region": "Europe",
-          "label": "The Guardian"
-        },
-        "target": {
-          "key": "uk",
-          "name_ja": "英国",
-          "lat": 51.5074,
-          "lng": -0.1278,
-          "region": "Europe",
-          "label": "英国"
-        }
-      },
-      "location": {
-        "key": "uk",
-        "name_ja": "英国",
-        "lat": 51.5074,
-        "lng": -0.1278,
-        "region": "Europe",
-        "label": "英国"
-      },
-      "region": "Europe",
-      "country": "英国",
-      "lat": 51.5074,
-      "lng": -0.1278,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Guardian Vaccines / Immunization"
-      ]
-    },
-    {
       "id": "370c9ea84bf5d699",
       "title": "CPHIA 2026 Closes in Addis Ababa: Africa Commits to Finance, Make and Lead its Own Health",
       "summary": "The continent’s largest-ever public health gathering brought together Heads of State, all seven candidates for WHO Director-General and 29,000 participants from 135 countries, as governments committed new resources to health sovereignty and pledged to report back on delivery. Addis Ababa, 27 November 2026 – A commitment to prioritise the recovery of Sudan’s war-affected health system, […] The post CPHIA 2026 Closes in Addis Ababa: Africa Commits to Finance, Make and Lead its Own Health appeared first on Africa CDC .",
@@ -1618,6 +1620,73 @@
       ]
     },
     {
+      "id": "e81b1b64f9569af2",
+      "title": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu - SSRN eLibrary",
+      "summary": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu SSRN eLibrary",
+      "summary_ai": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu SSRN eLibrary",
+      "title_original": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu - SSRN eLibrary",
+      "summary_original": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu SSRN eLibrary",
+      "summary_ai_original": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu SSRN eLibrary",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2TjlWc2thd2hyUTZQWU1yc0w0QlJONHRpT0tqRGVkVzc1QmhRd09BUWF6UTdzMFZSMXVjNV9JckJPY19oZ3RwWDVwTnppYmV4d3JrOWdrX08zU0NsV2R3ZVRIWkVRMHVNN25RdE1SSUo1dFZzSV9V?oc=5",
+      "source": "SSRN vaccine preprints",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 6,
+      "published_at": "2026-11-26T06:07:29+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "covid"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "SSRN"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "SSRN"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "SSRN vaccine preprints"
+      ]
+    },
+    {
       "id": "8e9885df952fd40d",
       "title": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S - Oxford Academic",
       "summary": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
@@ -1684,149 +1753,6 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "Clinical Infectious Diseases"
-      ]
-    },
-    {
-      "id": "5e90cc9f5d3daaf1",
-      "title": "CPHIA 2026 Opens with Focus on Health Sovereignty and Action",
-      "summary": "Addis Ababa, Ethiopia, 23 November 2026 – African Heads of State and Government gathered to open the Fifth International Conference on Public Health in Africa (CPHIA 2026), calling for greater domestic investment, national ownership and accountability to advance the continent’s health security and sovereignty. Co-hosted by the Africa Centres for Disease Control and Prevention (Africa […] The post CPHIA 2026 Opens with Focus on Health Sovereignty and Action appeared first on Africa CDC .",
-      "summary_ai": "Addis Ababa, Ethiopia, 23 November 2026 – African Heads of State and Government gathered to open the Fifth International Conference on Public Health in Africa (CPHIA 2026), calling for greater domestic investment, national ownership and accountability to advance the continent’s health security and sovereignty. Running",
-      "title_original": "CPHIA 2026 Opens with Focus on Health Sovereignty and Action",
-      "summary_original": "Addis Ababa, Ethiopia, 23 November 2026 – African Heads of State and Government gathered to open the Fifth International Conference on Public Health in Africa (CPHIA 2026), calling for greater domestic investment, national ownership and accountability to advance the continent’s health security and sovereignty. Co-hosted by the Africa Centres for Disease Control and Prevention (Africa […] The post CPHIA 2026 Opens with Focus on Health Sovereignty and Action appeared first on Africa CDC .",
-      "summary_ai_original": "Addis Ababa, Ethiopia, 23 November 2026 – African Heads of State and Government gathered to open the Fifth International Conference on Public Health in Africa (CPHIA 2026), calling for greater domestic investment, national ownership and accountability to advance the continent’s health security and sovereignty. Running",
-      "article_text_original": "Addis Ababa, Ethiopia, 23 November 2026 – African Heads of State and Government gathered to open the Fifth International Conference on Public Health in Africa (CPHIA 2026), calling for greater domestic investment, national ownership and accountability to advance the continent’s health security and sovereignty. Co-hosted by the Africa Centres for Disease Control and Prevention (Africa CDC) and the Government of Ethiopia, the conference opened at the Addis International Convention Centre (AICC). Highlights included the launch of the African Union Champions’ Roadmap on reproductive, maternal and child health, the presentation of the Artificial Intelligence and Digital Health Championship, and recognition of outstanding contributions to public health. The opening brought together H.E. Abiy Ahmed Ali (PhD), the Prime Minister of the Federal Democratic Republic of Ethiopia; H.E. Évariste Ndayishimiye, the President of the Republic of Burundi and Chairperson of the African Union; H.E. Samia Suluhu Hassan, the President of the United Republic of Tanzania; H.E. Dr Julius Maada Bio, the President of the Republic of Sierra Leone; H.E. Mahmoud Ali Youssouf, the Chairperson of the African Union Commission; and H.E. Dr Jean Kaseya, the Africa CDC Director General, alongside ministers, senior government representatives, public health leaders and partners. Running from 23 to 27 November under the theme “Africa’s Health Security and Sovereignty: Transformation from Health Dependency and Vulnerability to Ownership and Resilience,” the conference comes amid declining external health financing and persistent public health threats, underscoring the need for stronger national institutions and sustainable health financing. Africa CDC calls for greater African ownership In his welcome address, Dr. Jean Kaseya emphasised the responsibilities that accompany health sovereignty, including good governance and accountability. “CPHIA is not a conference. CPHIA is a movement, a movement for Africa’s security and sovereignty. We in Africa understood that sovereignty is coming with responsibility. Responsibility is coming with good governance, trust and accountability,” he said. This year’s conference coincides with a decade of Africa CDC’s work in advancing continental public health cooperation, supporting Member States in disease surveillance, emergency preparedness and response, workforce development and regional coordination. Advancing maternal and child health The opening featured the launch of the African Union Champions’ Continental Roadmap on Reproductive, Maternal, Newborn, Child and Adolescent Health (RMNCAH) 2026–2030, championed by President Hassan.The roadmap seeks to accelerate progress towards three objectives, known as the Three Zeros: zero home deliveries, zero preventable maternal and newborn deaths, and zero unvaccinated children. “The success of this roadmap will depend on effective national implementation, and I therefore call upon all African Union Member States to designate empowered national focal points and integrate the Three Zeros into their existing national health strategies,” President Hassan said. She called for expanded access to skilled, respectful maternity care and routine childhood vaccination, particularly in underserved communities. Drawing on Tanzania’s experience in strengthening health infrastructure and services, she announced an initial commitment of 60 scholarships for specialised training in midwifery, anaesthesia, obstetrics and gynaecology and neonatal care, alongside shorter competency-based training opportunities. Artificial intelligence and digital health Ethiopia, under H.E Prime Minister Dr Abiy Ahmed, presented its African Union Artificial Intelligence and Digital Health Championship, promoting African-led innovation, connected health systems and responsible health data use. A documentary showcased Ethiopia’s investments in digital public infrastructure, electronic health records, community-level digital health systems and artificial intelligence capabilities. Dr Abiy highlighted how technology could improve access to specialist care and overcome geographical and workforce constraints. “A midwife in a remote district should be able to consult a specialist when complications arise. A doctor in a regional hospital should be able to share an image for expert review. And a patient’s medical record should follow them securely from one facility to the next. Distance should no longer mean working alone,” he said. Dr Abiy called for greater investment in African research institutions, laboratories, professional training and locally developed technologies. He also identified three priorities for continental cooperation: establishing centres of medical excellence, strengthening collective purchasing of African-produced medicines and health products, and improving accountability for implementation. Sierra Leone reports progress on maternal and child health President Bio presented results from Sierra Leone’s national campaign to reduce preventable maternal and child deaths and reach children who have missed routine vaccination. Under the campaign, the Ministry of Health, hospitals and district teams conduct weekly reviews of maternal and child deaths to identify contributing factors, assign corrective actions and monitor progress. President Bio reported that maternal deaths had declined by about 34% and child deaths by 12% compared with the corresponding period of the previous year. The campaign had also reached 10,764 previously unvaccinated children, exceeding its target. However, progress remains uneven, particularly in Freetown, where maternal deaths have increased and delays in referral and emergency care persist. The President stressed the need to strengthen emergency obstetric care, improve ambulance referrals and ensure that health facilities have trained personnel, blood supplies and essential medicines. He reaffirmed Sierra Leone’s commitment to increasing domestic health financing through its national health compact and offered to share the country’s emergency response expertise, drawing on lessons from the 2014 Ebola outbreak. Dr Bio also invited African leaders and health teams to learn from Sierra Leone’s weekly accountability reviews. African Union urges greater domestic investment H.E Mahmoud Ali Youssouf, African Union Commission Chairperson called for renewed efforts to meet the Abuja Declaration target of allocating at least 15% of national budgets to health, alongside greater efficiency and accountability in public spending. He emphasised the need to accelerate local pharmaceutical and vaccine manufacturing, invest in African research and innovation, and strengthen the African Medicines Agency, while leveraging the African Continental Free Trade Area and pooled procurement to develop continental health industries. Other priorities included strengthening disease surveillance, early-warning systems, emergency preparedness and the health workforce. The Chairperson stressed that these commitments must translate into better access to vaccines, quality maternal healthcare and timely, affordable treatment. Recognising contributions to public health The opening ceremony honoured African political leaders, scientists and global health partners for their contributions to public health. Presidential Awards for Health Transformation were presented to President Ndayishimiye, as well as Presidents João Lourenço of Angola, John Dramani Mahama of Ghana, Netumbo Nandi-Ndaitwah of Namibia and Dr Bio. Cameroonian scientist Professor Rose Gana Fomban Leke of the University of Yaoundé received the Distinguished Scientist Award for her contributions to malaria research and immunisation. Extraordinary Global Health Leadership Awards went to Dr Sania Nishtar of Gavi, Dr Richard Hatchett of the Coalition for Epidemic Preparedness Innovations (CEPI) and Dr Philippe Duneton of Unitaid, recognising their contributions to vaccine access, epidemic preparedness and equitable access to essential health technologies. ### About Africa CDC Africa CDC is the public health agency of the African Union. As an autonomous institution, Africa CDC supports AU Member States in strengthening health systems, improving disease surveillance, and enhancing emergency preparedness and response. For more information, visit: http://www.africacdc.org and follow Africa CDC on LinkedIn, X, Facebook, and YouTube. Media enquiries: Directorate of Communications and Public Information, Africa CDC | Email: communications@africacdc.org",
-      "link": "https://africacdc.org/news-item/cphia-2026-opens-with-focus-on-health-sovereignty-and-action/",
-      "source": "Africa CDC News",
-      "source_type": "official",
-      "source_tier": "Tier 1",
-      "source_priority": 8,
-      "published_at": "2026-11-24T07:38:30+00:00",
-      "topics": [
-        "communication",
-        "policy",
-        "research"
-      ],
-      "policy_tags": [
-        "communication",
-        "financing",
-        "outbreak_response"
-      ],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "エチオピア",
-      "source_location": {
-        "key": "ethiopia",
-        "name_ja": "エチオピア",
-        "lat": 8.9806,
-        "lng": 38.7578,
-        "region": "Africa",
-        "label": "Africa CDC / Addis Ababa"
-      },
-      "plot": {
-        "source": {
-          "key": "ethiopia",
-          "name_ja": "エチオピア",
-          "lat": 8.9806,
-          "lng": 38.7578,
-          "region": "Africa",
-          "label": "Africa CDC / Addis Ababa"
-        },
-        "target": {
-          "key": "ethiopia",
-          "name_ja": "エチオピア",
-          "lat": 8.9806,
-          "lng": 38.7578,
-          "region": "Africa",
-          "label": "エチオピア"
-        }
-      },
-      "location": {
-        "key": "ethiopia",
-        "name_ja": "エチオピア",
-        "lat": 8.9806,
-        "lng": 38.7578,
-        "region": "Africa",
-        "label": "エチオピア"
-      },
-      "region": "Africa",
-      "country": "エチオピア",
-      "lat": 8.9806,
-      "lng": 38.7578,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Africa CDC News"
-      ]
-    },
-    {
-      "id": "b203032395d3e625",
-      "title": "Africa CDC Launches Health Law and Preparedness Consortium to Strengthen Preparedness and Response",
-      "summary": "New initiative connects legal expertise, research and public health practice to advance Africa’s health security and sovereignty. Addis Ababa, Ethiopia, 24 November 2026 – A newly established health law and preparedness consortium will support African countries in addressing legal, regulatory and institutional barriers to timely and effective responses to public health emergencies. Launched at the […] The post Africa CDC Launches Health Law and Preparedness Consortium to Strengthen Preparedness and Response appeared first on Africa CDC .",
-      "summary_ai": "Launched at the Fifth International Conference on Public Health in Africa (CPHIA 2026) at the Addis International Convention Centre by the Africa Centres for Disease Control and Prevention (Africa CDC), through its Division of Legal Affairs and Dispute Settlement, in collaboration with the Coalition for Epidemic Prepar",
-      "title_original": "Africa CDC Launches Health Law and Preparedness Consortium to Strengthen Preparedness and Response",
-      "summary_original": "New initiative connects legal expertise, research and public health practice to advance Africa’s health security and sovereignty. Addis Ababa, Ethiopia, 24 November 2026 – A newly established health law and preparedness consortium will support African countries in addressing legal, regulatory and institutional barriers to timely and effective responses to public health emergencies. Launched at the […] The post Africa CDC Launches Health Law and Preparedness Consortium to Strengthen Preparedness and Response appeared first on Africa CDC .",
-      "summary_ai_original": "Launched at the Fifth International Conference on Public Health in Africa (CPHIA 2026) at the Addis International Convention Centre by the Africa Centres for Disease Control and Prevention (Africa CDC), through its Division of Legal Affairs and Dispute Settlement, in collaboration with the Coalition for Epidemic Prepar",
-      "article_text_original": "New initiative connects legal expertise, research and public health practice to advance Africa’s health security and sovereignty. Addis Ababa, Ethiopia, 24 November 2026 – A newly established health law and preparedness consortium will support African countries in addressing legal, regulatory and institutional barriers to timely and effective responses to public health emergencies. Launched at the Fifth International Conference on Public Health in Africa (CPHIA 2026) at the Addis International Convention Centre by the Africa Centres for Disease Control and Prevention (Africa CDC), through its Division of Legal Affairs and Dispute Settlement, in collaboration with the Coalition for Epidemic Preparedness Innovations (CEPI), the Africa CDC Health Law and Preparedness Consortium brings together legal experts, academics, researchers, public health professionals and regional and international institutions. Investments in laboratories, vaccines, surveillance, health financing and the health workforce depend on enabling legal frameworks. The Consortium will support countries address legal barriers to timely decision-making, emergency funding, cross-border health data sharing, deployment of response personnel and access to vaccines, medicines and other lifesaving medical countermeasures. “Strong legal and institutional frameworks are fundamental to Africa’s health security and sovereignty. Our Member States must be equipped not only with the scientific and technical capacities to respond to public health threats, but also with the enabling legal frameworks that allow them to act swiftly, effectively and collectively,” said Dr Raji Tajudeen, Acting Deputy Director General of Africa CDC. Turning legal preparedness into action The Consortium will focus on three priority areas: - Legal preparedness assessments and reform: Supporting Member States to review existing laws, institutional mandates and regulatory arrangements, identify gaps and prioritise reforms. - Research, legal cooperation and implementation support: Drawing on academic evidence, comparative legal research and country experiences to develop practical legislative, policy and regulatory solutions. - Capacity building in health law and preparedness: Strengthening the skills of legal advisers, regulators, researchers, public health professionals and institutions to apply legal frameworks effectively. Monina Vierneza, General Counsel and Executive Director for Legal, Compliance, Risk and Assurance at CEPI, stressed the importance of delivering practical results for countries. “The establishment of this Consortium is only the beginning,” she said. “Its success should be measured not by the number of meetings we convene or reports we produce, but by whether its work helps countries solve real problems, strengthen their legal and institutional frameworks and respond more effectively when the next health threat emerges.” Connecting legal expertise to country needs The launch brought together Member State representatives, legal practitioners, academics, researchers, public health experts and development partners from all five regions of Africa, as well as North America and international organisations, reflecting common law, civil law and mixed legal traditions. Participating academic institutions included the University of Kinshasa (Democratic Republic of the Congo), the University of Global Health Equity (Rwanda), Addis Ababa University (Ethiopia), the University of Carthage (Tunisia), Makerere University (Uganda), the University of the Western Cape (South Africa) and the University of Ibadan (Nigeria). Representation from partner institutions, included the International Development Law Organization (IDLO), University of Singapore, the University of Ottawa and Toronto Metropolitan University (Canada), the Pan American Health Organization (PAHO), UNICEF, the United States Centers for Disease Control and Prevention (US CDC) and the O’Neill Institute for National and Global Health Law at Georgetown University (United States). Discussions covered right to health, health data governance and cross-border data sharing, artificial intelligence, intellectual property, technology transfer, equitable access to medicines and medical technologies, and legal preparedness in conflict-affected settings. Participants emphasised the importance of practical training, comparative legal research and stronger collaboration between legal and public health professionals to identify and address barriers before emergencies occur. Bethlehem Arega, Acting Head of Legal Affairs and Dispute Settlement at Africa CDC, cited Rwanda’s response to the 2024 Marburg virus disease outbreak as an example of how effective legal and regulatory arrangements can enable timely decisions during emergencies, including the authorisation of clinical trials. “Lawyers are usually called into the room when there is a dispute. We want to change that. We see law as an enabler of public health, and legal expertise must be part of preparedness before an emergency occurs, during the response and afterwards, when countries assess what worked, what failed and what must change” she said. She added that emergency powers must be exercised lawfully and proportionately, with appropriate safeguards to protect individual rights while advancing public health. Strengthening Africa’s voice in global health law Despite considerable legal expertise across African universities, research institutions, governments and regional bodies, opportunities for sustained collaboration and knowledge exchange remain limited. The Consortium seeks to establish a complementary and collaborative system of academic and institutional cooperation, built on joint research, knowledge sharing Health and institutional cooperation. It will strengthen African legal expertise, promote solutions adapted to national contexts, advance Member State ownership and amplify Africa’s voice in shaping regional and global health law and governance. We recognise that international academic and institutional partners have a critical role to play in shaping a shared agenda, facilitating the exchange of knowledge and expertise, and connecting African experiences with lessons and innovations from other regions. The Consortium therefore seeks to build bridges between institutions and bodies of knowledge in Africa and beyond, complementing existing efforts, and fostering a mutually reinforcing exchange of experience, expertise and solutions. The initiative builds on the work of Africa CDC’s Division of Legal Affairs and Dispute Settlement, which advises on institutional agreements, partnerships and governance, and supports Member States in strengthening their legal preparedness for public health emergencies, including addressing gaps in compliance with the International Health Regulations, in line with Article 3(c) of the Africa CDC Statute. Africa CDC will work with Member States and partners to develop the Consortium’s 2027–2029 roadmap, outlining collaborative research priorities and practical implementation arrangements. The first coordination meeting is planned for early 2027. Aligned with the CPHIA 2026 theme, “Africa’s Health Security and Sovereignty: Transformation from Health Dependency and Vulnerability to Ownership and Resilience,” the initiative reinforces Africa CDC’s commitment to ensuring that scientific, technical and operational preparedness is supported by effective legal and institutional frameworks. END About Africa CDC The Africa Centres for Disease Control and Prevention (Africa CDC) is the African Union’s autonomous public health agency. Established in 2016 and launched in 2017, it works with Member States to strengthen public health systems and improve disease prevention, preparedness and emergency response. Headquartered in Addis Ababa, it operates through five Regional Coordinating Centres. For more information, visit: http://www.africacdc.org and follow Africa CDC on LinkedIn, X, Facebook, and YouTube. Media enquiries: Directorate of Communications and Public Information, Africa CDC | Email: communications@africacdc.org",
-      "link": "https://africacdc.org/news-item/africa-cdc-launches-health-law-and-preparedness-consortium-to-strengthen-preparedness-and-response/",
-      "source": "Africa CDC News",
-      "source_type": "official",
-      "source_tier": "Tier 1",
-      "source_priority": 8,
-      "published_at": "2026-11-24T07:27:34+00:00",
-      "topics": [
-        "communication",
-        "policy",
-        "research"
-      ],
-      "policy_tags": [
-        "approval",
-        "communication",
-        "financing",
-        "outbreak_response"
-      ],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "シンガポール",
-      "source_location": {
-        "key": "ethiopia",
-        "name_ja": "エチオピア",
-        "lat": 8.9806,
-        "lng": 38.7578,
-        "region": "Africa",
-        "label": "Africa CDC / Addis Ababa"
-      },
-      "plot": {
-        "source": {
-          "key": "ethiopia",
-          "name_ja": "エチオピア",
-          "lat": 8.9806,
-          "lng": 38.7578,
-          "region": "Africa",
-          "label": "Africa CDC / Addis Ababa"
-        },
-        "target": {
-          "key": "singapore",
-          "name_ja": "シンガポール",
-          "lat": 1.3521,
-          "lng": 103.8198,
-          "region": "Asia",
-          "label": "シンガポール"
-        }
-      },
-      "location": {
-        "key": "singapore",
-        "name_ja": "シンガポール",
-        "lat": 1.3521,
-        "lng": 103.8198,
-        "region": "Asia",
-        "label": "シンガポール"
-      },
-      "region": "Asia",
-      "country": "シンガポール",
-      "lat": 1.3521,
-      "lng": 103.8198,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Africa CDC News"
       ]
     }
   ]
