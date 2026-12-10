@@ -1,9 +1,9 @@
 {
   "title": "ワクチン・予防接種ダッシュボード（試行版）",
   "description": "ワクチンの研究開発、予防接種政策、ワクチンコミュニケーションに関する最新情報をモニタリングするダッシュボード。",
-  "generated_at": "2026-12-09T05:36:54.739786+00:00",
-  "item_count": 19,
-  "archive_count": 699,
+  "generated_at": "2026-12-10T09:26:29.405265+00:00",
+  "item_count": 18,
+  "archive_count": 700,
   "days_back": 14,
   "plot_mode_default": "source",
   "feed_status": [
@@ -75,14 +75,14 @@
       "name": "Africa CDC News",
       "url": "https://africacdc.org/feed/",
       "status": "ok",
-      "seen": 4,
+      "seen": 2,
       "kept": 1
     },
     {
       "name": "PAHO News",
       "url": "https://www.paho.org/en/rss.xml",
       "status": "ok",
-      "seen": 8,
+      "seen": 7,
       "kept": 0
     },
     {
@@ -110,8 +110,8 @@
       "name": "BMJ",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abmj.com%20(policy%20OR%20trial%20OR%20effectiveness%20OR%20communication)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 2,
-      "kept": 1
+      "seen": 1,
+      "kept": 0
     },
     {
       "name": "Vaccine journal",
@@ -194,7 +194,7 @@
       "name": "JAMA vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjama%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 5,
+      "seen": 8,
       "kept": 1
     },
     {
@@ -230,41 +230,41 @@
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Amedrxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "seen": 1,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "bioRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abiorxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 1,
       "kept": 0
     },
     {
       "name": "CIDRAP Vaccines & Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization%20OR%20vaccination)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20confidence%20OR%20communication)%20site%3Acidrap.umn.edu&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 22,
-      "kept": 1
+      "seen": 25,
+      "kept": 2
     },
     {
       "name": "Reuters Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 43,
+      "seen": 81,
       "kept": 4
     },
     {
       "name": "AP Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aapnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 29,
+      "seen": 13,
       "kept": 0
     },
     {
       "name": "BBC Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Abbc.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 39,
+      "seen": 54,
       "kept": 0
     },
     {
@@ -278,42 +278,41 @@
       "name": "STAT Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Astatnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 17,
+      "seen": 22,
       "kept": 0
     },
     {
       "name": "Nature News Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anature.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 26,
+      "seen": 24,
       "kept": 0
     },
     {
       "name": "Science Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Ascience.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 9,
+      "seen": 10,
       "kept": 0
     },
     {
       "name": "New York Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anytimes.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 7,
+      "seen": 100,
       "kept": 0
     },
     {
       "name": "Guardian Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Atheguardian.com&hl=en-US&gl=GB&ceid=GB%3Aen",
-      "status": "ok",
-      "seen": 44,
-      "kept": 1
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(vaccine+OR+immunization)+(policy+OR+schedule+OR+approval+OR+trial+OR+communication)+site:theguardian.com&hl=en-GB&gl=GB&ceid=GB:en"
     },
     {
       "name": "Washington Post Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Awashingtonpost.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 17,
+      "seen": 21,
       "kept": 1
     },
     {
@@ -327,63 +326,62 @@
       "name": "日経 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Anikkei.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 10,
+      "seen": 9,
       "kept": 0
     },
     {
       "name": "朝日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Aasahi.com&hl=ja&gl=JP&ceid=JP%3Aja",
-      "status": "ok",
-      "seen": 7,
-      "kept": 0
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%E3%83%AF%E3%82%AF%E3%83%81%E3%83%B3%20OR%20%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE)%20(%E6%94%BF%E7%AD%96%20OR%20%E6%89%BF%E8%AA%8D%20OR%20%E6%8E%A5%E7%A8%AE%20OR%20%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%20OR%20%E7%A0%94%E7%A9%B6%20OR%20%E5%BA%83%E5%A0%B1)%20site%3Aasahi.com&hl=ja&gl=JP&ceid=JP%3Aja"
     },
     {
       "name": "読売新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Ayomiuri.co.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 48,
+      "seen": 32,
       "kept": 1
     },
     {
       "name": "毎日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Amainichi.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 8,
+      "seen": 15,
       "kept": 0
     },
     {
       "name": "JAMA Network vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 7,
+      "seen": 10,
       "kept": 1
     },
     {
       "name": "JAMA Pediatrics vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjamapediatrics&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 0,
+      "seen": 1,
       "kept": 0
     },
     {
       "name": "Clinical Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fcid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 1,
       "kept": 1
     },
     {
       "name": "Journal of Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fjid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
       "name": "Open Forum Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fofid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 4,
+      "seen": 5,
       "kept": 4
     },
     {
@@ -453,28 +451,95 @@
       "name": "Journal of Travel Medicine vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fjtm&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 2,
       "kept": 1
     },
     {
       "name": "SSRN vaccine preprints",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Apapers.ssrn.com%20(effectiveness%20OR%20safety%20OR%20policy%20OR%20trial)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
-      "kept": 1
+      "seen": 1,
+      "kept": 0
     }
   ],
   "weekly_ai_summary": {
-    "generated_at": "2026-12-09T05:36:54.739786+00:00",
+    "generated_at": "2026-12-10T09:26:29.405265+00:00",
     "period_days": 7,
-    "policy_count": 2,
-    "academic_count": 6,
+    "policy_count": 3,
+    "academic_count": 2,
     "status": "ok",
     "model": "gpt-4o-mini",
-    "policy_summary": "M-M-R IIワクチンは、12ヶ月以上の個人に対する麻疹、流行性耳下腺炎、風疹の予防のための活性免疫化を目的として承認されました。パンデミックの低迷からワクチンへの信頼が回復していますが、共和党支持者の間では依然として低い状況です。",
-    "academic_summary": "メニンギコックスB型ワクチン（4CMenB）と13価肺炎球菌ワクチンを健康なアメリカの乳児に同時接種した際の安全性と免疫原性についての無作為化対照試験が報告されています。また、HPVワクチンの接種開始年齢を9-10歳に変更した場合の接種率への影響についての研究も行われています。"
+    "policy_summary": "上院議員がHHSのワクチン委員会に対するGAOの調査を求めている。ワクチンへの信頼はパンデミックの低迷から回復しているが、共和党支持者の間では依然として低い。",
+    "academic_summary": "メニンギコックスB型ワクチン（4CMenB）と13価肺炎球菌ワクチンを健康なアメリカの乳児に同時接種した際の安全性と免疫原性に関する無作為化対照試験が報告された。サーバーエラーにより、他の学術的な情報は入手できなかった。"
   },
   "items": [
+    {
+      "id": "69790a83646a6fc9",
+      "title": "Senators push GAO to investigate HHS vaccine committees under Kennedy - CIDRAP",
+      "summary": "Senators push GAO to investigate HHS vaccine committees under Kennedy CIDRAP",
+      "summary_ai": "Senators push GAO to investigate HHS vaccine committees under Kennedy CIDRAP",
+      "title_original": "Senators push GAO to investigate HHS vaccine committees under Kennedy - CIDRAP",
+      "summary_original": "Senators push GAO to investigate HHS vaccine committees under Kennedy CIDRAP",
+      "summary_ai_original": "Senators push GAO to investigate HHS vaccine committees under Kennedy CIDRAP",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQWFVVnpJdTNHc1VhQmVFa2lWNGp3aGlQQVVOWjl4dXhLZ2hrU2hFc3RJRW1zUE1BX2x3RWV2bkFJVW8tMGxBZkZ6X1VqOGxpVHZFanpGTDg5U1l1eG1yUXAtY1FIV3BfRXNoeTM4TnZlTDUzQU9XcDllN21zRHY2QzJnelE0cDVtRTRrT01yV0dzdVA0N25kTFBlajRhOEpxdDQ0VF9Qam5SUTcybUI4b0NOUE0wVFBJ?oc=5",
+      "source": "CIDRAP Vaccines & Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 8,
+      "published_at": "2026-12-09T20:05:00+00:00",
+      "topics": [
+        "policy"
+      ],
+      "policy_tags": [
+        "recommendation"
+      ],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "CIDRAP / Minnesota"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "CIDRAP / Minnesota"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "CIDRAP Vaccines & Immunization"
+      ]
+    },
     {
       "id": "775efbca3df15690",
       "title": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China - CIDRAP",
@@ -675,6 +740,71 @@
       ]
     },
     {
+      "id": "d440550b9a4884b9",
+      "title": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
+      "summary": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
+      "summary_ai": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
+      "title_original": "Heterogeneity in pre-vaccination population immunity can contribute to variability in vaccine effectiveness estimates - medRxiv",
+      "summary_original": "Heterogeneity in pre-vaccination population immunity can contribute to variability in vaccine effectiveness estimates medRxiv",
+      "summary_ai_original": "Heterogeneity in pre-vaccination population immunity can contribute to variability in vaccine effectiveness estimates medRxiv",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QLUtLQnJWbHc3bTdKMUFmZ0dVWXptZTdEcWtvdGExSE1vdUR2Wi1TMExCZlh6d2dWM3U1U0dRRnJxb1dfS3d0VnAwLTlYSkx1ZGM3MHYzSHNLSmdzd09JY0VTaFV4VXZmTkpqVEZZZw?oc=5",
+      "source": "medRxiv vaccines",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-07T21:32:19+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "medRxiv"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "medRxiv"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "medRxiv vaccines"
+      ]
+    },
+    {
       "id": "fb1d5ff145e16804",
       "title": "Measles, Mumps, and Rubella Virus Vaccine Live",
       "summary": "Product approval information for the Measles, Mumps, and Rubella Virus Vaccine, Live also known as M-M-R II.",
@@ -813,71 +943,6 @@
       ]
     },
     {
-      "id": "cc24dde53ea7a718",
-      "title": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds - The Guardian",
-      "summary": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds The Guardian",
-      "summary_ai": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds The Guardian",
-      "title_original": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds - The Guardian",
-      "summary_original": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds The Guardian",
-      "summary_ai_original": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds The Guardian",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdktNQUEwTHJmLTAzaHBMMWxIbFMyMWRtX0VxRE5yTGY4YWJoLXZFZ1BzR09RM1JwcmZlMk1jaF9Rc0xDQmQyR0VQRmFzS1JYTFp0cUtCMnpqbkJYWEdHREtIdnV1RVZTeVFNTHl4N3dycmVOOXVjNTZGakdxNFlQNzZZVmtLVmN2bTNDWkJsd19Qak01YUViZWJGZzlyQzRoN0F2Y0g1MlN0empDSVRlU3dhRDBaRDZVZXliUmtLZy1QaFEwdU1oYVJDRkFQWFh1dU9Md0NEOUE4c0tTOU1GSEF3MlZJNHIyZ19BcnhXVQ?oc=5",
-      "source": "Guardian Vaccines / Immunization",
-      "source_type": "media",
-      "source_tier": "Tier 2",
-      "source_priority": 7,
-      "published_at": "2026-12-04T07:00:00+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united kingdom",
-        "name_ja": "英国",
-        "lat": 51.5074,
-        "lng": -0.1278,
-        "region": "Europe",
-        "label": "The Guardian"
-      },
-      "plot": {
-        "source": {
-          "key": "united kingdom",
-          "name_ja": "英国",
-          "lat": 51.5074,
-          "lng": -0.1278,
-          "region": "Europe",
-          "label": "The Guardian"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Guardian Vaccines / Immunization"
-      ]
-    },
-    {
       "id": "436175149ddc4b52",
       "title": "Vaccine confidence rebounds from pandemic low, but not among Republicans - The Washington Post",
       "summary": "Vaccine confidence rebounds from pandemic low, but not among Republicans The Washington Post",
@@ -1010,7 +1075,7 @@
       ]
     },
     {
-      "id": "a5f776bfe1a46320",
+      "id": "ecacd2f066de1e71",
       "title": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "summary": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "summary_ai": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
@@ -1018,12 +1083,12 @@
       "summary_original": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "summary_ai_original": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age A Cluster Randomized Clinical Trial",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FVWZydEEwU2NsOUxDLUF0QXZsVm0xaVNCV2VmY3BDWVBwdk9pd1NfRDc5OFAya0RwdVpMRVlzZ2lBN1FFVFNiUkpJQ21WWE54VmJ4RlptMnozMkZrcVBsTUtXVDZ3ZzZRUVViVVE0aFQ5b0xEcV9od1FRNVFhZw?oc=5",
-      "source": "JAMA Network vaccines",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kZEZBb2NJVTllVkFDVGpNTWFieUd2RVVsaC1oRG1OUm9LUGk2VWdCc2RFZUVpc054YVhHeFREZmNDSXpqRHZkVVZUR2MzYkVKSWVkVkwzd0pxbmd1RU5hZ1J0bUo4V1R6?oc=5",
+      "source": "JAMA vaccines",
       "source_type": "academic",
       "source_tier": "Tier 3",
-      "source_priority": 8,
-      "published_at": "2026-12-02T16:26:22+00:00",
+      "source_priority": 9,
+      "published_at": "2026-12-02T16:26:16+00:00",
       "topics": [
         "research"
       ],
@@ -1039,7 +1104,7 @@
         "lat": 38.9072,
         "lng": -77.0369,
         "region": "North America",
-        "label": "JAMA Network"
+        "label": "JAMA"
       },
       "plot": {
         "source": {
@@ -1048,7 +1113,7 @@
           "lat": 38.9072,
           "lng": -77.0369,
           "region": "North America",
-          "label": "JAMA Network"
+          "label": "JAMA"
         },
         "target": {
           "key": "unknown",
@@ -1145,6 +1210,71 @@
       ]
     },
     {
+      "id": "97bb7f6c5a1caf5c",
+      "title": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy - Oxford Academic",
+      "summary": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
+      "summary_ai": "Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
+      "title_original": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy - Oxford Academic",
+      "summary_original": "P-1177. Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
+      "summary_ai_original": "Comparisons of Population Effects of Pneumococcal Vaccination Programs in the United States and Canada — Considerations for Future Immunization Policy Oxford Academic",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtaXVfWWk4UnY1NGdoei1ZaEM4MDdoX3RMekN6VlpNSlVlYjJzUUdxTVJlbUJzQ1NqTlVuR0puZXRNUUo5ak05dXdYRm52bW1ZcFZDaFpianE0Qm9vbDZjRkJDSzlQd013Z1ZWN1FIMWpRV0Z2NWhQQ1k2T1FXdms?oc=5",
+      "source": "Open Forum Infectious Diseases",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "topics": [
+        "policy"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "米国",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "Open Forum Infectious Diseases"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "Open Forum Infectious Diseases"
+        },
+        "target": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "米国"
+        }
+      },
+      "location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "米国"
+      },
+      "region": "North America",
+      "country": "米国",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Open Forum Infectious Diseases"
+      ]
+    },
+    {
       "id": "4443a6d9b84312f9",
       "title": "LB-2401.5. Immunogenicity of a 25-Valent Pneumococcal Conjugate Vaccine Compared with PCV20 in Healthy Infants: Evaluating A Candidate to Improve Pneumococcal Coverage in a Phase 2 Trial - Oxford Academic",
       "summary": "LB-2401.5. Immunogenicity of a 25-Valent Pneumococcal Conjugate Vaccine Compared with PCV20 in Healthy Infants: Evaluating A Candidate to Improve Pneumococcal Coverage in a Phase 2 Trial Oxford Academic",
@@ -1166,71 +1296,6 @@
       "vaccines": [
         "pneumococcal"
       ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "Open Forum Infectious Diseases"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "Open Forum Infectious Diseases"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Open Forum Infectious Diseases"
-      ]
-    },
-    {
-      "id": "1bfefa76d5e3344c",
-      "title": "OA-2318.5. Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial - Oxford Academic",
-      "summary": "OA-2318.5. Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial Oxford Academic",
-      "summary_ai": "Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial Oxford Academic",
-      "title_original": "OA-2318.5. Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial - Oxford Academic",
-      "summary_original": "OA-2318.5. Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial Oxford Academic",
-      "summary_ai_original": "Impact of Switching Human Papillomavirus (HPV) Vaccine Initiation to Ages 9-10 on Vaccination Coverage: Results of A Cluster Randomized Controlled Trial Oxford Academic",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51enBSbGgyYUdPaml3emVPVER6R2R6U1FtM3FhZ3Bsdm5nUHd5RlMxbWdRaEplVXBpLXM2RlBaV0txem84T1JFNHdNY3dvQ1ljVURyRU1oZmVWMnNHRzVMRjZtd1FpRjhwakhWdUdvSzlCZzdTNS02enNIQ0pwZw?oc=5",
-      "source": "Open Forum Infectious Diseases",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
       "variants": [],
       "target_country": "不明",
       "source_location": {
@@ -1411,6 +1476,75 @@
       ]
     },
     {
+      "id": "8e9885df952fd40d",
+      "title": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S - Oxford Academic",
+      "summary": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
+      "summary_ai": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
+      "title_original": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S - Oxford Academic",
+      "summary_original": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
+      "summary_ai_original": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM3FDVjd6YlAxZFhQQm1JNHBEQm1JTE1kdTZ1RUJ6Y2xpN2pNUV81ZnprRnUtckYyM2lTV1J4UGxCMmF5SnNiUHJCMG9iQVdXbFZpbEJPVFBTbXNRbG5Ma3lzUy1yODByWHc2MUp4aUZfZW43SnJmM1JGZjJEOEtIdnF3?oc=5",
+      "source": "Clinical Infectious Diseases",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 8,
+      "published_at": "2026-11-27T23:31:00+00:00",
+      "topics": [
+        "policy"
+      ],
+      "policy_tags": [
+        "recommendation"
+      ],
+      "vaccines": [
+        "rotavirus"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "Clinical Infectious Diseases"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "Clinical Infectious Diseases"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Clinical Infectious Diseases"
+      ]
+    },
+    {
       "id": "370c9ea84bf5d699",
       "title": "CPHIA 2026 Closes in Addis Ababa: Africa Commits to Finance, Make and Lead its Own Health",
       "summary": "The continent’s largest-ever public health gathering brought together Heads of State, all seven candidates for WHO Director-General and 29,000 participants from 135 countries, as governments committed new resources to health sovereignty and pledged to report back on delivery. Addis Ababa, 27 November 2026 – A commitment to prioritise the recovery of Sudan’s war-affected health system, […] The post CPHIA 2026 Closes in Addis Ababa: Africa Commits to Finance, Make and Lead its Own Health appeared first on Africa CDC .",
@@ -1550,209 +1684,6 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "Reuters Vaccines / Immunization"
-      ]
-    },
-    {
-      "id": "529f05f2b2175539",
-      "title": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma - The Journal for ImmunoTherapy of Cancer",
-      "summary": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma The Journal for ImmunoTherapy of Cancer",
-      "summary_ai": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma The Journal for ImmunoTherapy of Cancer",
-      "title_original": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma - The Journal for ImmunoTherapy of Cancer",
-      "summary_original": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma The Journal for ImmunoTherapy of Cancer",
-      "summary_ai_original": "501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma The Journal for ImmunoTherapy of Cancer",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iTF9WRTNPcWk3akpXRFV1ZDFOLVRPLXpNbnFoUDhIZkt2N2lUTW5GT003TlZ3bkJiamNodVZUYWhMbklWUjVwNTUwQnp5anQ5cWM3SThrcw?oc=5",
-      "source": "BMJ",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 8,
-      "published_at": "2026-11-26T22:31:32+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [
-        "influenza"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united kingdom",
-        "name_ja": "英国",
-        "lat": 51.5074,
-        "lng": -0.1278,
-        "region": "Europe",
-        "label": "BMJ / London"
-      },
-      "plot": {
-        "source": {
-          "key": "united kingdom",
-          "name_ja": "英国",
-          "lat": 51.5074,
-          "lng": -0.1278,
-          "region": "Europe",
-          "label": "BMJ / London"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "BMJ"
-      ]
-    },
-    {
-      "id": "e81b1b64f9569af2",
-      "title": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu - SSRN eLibrary",
-      "summary": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu SSRN eLibrary",
-      "summary_ai": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu SSRN eLibrary",
-      "title_original": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu - SSRN eLibrary",
-      "summary_original": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu SSRN eLibrary",
-      "summary_ai_original": "1 Estimates of SARS-CoV-2 vaccine effectiveness against outpatient medically attended SARS-CoV-2 infection from April 2023 throu SSRN eLibrary",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2TjlWc2thd2hyUTZQWU1yc0w0QlJONHRpT0tqRGVkVzc1QmhRd09BUWF6UTdzMFZSMXVjNV9JckJPY19oZ3RwWDVwTnppYmV4d3JrOWdrX08zU0NsV2R3ZVRIWkVRMHVNN25RdE1SSUo1dFZzSV9V?oc=5",
-      "source": "SSRN vaccine preprints",
-      "source_type": "preprint",
-      "source_tier": "Tier 3",
-      "source_priority": 6,
-      "published_at": "2026-11-26T06:07:29+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [
-        "covid"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "SSRN"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "SSRN"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "SSRN vaccine preprints"
-      ]
-    },
-    {
-      "id": "8e9885df952fd40d",
-      "title": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S - Oxford Academic",
-      "summary": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
-      "summary_ai": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
-      "title_original": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S - Oxford Academic",
-      "summary_original": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
-      "summary_ai_original": "Estimated Impacts of Rotavirus Vaccine Recommendation Changes in the U.S Oxford Academic",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM3FDVjd6YlAxZFhQQm1JNHBEQm1JTE1kdTZ1RUJ6Y2xpN2pNUV81ZnprRnUtckYyM2lTV1J4UGxCMmF5SnNiUHJCMG9iQVdXbFZpbEJPVFBTbXNRbG5Ma3lzUy1yODByWHc2MUp4aUZfZW43SnJmM1JGZjJEOEtIdnF3?oc=5",
-      "source": "Clinical Infectious Diseases",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 8,
-      "published_at": "2026-11-25T08:00:00+00:00",
-      "topics": [
-        "policy"
-      ],
-      "policy_tags": [
-        "recommendation"
-      ],
-      "vaccines": [
-        "rotavirus"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "Clinical Infectious Diseases"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "Clinical Infectious Diseases"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Clinical Infectious Diseases"
       ]
     }
   ]
