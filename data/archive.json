@@ -1,10 +1,79 @@
 {
   "title": "ワクチン・予防接種ダッシュボード（試行版）",
   "description": "ワクチンの研究開発、予防接種政策、ワクチンコミュニケーションに関する最新情報をモニタリングするダッシュボード。",
-  "generated_at": "2026-12-15T15:22:04.154979+00:00",
-  "archive_count": 715,
+  "generated_at": "2026-12-16T09:29:03.654068+00:00",
+  "archive_count": 719,
   "days_back": 14,
   "items": [
+    {
+      "id": "6dabb02052cdeb46",
+      "title": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) - medRxiv",
+      "summary": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
+      "summary_ai": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
+      "title_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) - medRxiv",
+      "summary_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
+      "summary_ai_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxVTZGUUJTQkhkZ1YtUENJU0hfb056eVRGNFgtSjRjQURPQ1h4bnFXT01nb2dxdzNEazFqZ1N1Zm9NYk85emFZeWJHT0ZBdUNoTFZqWTZMbzVxVnR4clhDNG1iX3RHMG9RRHJxMUw4TQ?oc=5",
+      "source": "medRxiv vaccines",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-16T03:05:38+00:00",
+      "topics": [
+        "policy"
+      ],
+      "policy_tags": [
+        "schedule"
+      ],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "medRxiv"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "medRxiv"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "medRxiv vaccines"
+      ],
+      "first_seen_at": "2026-12-16T03:05:38+00:00",
+      "last_seen_at": "2026-12-16T09:29:54.240452+00:00"
+    },
     {
       "id": "d56cb77a3f21b1b4",
       "title": "COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds - CIDRAP",
@@ -19,7 +88,7 @@
       "source_type": "media",
       "source_tier": "Tier 2",
       "source_priority": 8,
-      "published_at": "2026-12-14T20:58:13+00:00",
+      "published_at": "2026-12-14T20:57:00+00:00",
       "topics": [
         "research"
       ],
@@ -72,7 +141,7 @@
         "CIDRAP Vaccines & Immunization"
       ],
       "first_seen_at": "2026-12-14T20:58:13+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731127+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240469+00:00"
     },
     {
       "id": "a2a9d70839732aaf",
@@ -141,7 +210,7 @@
         "Guardian Vaccines / Immunization"
       ],
       "first_seen_at": "2026-12-14T19:27:00+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731138+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240475+00:00"
     },
     {
       "id": "ecc6c9844045d408",
@@ -157,7 +226,7 @@
       "source_type": "media",
       "source_tier": "Tier 2",
       "source_priority": 7,
-      "published_at": "2026-12-14T16:18:48+00:00",
+      "published_at": "2026-12-14T16:11:00+00:00",
       "topics": [
         "communication"
       ],
@@ -211,7 +280,7 @@
         "AP Vaccines / Immunization"
       ],
       "first_seen_at": "2026-12-14T16:18:48+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731141+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240481+00:00"
     },
     {
       "id": "0d5fd7121d21cb99",
@@ -227,7 +296,7 @@
       "source_type": "media",
       "source_tier": "Tier 2",
       "source_priority": 7,
-      "published_at": "2026-12-14T15:20:00+00:00",
+      "published_at": "2026-12-14T14:19:25+00:00",
       "topics": [
         "communication"
       ],
@@ -280,7 +349,7 @@
         "AP Vaccines / Immunization"
       ],
       "first_seen_at": "2026-12-14T15:20:00+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731143+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240484+00:00"
     },
     {
       "id": "713fa4caeae4f852",
@@ -351,7 +420,7 @@
         "MHRA"
       ],
       "first_seen_at": "2026-12-14T11:26:37+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731144+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240489+00:00"
     },
     {
       "id": "4b1d53a34ba4af61",
@@ -420,7 +489,7 @@
         "AP Vaccines / Immunization"
       ],
       "first_seen_at": "2026-12-14T11:13:00+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731145+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240493+00:00"
     },
     {
       "id": "db3a5db50bafc4d7",
@@ -489,7 +558,7 @@
         "MHRA"
       ],
       "first_seen_at": "2026-12-14T10:00:03+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731147+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240500+00:00"
     },
     {
       "id": "337a762e74fe6059",
@@ -556,7 +625,7 @@
         "EBioMedicine vaccines"
       ],
       "first_seen_at": "2026-12-13T12:06:20+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731155+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240505+00:00"
     },
     {
       "id": "5700748e441b5c6e",
@@ -623,7 +692,7 @@
         "Cochrane vaccines"
       ],
       "first_seen_at": "2026-12-13T04:34:07+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731161+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240509+00:00"
     },
     {
       "id": "2a3d5045fb2f7a5b",
@@ -695,6 +764,73 @@
       "last_seen_at": "2026-12-14T09:29:49.737442+00:00"
     },
     {
+      "id": "ffc5fabae15b382a",
+      "title": "Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study - medRxiv",
+      "summary": "Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study medRxiv",
+      "summary_ai": "Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study medRxiv",
+      "title_original": "Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study - medRxiv",
+      "summary_original": "Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study medRxiv",
+      "summary_ai_original": "Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study medRxiv",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wdmt0MmFKTzFOMi1MRWhIaUxYVWpkMHNVRnQtWUFfZ3pJX2NDNS01cHplZW1HTFFPLXJSbEJ1WExNY0pacGd5S2FLSU9PM3lIREVkc3NBbUJUQVQxaFJiVy0zdElzVzdtUFpsMW1JSQ?oc=5",
+      "source": "medRxiv vaccines",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-11T03:08:01+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "medRxiv"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "medRxiv"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "medRxiv vaccines"
+      ],
+      "first_seen_at": "2026-12-11T03:08:01+00:00",
+      "last_seen_at": "2026-12-16T09:29:54.240512+00:00"
+    },
+    {
       "id": "ed00e8bb3319d9d3",
       "title": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy - CIDRAP",
       "summary": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy CIDRAP",
@@ -708,7 +844,7 @@
       "source_type": "media",
       "source_tier": "Tier 2",
       "source_priority": 8,
-      "published_at": "2026-12-10T19:43:19+00:00",
+      "published_at": "2026-12-10T19:40:00+00:00",
       "topics": [
         "policy",
         "research"
@@ -764,7 +900,7 @@
         "CIDRAP Vaccines & Immunization"
       ],
       "first_seen_at": "2026-12-10T19:43:19+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731167+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240518+00:00"
     },
     {
       "id": "55d031ad864f1a54",
@@ -833,7 +969,7 @@
         "CIDRAP Vaccines & Immunization"
       ],
       "first_seen_at": "2026-12-10T16:43:46+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731170+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240522+00:00"
     },
     {
       "id": "a6b137b2444346ea",
@@ -900,7 +1036,7 @@
         "PLOS journals vaccines"
       ],
       "first_seen_at": "2026-12-09T22:35:38+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731173+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240526+00:00"
     },
     {
       "id": "69790a83646a6fc9",
@@ -972,6 +1108,74 @@
       "last_seen_at": "2026-12-15T15:23:48.731196+00:00"
     },
     {
+      "id": "6cf465822ad3d372",
+      "title": "Determinants of HPV Vaccination Uptake in the Concomitant Vaccination and Screening Elimination Trial: A Nationwide Cohort Study - SSRN eLibrary",
+      "summary": "Determinants of HPV Vaccination Uptake in the Concomitant Vaccination and Screening Elimination Trial: A Nationwide Cohort Study SSRN eLibrary",
+      "summary_ai": "Determinants of HPV Vaccination Uptake in the Concomitant Vaccination and Screening Elimination Trial: A Nationwide Cohort Study SSRN eLibrary",
+      "title_original": "Determinants of HPV Vaccination Uptake in the Concomitant Vaccination and Screening Elimination Trial: A Nationwide Cohort Study - SSRN eLibrary",
+      "summary_original": "Determinants of HPV Vaccination Uptake in the Concomitant Vaccination and Screening Elimination Trial: A Nationwide Cohort Study SSRN eLibrary",
+      "summary_ai_original": "Determinants of HPV Vaccination Uptake in the Concomitant Vaccination and Screening Elimination Trial: A Nationwide Cohort Study SSRN eLibrary",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1feTR1cE4xalM0elQ0cElTOUVQTUNPdEVzQUVSQmwzcG9ENEw5MjlWQVhVSFlaNkl5SkFmbzlHb1BKZFl5blRBSjBmYTNoOGxGeVhXSWMtOHpNMDVadzFTLTAtV0pNUjZmT1NR?oc=5",
+      "source": "SSRN vaccine preprints",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 6,
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "topics": [
+        "communication",
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "SSRN"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "SSRN"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "SSRN vaccine preprints"
+      ],
+      "first_seen_at": "2026-12-09T08:00:00+00:00",
+      "last_seen_at": "2026-12-16T09:29:54.240528+00:00"
+    },
+    {
       "id": "775efbca3df15690",
       "title": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China - CIDRAP",
       "summary": "Quick takes: Ebola vaccine trial expands, more Salmonella linked to oysters, 2 H9N2 avian flu cases in China CIDRAP",
@@ -1038,7 +1242,7 @@
         "CIDRAP Vaccines & Immunization"
       ],
       "first_seen_at": "2026-12-08T17:37:00+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731200+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240533+00:00"
     },
     {
       "id": "fa245ef2bbe61248",
@@ -1107,7 +1311,7 @@
         "Reuters Vaccines / Immunization"
       ],
       "first_seen_at": "2026-12-08T12:29:06+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731204+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240537+00:00"
     },
     {
       "id": "9c95f634378466a9",
@@ -1174,7 +1378,7 @@
         "Reuters Vaccines / Immunization"
       ],
       "first_seen_at": "2026-12-08T09:49:25+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731208+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240542+00:00"
     },
     {
       "id": "34f9066f138f4e9c",
@@ -1653,7 +1857,76 @@
         "Reuters Vaccines / Immunization"
       ],
       "first_seen_at": "2026-12-03T14:49:44+00:00",
-      "last_seen_at": "2026-12-15T15:23:48.731219+00:00"
+      "last_seen_at": "2026-12-16T09:29:54.240546+00:00"
+    },
+    {
+      "id": "8c05842478fbc7f7",
+      "title": "Influenza Vaccine Effectiveness in California, October 2025 to May 2026 - medRxiv",
+      "summary": "Influenza Vaccine Effectiveness in California, October 2025 to May 2026 medRxiv",
+      "summary_ai": "Influenza Vaccine Effectiveness in California, October 2025 to May 2026 medRxiv",
+      "title_original": "Influenza Vaccine Effectiveness in California, October 2025 to May 2026 - medRxiv",
+      "summary_original": "Influenza Vaccine Effectiveness in California, October 2025 to May 2026 medRxiv",
+      "summary_ai_original": "Influenza Vaccine Effectiveness in California, October 2025 to May 2026 medRxiv",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xbWs1bVBUc2w5M3lhOEk5dFJ1VXZzNm5GZnhfaHBQcGhNa3VuaU9vTXFQTF9vd3pqSUtuWVRoS05sM2haR2dKYnM5RTd4MjhpaVVIYTg5VXRxUVdtRUY1czNUcFk3STNtTjNNUUotdw?oc=5",
+      "source": "medRxiv vaccines",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-02T20:59:06+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "influenza"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "medRxiv"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "medRxiv"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "medRxiv vaccines"
+      ],
+      "first_seen_at": "2026-12-02T20:59:06+00:00",
+      "last_seen_at": "2026-12-16T09:29:54.240548+00:00"
     },
     {
       "id": "55636d2fb08c9b07",
@@ -1786,10 +2059,9 @@
       "country": "不明",
       "lat": 20.0,
       "lng": 0.0,
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicate_sources": [
-        "JAMA Network vaccines",
-        "JAMA vaccines"
+        "JAMA Network vaccines"
       ],
       "first_seen_at": "2026-12-02T16:26:22+00:00",
       "last_seen_at": "2026-12-09T05:38:24.013196+00:00"
