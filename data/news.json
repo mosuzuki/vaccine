@@ -1,8 +1,8 @@
 {
   "title": "ワクチン・予防接種ダッシュボード（試行版）",
   "description": "ワクチンの研究開発、予防接種政策、ワクチンコミュニケーションに関する最新情報をモニタリングするダッシュボード。",
-  "generated_at": "2026-12-19T23:50:04.670275+00:00",
-  "item_count": 28,
+  "generated_at": "2026-12-21T00:21:26.166218+00:00",
+  "item_count": 27,
   "archive_count": 733,
   "days_back": 14,
   "plot_mode_default": "source",
@@ -69,7 +69,7 @@
       "name": "TGA News",
       "url": "https://www.tga.gov.au/news/rss.xml",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=30)"
+      "error": "403 Client Error: Forbidden for url: https://www.tga.gov.au/news/rss.xml"
     },
     {
       "name": "Africa CDC News",
@@ -110,14 +110,14 @@
       "name": "BMJ",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abmj.com%20(policy%20OR%20trial%20OR%20effectiveness%20OR%20communication)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 4,
       "kept": 1
     },
     {
       "name": "Vaccine journal",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Asciencedirect.com%2Fjournal%2Fvaccine&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 2,
       "kept": 0
     },
     {
@@ -131,14 +131,14 @@
       "name": "Nature Medicine vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fnm%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20immunogenicity%20OR%20uptake%20OR%20policy)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 1,
       "kept": 0
     },
     {
       "name": "Nature Communications vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fncomms%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20immunogenicity%20OR%20surveillance)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -194,7 +194,7 @@
       "name": "JAMA vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjama%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 2,
       "kept": 0
     },
     {
@@ -230,27 +230,27 @@
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Amedrxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "seen": 4,
-      "kept": 2
+      "kept": 3
     },
     {
       "name": "bioRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abiorxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 7,
-      "kept": 1
+      "seen": 9,
+      "kept": 0
     },
     {
       "name": "CIDRAP Vaccines & Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization%20OR%20vaccination)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20confidence%20OR%20communication)%20site%3Acidrap.umn.edu&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 39,
-      "kept": 4
+      "seen": 33,
+      "kept": 3
     },
     {
       "name": "Reuters Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 36,
+      "seen": 33,
       "kept": 3
     },
     {
@@ -263,55 +263,56 @@
     {
       "name": "BBC Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Abbc.com&hl=en-US&gl=GB&ceid=GB%3Aen",
-      "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Abbc.com&hl=en-US&gl=GB&ceid=GB%3Aen"
+      "status": "ok",
+      "seen": 22,
+      "kept": 2
     },
     {
       "name": "Financial Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aft.com&hl=en-US&gl=GB&ceid=GB%3Aen",
-      "status": "ok",
-      "seen": 8,
-      "kept": 0
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aft.com&hl=en-US&gl=GB&ceid=GB%3Aen"
     },
     {
       "name": "STAT Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Astatnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 19,
+      "seen": 25,
       "kept": 1
     },
     {
       "name": "Nature News Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anature.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 6,
+      "seen": 4,
       "kept": 0
     },
     {
       "name": "Science Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Ascience.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 3,
       "kept": 0
     },
     {
       "name": "New York Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anytimes.com&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anytimes.com&hl=en-US&gl=US&ceid=US%3Aen"
+      "status": "ok",
+      "seen": 23,
+      "kept": 0
     },
     {
       "name": "Guardian Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Atheguardian.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 17,
+      "seen": 22,
       "kept": 1
     },
     {
       "name": "Washington Post Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Awashingtonpost.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 12,
+      "seen": 10,
       "kept": 0
     },
     {
@@ -325,28 +326,28 @@
       "name": "日経 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Anikkei.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 14,
+      "seen": 12,
       "kept": 0
     },
     {
       "name": "朝日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Aasahi.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 8,
+      "seen": 11,
       "kept": 0
     },
     {
       "name": "読売新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Ayomiuri.co.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 13,
+      "seen": 16,
       "kept": 0
     },
     {
       "name": "毎日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Amainichi.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 8,
+      "seen": 10,
       "kept": 0
     },
     {
@@ -374,7 +375,7 @@
       "name": "Journal of Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fjid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
@@ -388,7 +389,7 @@
       "name": "Emerging Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Awwwnc.cdc.gov%2Feid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 4,
       "kept": 0
     },
     {
@@ -415,9 +416,8 @@
     {
       "name": "EBioMedicine vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Athelancet.com%2Fjournals%2Febiom&hl=en-US&gl=GB&ceid=GB%3Aen",
-      "status": "ok",
-      "seen": 4,
-      "kept": 2
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(vaccine+OR+vaccination+OR+immunization)+site:thelancet.com/journals/ebiom&hl=en-GB&gl=GB&ceid=GB:en"
     },
     {
       "name": "International Journal of Infectious Diseases",
@@ -463,56 +463,57 @@
     }
   ],
   "weekly_ai_summary": {
-    "generated_at": "2026-12-19T23:50:04.670275+00:00",
+    "generated_at": "2026-12-21T00:21:26.166218+00:00",
     "period_days": 7,
     "policy_count": 4,
-    "academic_count": 14,
+    "academic_count": 12,
     "status": "ok",
     "model": "gpt-4o-mini",
-    "policy_summary": "コソボでは麻疹の症例が記録的な高水準に達し、当局はワクチンへの不安を誤情報のせいとしています。また、アフガニスタンのタリバン当局はポリオワクチン接種キャンペーンから女性の医療従事者を排除しました。",
-    "academic_summary": "新型コロナウイルス感染症ワクチンに関する2026年から2027年までの推奨が発表されました。さらに、デングウイルスワクチンの実世界での有効性に関する系統的レビューが行われ、方法論的なギャップが指摘されています。"
+    "policy_summary": "RFK Jr.によって再編成されたワクチン委員会が、予防接種に関する虚偽の主張を行ったリーダーを選出した。コソボでは、ワクチンへのためらいが情報の誤りによるものとされ、麻疹の症例が記録的な高水準に達している。",
+    "academic_summary": "マラウイの農村部では、若者の予防接種への躊躇が継続的な課題となっている。COVID-19ワクチンの有効性に関する研究が複数発表されており、特にハンガリーにおける2022-23年の呼吸器シーズンに焦点を当てたものがある。"
   },
   "items": [
     {
-      "id": "6f571b963cecf7ff",
-      "title": "A single-dose membrane-anchored F1/LcrV mRNA vaccine confers protection against pneumonic plague: a preclinical study",
-      "summary": "A single-dose membrane-anchored F1/LcrV mRNA vaccine confers protection against pneumonic plague: a preclinical study",
-      "summary_ai": "A single-dose membrane-anchored F1/LcrV mRNA vaccine confers protection against pneumonic plague: a preclinical study",
-      "title_original": "A single-dose membrane-anchored F1/LcrV mRNA vaccine confers protection against pneumonic plague: a preclinical study",
-      "summary_original": "A single-dose membrane-anchored F1/LcrV mRNA vaccine confers protection against pneumonic plague: a preclinical study",
-      "summary_ai_original": "A single-dose membrane-anchored F1/LcrV mRNA vaccine confers protection against pneumonic plague: a preclinical study",
+      "id": "778ea70e1d6c64b8",
+      "title": "マラウイの農村部の若者の間での予防接種への躊躇は、サブサウス地域における予防接種プログラムの継続的な課題として - medRxiv",
+      "summary": "マラウイの農村部の若者の間での予防接種への躊躇が、中小地域の予防接種計画における継続的な課題となっている medRxiv",
+      "summary_ai": "マラウイの農村部の若者の間での予防接種への躊躇が、中小地域の予防接種計画における継続的な課題となっている medRxiv",
+      "title_original": "vaccine hesitancy among youth in rural Malawi as a standing challenge for immunization programming in sub-S - medRxiv",
+      "summary_original": "vaccine hesitancy among youth in rural Malawi as a standing challenge for immunization programming in sub-S medRxiv",
+      "summary_ai_original": "vaccine hesitancy among youth in rural Malawi as a standing challenge for immunization programming in sub-S medRxiv",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWZRWDEtdjJ2UGlYMGExeWJ4Zl9Mck5vczZyc08wOERWdHlPeWtTRnE0NzlodUxlZ1dYY0tyakdrbWwwSEJxYk9GVzNHOTFFZHluV1R3cDRpc0YtSUVyZVU2cmNQLV81OTBlaXlBWGxDdmhtckZib3I1eDdqUnl3OTBvdVEtTmZ2eFE?oc=5",
-      "source": "EBioMedicine vaccines",
-      "source_type": "academic",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QaFlYSUpXdk50QU9ZNHk1QVNVbUs2NS1lOEZiUUZROEhCWXJ5ZFlWVEtjZ1VSMHRwbTVGdVNzQWZiSzE1MHJLdEtKcl8zelJ0Rk9hMVpQbENaUTh5Tl9NVHVPUU5IeWJuT3JpcTZDRlpZazBUWjU4Zw?oc=5",
+      "source": "medRxiv vaccines",
+      "source_type": "preprint",
       "source_tier": "Tier 3",
       "source_priority": 7,
-      "published_at": "2026-12-19T14:31:12+00:00",
+      "published_at": "2026-12-19T18:24:41+00:00",
       "topics": [
-        "research"
+        "communication",
+        "policy"
       ],
-      "policy_tags": [],
-      "vaccines": [
-        "covid"
+      "policy_tags": [
+        "communication"
       ],
+      "vaccines": [],
       "variants": [],
       "target_country": "不明",
       "source_location": {
-        "key": "united kingdom",
-        "name_ja": "英国",
-        "lat": 51.5074,
-        "lng": -0.1278,
-        "region": "Europe",
-        "label": "EBioMedicine"
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "medRxiv"
       },
       "plot": {
         "source": {
-          "key": "united kingdom",
-          "name_ja": "英国",
-          "lat": 51.5074,
-          "lng": -0.1278,
-          "region": "Europe",
-          "label": "EBioMedicine"
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "medRxiv"
         },
         "target": {
           "key": "unknown",
@@ -537,7 +538,7 @@
       "lng": 0.0,
       "duplicate_count": 1,
       "duplicate_sources": [
-        "EBioMedicine vaccines"
+        "medRxiv vaccines"
       ]
     },
     {
@@ -742,6 +743,203 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "Eurosurveillance"
+      ]
+    },
+    {
+      "id": "eb44504573d93bee",
+      "title": "Gateshead woman hails 'miracle' cancer vaccine trial - BBC",
+      "summary": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
+      "summary_ai": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
+      "title_original": "Gateshead woman hails 'miracle' cancer vaccine trial - BBC",
+      "summary_original": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
+      "summary_ai_original": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tQjMtakpEajV3dE5fc1NFbHFscGhKMzFFX3g5XzNLTDhsdGlyVVZzbmRuRmY5ajZ1YkpwX1FoRkxLbkJrTTIyOUgwMGplSk1WVE56RTBELWc?oc=5",
+      "source": "BBC Vaccines / Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 7,
+      "published_at": "2026-12-18T06:13:04+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united kingdom",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "BBC"
+      },
+      "plot": {
+        "source": {
+          "key": "united kingdom",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "BBC"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "BBC Vaccines / Immunization"
+      ]
+    },
+    {
+      "id": "21818141e807d871",
+      "title": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial - BBC",
+      "summary": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
+      "summary_ai": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
+      "title_original": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial - BBC",
+      "summary_original": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
+      "summary_ai_original": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95MDFpUEx4M3lodHVRaHRpZ1hNWXROVC14ZmQ2MVgyUGl0d3N5ejVzeVlQSWRnMDVxSGJjMHIweEYtMnlxaEVsZi1Ib3JJZ3hDbDdkZy1hbkRDVWc?oc=5",
+      "source": "BBC Vaccines / Immunization",
+      "source_type": "media",
+      "source_tier": "Tier 2",
+      "source_priority": 7,
+      "published_at": "2026-12-18T06:01:47+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united kingdom",
+        "name_ja": "英国",
+        "lat": 51.5074,
+        "lng": -0.1278,
+        "region": "Europe",
+        "label": "BBC"
+      },
+      "plot": {
+        "source": {
+          "key": "united kingdom",
+          "name_ja": "英国",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "region": "Europe",
+          "label": "BBC"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "BBC Vaccines / Immunization"
+      ]
+    },
+    {
+      "id": "26a91cd423386ade",
+      "title": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) - medRxiv",
+      "summary": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
+      "summary_ai": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
+      "title_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) - medRxiv",
+      "summary_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
+      "summary_ai_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqVWFoUGt2V2VmbkFXZkNkSHFGMVRIY2szUUF6TVpDLXhDLXNDUF8yYldfbW1GRjdkc2lrbHNDLWxYUkVmQ2ZiOGZZMHo3VlR5WnVQRm53dmdXWHQyeGxub0FhcWpxVENwSU1NSUFjRQ?oc=5",
+      "source": "medRxiv vaccines",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-18T03:02:25+00:00",
+      "topics": [
+        "policy"
+      ],
+      "policy_tags": [
+        "schedule"
+      ],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "medRxiv"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "medRxiv"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "medRxiv vaccines"
       ]
     },
     {
@@ -1144,71 +1342,6 @@
       ]
     },
     {
-      "id": "c0513d9f520731a2",
-      "title": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models - bioRxiv",
-      "summary": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "summary_ai": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "title_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models - bioRxiv",
-      "summary_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "summary_ai_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zVUdPdUUtMTJNVGhWV0IxMHdncmM0M21OdV93S1E1bnVjRlNMT2cwbjdhX3F6ajE4TGJBWE03ZnhlRW84R1BUUGVjd3F2MG4yQ094akJMdy05U0ctbHhUQTVXeDVBZWJVVnlKbg?oc=5",
-      "source": "bioRxiv vaccines",
-      "source_type": "preprint",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-12-17T00:21:02+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "bioRxiv"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "bioRxiv"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "bioRxiv vaccines"
-      ]
-    },
-    {
       "id": "a5a3b1af0e3a28f0",
       "title": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
       "summary": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
@@ -1405,73 +1538,6 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "International Journal of Infectious Diseases"
-      ]
-    },
-    {
-      "id": "6dabb02052cdeb46",
-      "title": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) - medRxiv",
-      "summary": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
-      "summary_ai": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
-      "title_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) - medRxiv",
-      "summary_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
-      "summary_ai_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxVTZGUUJTQkhkZ1YtUENJU0hfb056eVRGNFgtSjRjQURPQ1h4bnFXT01nb2dxdzNEazFqZ1N1Zm9NYk85emFZeWJHT0ZBdUNoTFZqWTZMbzVxVnR4clhDNG1iX3RHMG9RRHJxMUw4TQ?oc=5",
-      "source": "medRxiv vaccines",
-      "source_type": "preprint",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-12-16T03:05:38+00:00",
-      "topics": [
-        "policy"
-      ],
-      "policy_tags": [
-        "schedule"
-      ],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "medRxiv"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "medRxiv"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "medRxiv vaccines"
       ]
     },
     {
@@ -1877,141 +1943,6 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "AP Vaccines / Immunization"
-      ]
-    },
-    {
-      "id": "337a762e74fe6059",
-      "title": "Inhaled booster vaccination with the MVA-SARS-2-ST vaccine candidate in SARS-CoV-2-immunised adults: a first-in-human, single-centre, open-label, single-dose phase 1 trial",
-      "summary": "Inhaled booster vaccination with the MVA-SARS-2-ST vaccine candidate in SARS-CoV-2-immunised adults: a first-in-human, single-centre, open-label, single-dose phase 1 trial",
-      "summary_ai": "Inhaled booster vaccination with the MVA-SARS-2-ST vaccine candidate in SARS-CoV-2-immunised adults: a first-in-human, single-centre, open-label, single-dose phase 1 trial",
-      "title_original": "Inhaled booster vaccination with the MVA-SARS-2-ST vaccine candidate in SARS-CoV-2-immunised adults: a first-in-human, single-centre, open-label, single-dose phase 1 trial",
-      "summary_original": "Inhaled booster vaccination with the MVA-SARS-2-ST vaccine candidate in SARS-CoV-2-immunised adults: a first-in-human, single-centre, open-label, single-dose phase 1 trial",
-      "summary_ai_original": "Inhaled booster vaccination with the MVA-SARS-2-ST vaccine candidate in SARS-CoV-2-immunised adults: a first-in-human, single-centre, open-label, single-dose phase 1 trial",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbU5qekNjVlRMaU1sVGczZXcxSnctTHd1S3c1S0ZfeTdobVhsVkh6a25yMDYwR3lySHNXQWtZUFZhQ3dLZ29QRTNZR1BYQkJMVTI2OFNxRGlZOUZTQ3gtSjhEcXZuRGlvMHZNLThwcFhDRE96MzBmZ0xpMmVNSlZxMXU5OEJSRVVEcWc?oc=5",
-      "source": "EBioMedicine vaccines",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-12-13T12:06:20+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united kingdom",
-        "name_ja": "英国",
-        "lat": 51.5074,
-        "lng": -0.1278,
-        "region": "Europe",
-        "label": "EBioMedicine"
-      },
-      "plot": {
-        "source": {
-          "key": "united kingdom",
-          "name_ja": "英国",
-          "lat": 51.5074,
-          "lng": -0.1278,
-          "region": "Europe",
-          "label": "EBioMedicine"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "EBioMedicine vaccines"
-      ]
-    },
-    {
-      "id": "ed00e8bb3319d9d3",
-      "title": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy - CIDRAP",
-      "summary": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy CIDRAP",
-      "summary_ai": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy CIDRAP",
-      "title_original": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy - CIDRAP",
-      "summary_original": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy CIDRAP",
-      "summary_ai_original": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy CIDRAP",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3hPa1lLRHlJVmM0cUNZM0ZFZmdKVnBVbTUySF9EUmp3YlNYbWRqWWxZQ01tdXduYmRIdnNCNVlRaG5vLV85T3p0MkhXRWtVZGNuLXhXUmNxbjV0aXFfMDBVWng0LWhSZ2gzTkp6WVlRUVBpSlNlajVBNy0xVjFicUtDUjQzNTF4QmVZcS1iWjhPUjY3WmVFM0YzalFaT1JQVXFkUnNpdEZRa1UySmJ3Y2M2U3AzWUtqdUljOWRkczZkZw?oc=5",
-      "source": "CIDRAP Vaccines & Immunization",
-      "source_type": "media",
-      "source_tier": "Tier 2",
-      "source_priority": 8,
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "topics": [
-        "policy",
-        "research"
-      ],
-      "policy_tags": [
-        "outbreak_response"
-      ],
-      "vaccines": [
-        "measles"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "CIDRAP / Minnesota"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "CIDRAP / Minnesota"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "CIDRAP Vaccines & Immunization"
       ]
     },
     {
