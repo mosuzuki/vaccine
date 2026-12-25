@@ -1,8 +1,8 @@
 {
   "title": "ワクチン・予防接種ダッシュボード（試行版）",
   "description": "ワクチンの研究開発、予防接種政策、ワクチンコミュニケーションに関する最新情報をモニタリングするダッシュボード。",
-  "generated_at": "2026-12-24T01:22:24.306310+00:00",
-  "item_count": 25,
+  "generated_at": "2026-12-25T01:14:23.609621+00:00",
+  "item_count": 20,
   "archive_count": 739,
   "days_back": 14,
   "plot_mode_default": "source",
@@ -69,20 +69,19 @@
       "name": "TGA News",
       "url": "https://www.tga.gov.au/news/rss.xml",
       "status": "error",
-      "error": "403 Client Error: Forbidden for url: https://www.tga.gov.au/news/rss.xml"
+      "error": "HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=30)"
     },
     {
       "name": "Africa CDC News",
       "url": "https://africacdc.org/feed/",
-      "status": "ok",
-      "seen": 7,
-      "kept": 1
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='africacdc.org', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))"
     },
     {
       "name": "PAHO News",
       "url": "https://www.paho.org/en/rss.xml",
       "status": "ok",
-      "seen": 6,
+      "seen": 5,
       "kept": 0
     },
     {
@@ -103,14 +102,14 @@
       "name": "NEJM",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Anejm.org%20(trial%20OR%20effectiveness%20OR%20policy%20OR%20safety)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
-      "kept": 1
+      "seen": 0,
+      "kept": 0
     },
     {
       "name": "BMJ",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abmj.com%20(policy%20OR%20trial%20OR%20effectiveness%20OR%20communication)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 5,
+      "seen": 4,
       "kept": 2
     },
     {
@@ -138,7 +137,7 @@
       "name": "Nature Communications vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fncomms%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20immunogenicity%20OR%20surveillance)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 7,
+      "seen": 9,
       "kept": 0
     },
     {
@@ -152,7 +151,7 @@
       "name": "Nature Immunology vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fni%20(immunogenicity%20OR%20antibody%20OR%20immune%20response%20OR%20trial)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 2,
       "kept": 0
     },
     {
@@ -166,7 +165,7 @@
       "name": "Science vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ascience.org%2Fdoi%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20immunogenicity%20OR%20antibody)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 2,
       "kept": 0
     },
     {
@@ -229,63 +228,63 @@
       "name": "medRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Amedrxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 8,
-      "kept": 1
+      "seen": 1,
+      "kept": 0
     },
     {
       "name": "bioRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abiorxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 11,
+      "seen": 6,
       "kept": 1
     },
     {
       "name": "CIDRAP Vaccines & Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization%20OR%20vaccination)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20confidence%20OR%20communication)%20site%3Acidrap.umn.edu&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 45,
-      "kept": 4
+      "seen": 35,
+      "kept": 3
     },
     {
       "name": "Reuters Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 38,
+      "seen": 30,
       "kept": 1
     },
     {
       "name": "AP Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aapnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 4,
+      "seen": 3,
       "kept": 0
     },
     {
       "name": "BBC Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Abbc.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 27,
+      "seen": 30,
       "kept": 3
     },
     {
       "name": "Financial Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aft.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 8,
+      "seen": 10,
       "kept": 0
     },
     {
       "name": "STAT Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Astatnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 17,
+      "seen": 15,
       "kept": 0
     },
     {
       "name": "Nature News Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anature.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 9,
+      "seen": 5,
       "kept": 0
     },
     {
@@ -299,7 +298,7 @@
       "name": "New York Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anytimes.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 30,
+      "seen": 22,
       "kept": 0
     },
     {
@@ -313,7 +312,7 @@
       "name": "Washington Post Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Awashingtonpost.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 11,
+      "seen": 10,
       "kept": 0
     },
     {
@@ -327,35 +326,35 @@
       "name": "日経 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Anikkei.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 11,
+      "seen": 19,
       "kept": 0
     },
     {
       "name": "朝日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Aasahi.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 6,
+      "seen": 7,
       "kept": 0
     },
     {
       "name": "読売新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Ayomiuri.co.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 28,
+      "seen": 27,
       "kept": 0
     },
     {
       "name": "毎日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Amainichi.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 7,
+      "seen": 5,
       "kept": 0
     },
     {
       "name": "JAMA Network vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 6,
+      "seen": 4,
       "kept": 2
     },
     {
@@ -383,8 +382,8 @@
       "name": "Open Forum Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fofid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
-      "kept": 1
+      "seen": 0,
+      "kept": 0
     },
     {
       "name": "Emerging Infectious Diseases",
@@ -465,14 +464,14 @@
     }
   ],
   "weekly_ai_summary": {
-    "generated_at": "2026-12-24T01:22:24.306310+00:00",
+    "generated_at": "2026-12-25T01:14:23.609621+00:00",
     "period_days": 7,
-    "policy_count": 3,
-    "academic_count": 10,
+    "policy_count": 1,
+    "academic_count": 6,
     "status": "ok",
     "model": "gpt-4o-mini",
-    "policy_summary": "アメリカでは麻疹撲滅の再計画が進められ、新たな外科長官が任命された。また、RFK Jr.が再編成したワクチン委員会が免疫に関する誤った主張を行ったリーダーを選出した。",
-    "academic_summary": "若年女性における2回対3回のヒトパピローマウイルスワクチン接種の免疫原性を比較する無作為化臨床試験が実施された。さらに、RSVワクチンの実世界での有効性と安全性に関する研究が報告された。"
+    "policy_summary": "米国では麻疹の再撲滅を目指す計画が発表され、新たな外科医総監が就任した。また、ワクチンによる傷害に関する提案も議論されている。",
+    "academic_summary": "若年女性における2回対3回のヒトパピローマウイルスワクチン接種の免疫原性に関するランダム化臨床試験が実施された。さらに、RSVワクチンの実際の有効性と安全性に関する研究や、デングワクチンの効果に関する系統的レビューも行われている。"
   },
   "items": [
     {
@@ -543,71 +542,6 @@
       ]
     },
     {
-      "id": "99f5f488e062fe94",
-      "title": "Correction to: A Multidesign Study of 4CMenB Vaccine Effectiveness and Impact on Meningococcal Carriage and Gonorrhea in Northern Territory Adolescents and Young People - Oxford Academic",
-      "summary": "Correction to: A Multidesign Study of 4CMenB Vaccine Effectiveness and Impact on Meningococcal Carriage and Gonorrhea in Northern Territory Adolescents and Young People Oxford Academic",
-      "summary_ai": "Correction to: A Multidesign Study of 4CMenB Vaccine Effectiveness and Impact on Meningococcal Carriage and Gonorrhea in Northern Territory Adolescents and Young People Oxford Academic",
-      "title_original": "Correction to: A Multidesign Study of 4CMenB Vaccine Effectiveness and Impact on Meningococcal Carriage and Gonorrhea in Northern Territory Adolescents and Young People - Oxford Academic",
-      "summary_original": "Correction to: A Multidesign Study of 4CMenB Vaccine Effectiveness and Impact on Meningococcal Carriage and Gonorrhea in Northern Territory Adolescents and Young People Oxford Academic",
-      "summary_ai_original": "Correction to: A Multidesign Study of 4CMenB Vaccine Effectiveness and Impact on Meningococcal Carriage and Gonorrhea in Northern Territory Adolescents and Young People Oxford Academic",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGYwTmpLRWRIRXlLcUJMeTFmV0tHS0EzOWhGQXJPbnB0VEJuNEp1cEZhcXE1dlItbUZBREdNNE13clJMRzVOZGdOZUJVWExYX2pCRlNsWnFzOVpVWl9NLTBwN1dELWNQRkF6NWplZ3l0TUFHMVRwZUI1UTdkYjFOQmhjbTFxaEtYMnNPeGNRdDc?oc=5",
-      "source": "Open Forum Infectious Diseases",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-12-23T20:25:52+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "Open Forum Infectious Diseases"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "Open Forum Infectious Diseases"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Open Forum Infectious Diseases"
-      ]
-    },
-    {
       "id": "fef58ffb7bfef367",
       "title": "A US plan to again eliminate measles, a new surgeon general, and vaccine injury proposals: The State of US Vaccine Policy - CIDRAP",
       "summary": "A US plan to again eliminate measles, a new surgeon general, and vaccine injury proposals: The State of US Vaccine Policy CIDRAP",
@@ -675,13 +609,13 @@
       ]
     },
     {
-      "id": "2a589a95d67fdc23",
-      "title": "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults - The",
-      "summary": "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults The",
-      "summary_ai": "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults The",
-      "title_original": "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults - The",
-      "summary_original": "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults The",
-      "summary_ai_original": "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults The",
+      "id": "273493c75414a811",
+      "title": "ニルセビマブ、母体用 RSVワクチン、高齢者用 RSVワクチンの実際の有効性と安全性 - thorax.bmj.com",
+      "summary": "ニルセビマブ、母体用 RSVワクチン、高齢者用 RSVワクチンの実際の有効性と安全性 thorax.bmj.com",
+      "summary_ai": "ニルセビマブ、母体用 RSVワクチン、高齢者用 RSVワクチンの実際の有効性と安全性 thorax.bmj.com",
+      "title_original": "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults - thorax.bmj.com",
+      "summary_original": "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults thorax.bmj.com",
+      "summary_ai_original": "Real-world effectiveness and safety of nirsevimab, RSV maternal vaccine and RSV vaccines for older adults thorax.bmj.com",
       "article_text_original": "",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16b1dwUEg0SnlPLTQxS3NzQUlZbHlRZVFwME03N2JDbDhEdUdUbFROS2VjcVE1SVdsZFhDUEtONXFOLVBvN3JLcHM3ZDVETXRxUENRVXQ5WFdXcllpcTNEbnFwOExocmhOR29N?oc=5",
       "source": "BMJ",
@@ -808,77 +742,6 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "BBC Vaccines / Immunization"
-      ]
-    },
-    {
-      "id": "3fd3cedb6e57f3fa",
-      "title": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
-      "summary": "Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for Disease Control and Prevention (Africa CDC), the World Health Organization (WHO) and response partners are strengthening their collective efforts to end the ongoing Ebola outbreak, with renewed […] The post Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response appeared first on Africa CDC .",
-      "summary_ai": "Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for Disease Control and Prevention (Africa CDC), the World Health Organization (WHO) and response partners are strengthening their collective efforts",
-      "title_original": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
-      "summary_original": "Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for Disease Control and Prevention (Africa CDC), the World Health Organization (WHO) and response partners are strengthening their collective efforts to end the ongoing Ebola outbreak, with renewed […] The post Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response appeared first on Africa CDC .",
-      "summary_ai_original": "Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for Disease Control and Prevention (Africa CDC), the World Health Organization (WHO) and response partners are strengthening their collective efforts",
-      "article_text_original": "Bunia- Ituri, Democratic Republic of the Congo, 21 December 2026 Under the leadership of the Government of the Democratic Republic of the Congo (DRC), the Africa Centres for Disease Control and Prevention (Africa CDC), the World Health Organization (WHO) and response partners are strengthening their collective efforts to end the ongoing Ebola outbreak, with renewed emphasis on peace, humanitarian access, community ownership and operational coordination. The high-level joint mission, involving the Minister of Health of the DRC, WHO Director-General Dr Tedros Adhanom Ghebreyesus and senior representatives of Africa CDC and response partners, focuses on engaging national and provincial authorities, frontline health workers and affected communities in Kinshasa, Beni and Bunia. An urgent call for peace and humanitarian access The ongoing insecurity in eastern DRC remains a significant barrier to the Ebola response, limiting access to affected communities, disrupting essential health services and exposing frontline health workers to considerable risks. The mission underscores the urgent need for peace, the protection of health workers and health facilities, and unhindered humanitarian access to ensure that lifesaving interventions reach every community in need. “We cannot effectively fight Ebola while insecurity prevents response teams from reaching affected communities. Peace is not separate from the Ebola response; it is fundamental to its success. Africa CDC stands in solidarity with the Government and the people of the DRC, and we call on all stakeholders to create an environment where health workers can save lives without fear and communities can safely access the care they need.” Explains Dr Wessam Mankoula, Ebola Incident Manager and Director of Emergency Preparedness and Response at Africa CDC representing the Director General of Africa CDC, H.E. Dr Jean Kaseya, during the high-level joint mission.. Scaling Up the Village-Centered Response: Bringing the Ebola Response Closer to Communities Recognizing that ending Ebola begins within communities, a key priority of the high-level joint mission is to support the Government of the DRC in scaling up the Village-Centered Response (VCR). This approach represents a strategic shift towards more localized, decentralized and community-led interventions, tailored to the specific needs and realities of affected villages. It brings together community leaders, community health workers, local authorities and response partners to strengthen surveillance, early detection, community engagement, infection prevention and access to essential health services. “The Village-Centered Approach reflects a fundamental commitment to bringing response interventions closer to communities, strengthening their participation and making every village an active partner in the fight against the epidemic. I call upon all stakeholders across our province, particularly administrative, traditional and religious authorities, as well as community leaders, to mobilize and fully support this initiative.” said Major General Gaby Kasongo Mulumba Batoka, Military Governor of Ituri Province. “For the first time in several months, Ituri has recorded fewer than 150 cases in a week, despite an extremely challenging security situation. The Village-Centered Response (VCR) is already increasing the number of community alerts and will further strengthen the response, alongside a potential vaccine. The launch of the Tumaini vaccine trial and the Village-Centered Response address two key priorities: preventing transmission and strengthening community leadership. Both will be instrumental in bringing the outbreak under control,” said Prof. Steve Ahuka, National Ebola Incident Manager in the DRC. The Village-Centered Response aims to strengthen local ownership, build public trust, address community resistance and ensure that no community is left behind. Beyond ending the current outbreak, this approach seeks to strengthen community resilience and lay the foundations for more sustainable and responsive local health systems. “The fight against Ebola must begin where people live. Through the Village-Centered Response, we are investing in trusted community health workers, strengthening local capacities and bringing essential health services closer to families. Trained community health workers equipped with digital tools are strengthening early case identification and contact tracing, enabling a faster and more effective response. Our ambition is not only to end this outbreak, but also to leave behind stronger, more resilient primary health care systems capable of responding to future health threats,” said Dr Landry Dongmo Tsague, Director of the Centre for Primary Health Care, Africa CDC. Strengthening coordination under national leadership The relocation of the Incident Management Support Team (IMST) from Kampala to Kinshasa marks an important milestone in the response. It aims to further anchor strategic decision-making and operational coordination under the leadership of the Government of the DRC, strengthen complementarity among partners and maintain technical and operational support to frontline teams in Beni and Bunia. Dr Marie-Roseline Bélizaire, Regional Emergencies Director at the WHO Regional Office for Africa, emphasises that bringing the IMST closer to national decision-making structures is an important step towards a more coordinated, agile and effective response, ensuring that, under the leadership of the Government of the DRC, every partner, every resource and every intervention contributes to a shared objective: stopping Ebola transmission and saving lives. Strengthening operational capacities through targeted support As part of the high-level joint mission to Bunia, Africa CDC, through its DRC Country Office, handed over essential equipment to support the provincial Ebola response and strengthen the operational capacities of frontline teams. This contribution reflects Africa CDC’s commitment to translating institutional commitments into tangible support that addresses operational needs on the ground. “Ending Ebola in the DRC requires concrete action and sustained investment in the capacities of our frontline teams. Africa CDC remains committed to supporting the Government of the DRC with the technical, logistical and operational resources needed to interrupt transmission, protect communities and strengthen national health security,” said Dr Hyppolyte Kalambay, Africa CDC Country Director in the DRC. One collective commitment: ending Ebola The Government of the DRC, Africa CDC, WHO and response partners reaffirm their commitment to mobilizing resources, addressing operational challenges and delivering a coordinated, effective and community-centred response. The mission sends a clear message: peace is fundamental to health security, national leadership is essential to an effective response, and collective action is critical to ending Ebola. ### About Africa CDC The Africa Centres for Disease Control and Prevention (Africa CDC) is the African Union’s autonomous public health agency. Established in 2016 and launched in 2017, it works with Member States to strengthen public health systems and improve disease prevention, preparedness and emergency response. Headquartered in Addis Ababa, it operates through five Regional Coordinating Centres. For more information, visit: http://www.africacdc.org and follow Africa CDC on LinkedIn, X, Facebook, and YouTube. Media enquiries: Directorate of Communications and Public Information, Africa CDC | Email: communications@africacdc.org",
-      "link": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/",
-      "source": "Africa CDC News",
-      "source_type": "official",
-      "source_tier": "Tier 1",
-      "source_priority": 8,
-      "published_at": "2026-12-21T13:42:41+00:00",
-      "topics": [
-        "communication",
-        "policy",
-        "research"
-      ],
-      "policy_tags": [
-        "communication",
-        "outbreak_response",
-        "recommendation"
-      ],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "コンゴ民主共和国",
-      "source_location": {
-        "key": "ethiopia",
-        "name_ja": "エチオピア",
-        "lat": 8.9806,
-        "lng": 38.7578,
-        "region": "Africa",
-        "label": "Africa CDC / Addis Ababa"
-      },
-      "plot": {
-        "source": {
-          "key": "ethiopia",
-          "name_ja": "エチオピア",
-          "lat": 8.9806,
-          "lng": 38.7578,
-          "region": "Africa",
-          "label": "Africa CDC / Addis Ababa"
-        },
-        "target": {
-          "key": "drc",
-          "name_ja": "コンゴ民主共和国",
-          "lat": -4.4419,
-          "lng": 15.2663,
-          "region": "Africa",
-          "label": "コンゴ民主共和国"
-        }
-      },
-      "location": {
-        "key": "drc",
-        "name_ja": "コンゴ民主共和国",
-        "lat": -4.4419,
-        "lng": 15.2663,
-        "region": "Africa",
-        "label": "コンゴ民主共和国"
-      },
-      "region": "Africa",
-      "country": "コンゴ民主共和国",
-      "lat": -4.4419,
-      "lng": 15.2663,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "Africa CDC News"
       ]
     },
     {
@@ -1283,73 +1146,6 @@
       ]
     },
     {
-      "id": "26a91cd423386ade",
-      "title": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) - medRxiv",
-      "summary": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
-      "summary_ai": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
-      "title_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) - medRxiv",
-      "summary_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
-      "summary_ai_original": "Vaccine schedule intensity and autism prevalence across countries: a reproduction and reanalysis of Coccia (2026a) medRxiv",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqVWFoUGt2V2VmbkFXZkNkSHFGMVRIY2szUUF6TVpDLXhDLXNDUF8yYldfbW1GRjdkc2lrbHNDLWxYUkVmQ2ZiOGZZMHo3VlR5WnVQRm53dmdXWHQyeGxub0FhcWpxVENwSU1NSUFjRQ?oc=5",
-      "source": "medRxiv vaccines",
-      "source_type": "preprint",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-12-18T03:02:25+00:00",
-      "topics": [
-        "policy"
-      ],
-      "policy_tags": [
-        "schedule"
-      ],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "medRxiv"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "medRxiv"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "medRxiv vaccines"
-      ]
-    },
-    {
       "id": "f1a74011e7bd2084",
       "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations - CIDRAP",
       "summary": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations CIDRAP",
@@ -1617,136 +1413,6 @@
       ]
     },
     {
-      "id": "c0513d9f520731a2",
-      "title": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models - bioRxiv",
-      "summary": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "summary_ai": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "title_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models - bioRxiv",
-      "summary_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "summary_ai_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zVUdPdUUtMTJNVGhWV0IxMHdncmM0M21OdV93S1E1bnVjRlNMT2cwbjdhX3F6ajE4TGJBWE03ZnhlRW84R1BUUGVjd3F2MG4yQ094akJMdy05U0ctbHhUQTVXeDVBZWJVVnlKbg?oc=5",
-      "source": "bioRxiv vaccines",
-      "source_type": "preprint",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-12-17T00:21:02+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "bioRxiv"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "bioRxiv"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "bioRxiv vaccines"
-      ]
-    },
-    {
-      "id": "a5a3b1af0e3a28f0",
-      "title": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
-      "summary": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
-      "summary_ai": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
-      "title_original": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
-      "summary_original": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
-      "summary_ai_original": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8weEdhckttM3h0a3ZzcF9CNFp0QkRBdUtxbV9GYllzOExMS3NWQUU0bU1jb3RReFRPVDZ2X3ZkajVZZm9tZjNHQmJud0tSSzhJSFZMSVJkV0U3UlBheDRR?oc=5",
-      "source": "NEJM",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 8,
-      "published_at": "2026-12-16T22:56:35+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "NEJM / Boston"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "NEJM / Boston"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "NEJM"
-      ]
-    },
-    {
       "id": "1886ea9ed72fa7d5",
       "title": "Influenza vaccine effectiveness in Iceland 2014-2022: A test-negative design - SSRN eLibrary",
       "summary": "Influenza vaccine effectiveness in Iceland 2014-2022: A test-negative design SSRN eLibrary",
@@ -1878,6 +1544,71 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "International Journal of Infectious Diseases"
+      ]
+    },
+    {
+      "id": "c0513d9f520731a2",
+      "title": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models - bioRxiv",
+      "summary": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
+      "summary_ai": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
+      "title_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models - bioRxiv",
+      "summary_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
+      "summary_ai_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zVUdPdUUtMTJNVGhWV0IxMHdncmM0M21OdV93S1E1bnVjRlNMT2cwbjdhX3F6ajE4TGJBWE03ZnhlRW84R1BUUGVjd3F2MG4yQ094akJMdy05U0ctbHhUQTVXeDVBZWJVVnlKbg?oc=5",
+      "source": "bioRxiv vaccines",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 7,
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "bioRxiv"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "bioRxiv"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "bioRxiv vaccines"
       ]
     },
     {
@@ -2077,76 +1808,6 @@
       "duplicate_count": 1,
       "duplicate_sources": [
         "EBioMedicine vaccines"
-      ]
-    },
-    {
-      "id": "ed00e8bb3319d9d3",
-      "title": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy - CIDRAP",
-      "summary": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy CIDRAP",
-      "summary_ai": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy CIDRAP",
-      "title_original": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy - CIDRAP",
-      "summary_original": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy CIDRAP",
-      "summary_ai_original": "Early measles vaccine for babies and a study on ‘vaccine burden’ and autism: The State of US Vaccine Policy CIDRAP",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3hPa1lLRHlJVmM0cUNZM0ZFZmdKVnBVbTUySF9EUmp3YlNYbWRqWWxZQ01tdXduYmRIdnNCNVlRaG5vLV85T3p0MkhXRWtVZGNuLXhXUmNxbjV0aXFfMDBVWng0LWhSZ2gzTkp6WVlRUVBpSlNlajVBNy0xVjFicUtDUjQzNTF4QmVZcS1iWjhPUjY3WmVFM0YzalFaT1JQVXFkUnNpdEZRa1UySmJ3Y2M2U3AzWUtqdUljOWRkczZkZw?oc=5",
-      "source": "CIDRAP Vaccines & Immunization",
-      "source_type": "media",
-      "source_tier": "Tier 2",
-      "source_priority": 8,
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "topics": [
-        "policy",
-        "research"
-      ],
-      "policy_tags": [
-        "outbreak_response"
-      ],
-      "vaccines": [
-        "measles"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "CIDRAP / Minnesota"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "CIDRAP / Minnesota"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "CIDRAP Vaccines & Immunization"
       ]
     }
   ]
