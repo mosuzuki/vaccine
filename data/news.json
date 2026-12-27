@@ -1,9 +1,9 @@
 {
   "title": "ワクチン・予防接種ダッシュボード（試行版）",
   "description": "ワクチンの研究開発、予防接種政策、ワクチンコミュニケーションに関する最新情報をモニタリングするダッシュボード。",
-  "generated_at": "2026-12-26T01:04:16.140066+00:00",
-  "item_count": 18,
-  "archive_count": 739,
+  "generated_at": "2026-12-27T00:36:40.981906+00:00",
+  "item_count": 19,
+  "archive_count": 741,
   "days_back": 14,
   "plot_mode_default": "source",
   "feed_status": [
@@ -23,7 +23,7 @@
       "name": "CDC Newsroom",
       "url": "https://tools.cdc.gov/api/v2/resources/media/316422.rss",
       "status": "ok",
-      "seen": 15,
+      "seen": 16,
       "kept": 0
     },
     {
@@ -69,7 +69,7 @@
       "name": "TGA News",
       "url": "https://www.tga.gov.au/news/rss.xml",
       "status": "error",
-      "error": "HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=30)"
+      "error": "403 Client Error: Forbidden for url: https://www.tga.gov.au/news/rss.xml"
     },
     {
       "name": "Africa CDC News",
@@ -110,7 +110,7 @@
       "name": "BMJ",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abmj.com%20(policy%20OR%20trial%20OR%20effectiveness%20OR%20communication)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 3,
+      "seen": 4,
       "kept": 2
     },
     {
@@ -131,14 +131,14 @@
       "name": "Nature Medicine vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fnm%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20immunogenicity%20OR%20uptake%20OR%20policy)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 5,
+      "seen": 4,
       "kept": 0
     },
     {
       "name": "Nature Communications vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Anature.com%2Fncomms%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20immunogenicity%20OR%20surveillance)&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 10,
+      "seen": 8,
       "kept": 0
     },
     {
@@ -201,8 +201,8 @@
       "name": "JAMA Network Open vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%2Fjournals%2Fjamanetworkopen%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
-      "kept": 0
+      "seen": 2,
+      "kept": 1
     },
     {
       "name": "JAMA Internal Medicine vaccines",
@@ -229,49 +229,49 @@
       "name": "medRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Amedrxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 1,
+      "seen": 0,
       "kept": 0
     },
     {
       "name": "bioRxiv vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20site%3Abiorxiv.org&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 4,
-      "kept": 1
+      "seen": 11,
+      "kept": 0
     },
     {
       "name": "CIDRAP Vaccines & Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization%20OR%20vaccination)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20confidence%20OR%20communication)%20site%3Acidrap.umn.edu&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 33,
+      "seen": 36,
       "kept": 2
     },
     {
       "name": "Reuters Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Areuters.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 24,
+      "seen": 18,
       "kept": 1
     },
     {
       "name": "AP Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aapnews.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
+      "seen": 3,
       "kept": 0
     },
     {
       "name": "BBC Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Abbc.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 26,
+      "seen": 22,
       "kept": 3
     },
     {
       "name": "Financial Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Aft.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 8,
+      "seen": 11,
       "kept": 0
     },
     {
@@ -285,7 +285,7 @@
       "name": "Nature News Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anature.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 4,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -299,14 +299,14 @@
       "name": "New York Times Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Anytimes.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 24,
+      "seen": 17,
       "kept": 0
     },
     {
       "name": "Guardian Vaccines / Immunization",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20immunization)%20(policy%20OR%20schedule%20OR%20approval%20OR%20trial%20OR%20communication)%20site%3Atheguardian.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 12,
+      "seen": 11,
       "kept": 1
     },
     {
@@ -327,22 +327,22 @@
       "name": "日経 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Anikkei.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 21,
+      "seen": 18,
       "kept": 0
     },
     {
       "name": "朝日新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Aasahi.com&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 6,
+      "seen": 5,
       "kept": 0
     },
     {
       "name": "読売新聞 ワクチン / 予防接種",
       "url": "https://news.google.com/rss/search?q=(ワクチン%20OR%20予防接種)%20(政策%20OR%20承認%20OR%20接種%20OR%20スケジュール%20OR%20研究%20OR%20広報)%20site%3Ayomiuri.co.jp&hl=ja&gl=JP&ceid=JP%3Aja",
       "status": "ok",
-      "seen": 17,
-      "kept": 0
+      "seen": 10,
+      "kept": 1
     },
     {
       "name": "毎日新聞 ワクチン / 予防接種",
@@ -355,8 +355,8 @@
       "name": "JAMA Network vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Ajamanetwork.com%20(effectiveness%20OR%20safety%20OR%20trial%20OR%20policy%20OR%20uptake)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
-      "kept": 0
+      "seen": 3,
+      "kept": 1
     },
     {
       "name": "JAMA Pediatrics vaccines",
@@ -376,8 +376,8 @@
       "name": "Journal of Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aacademic.oup.com%2Fjid&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 0,
-      "kept": 0
+      "seen": 1,
+      "kept": 1
     },
     {
       "name": "Open Forum Infectious Diseases",
@@ -425,8 +425,8 @@
       "name": "International Journal of Infectious Diseases",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Aijidonline.com&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 2,
-      "kept": 2
+      "seen": 1,
+      "kept": 1
     },
     {
       "name": "Clinical Microbiology and Infection",
@@ -446,7 +446,7 @@
       "name": "Cochrane vaccines",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Acochranelibrary.com&hl=en-US&gl=GB&ceid=GB%3Aen",
       "status": "ok",
-      "seen": 0,
+      "seen": 1,
       "kept": 0
     },
     {
@@ -460,21 +460,225 @@
       "name": "SSRN vaccine preprints",
       "url": "https://news.google.com/rss/search?q=(vaccine%20OR%20vaccination%20OR%20immunization)%20site%3Apapers.ssrn.com%20(effectiveness%20OR%20safety%20OR%20policy%20OR%20trial)&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "seen": 5,
+      "seen": 6,
       "kept": 2
     }
   ],
   "weekly_ai_summary": {
-    "generated_at": "2026-12-26T01:04:16.140066+00:00",
+    "generated_at": "2026-12-27T00:36:40.981906+00:00",
     "period_days": 7,
     "policy_count": 2,
-    "academic_count": 3,
+    "academic_count": 4,
     "status": "ok",
     "model": "gpt-4o-mini",
-    "policy_summary": "アメリカでは麻疹の再撲滅を目指す計画が進行中で、新たな外科医長が就任し、ワクチンによる健康被害に関する提案が議論されています。また、アフリカCDCとWHOは、コンゴ民主共和国政府のエボラ対策強化を支援しています。",
-    "academic_summary": "ニルセビマブ、母体用RSVワクチン、高齢者用RSVワクチンの実際の有効性と安全性に関する研究が発表されました。さらに、単回投与のmRNAワクチンが肺ペストに対する保護効果を示す前臨床研究や、デングワクチンの実際の有効性に関する系統的レビューも行われています。"
+    "policy_summary": "アメリカでは麻疹の排除を再度目指す計画が発表され、新たな外科医長が就任しました。また、エボラウイルスに対するDRC政府の対応強化を支援するため、アフリカCDCとWHOが共同ミッションを実施しています。",
+    "academic_summary": "高リスクの子供における百日咳の負担と無細胞百日咳ワクチンの有効性に関する研究が発表されました。さらに、HIVを持つ高齢者に対する二価RSVワクチンの安全性と免疫原性、及び若年女性におけるHPVワクチンの2回と3回接種の免疫原性を比較した臨床試験の結果も報告されています。"
   },
   "items": [
+    {
+      "id": "d25a12caf70e1e5d",
+      "title": "Pertussis burden and acellular pertussis vaccine effectiveness in high risk children - SSRN eLibrary",
+      "summary": "Pertussis burden and acellular pertussis vaccine effectiveness in high risk children SSRN eLibrary",
+      "summary_ai": "Pertussis burden and acellular pertussis vaccine effectiveness in high risk children SSRN eLibrary",
+      "title_original": "Pertussis burden and acellular pertussis vaccine effectiveness in high risk children - SSRN eLibrary",
+      "summary_original": "Pertussis burden and acellular pertussis vaccine effectiveness in high risk children SSRN eLibrary",
+      "summary_ai_original": "Pertussis burden and acellular pertussis vaccine effectiveness in high risk children SSRN eLibrary",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYT1hmZENEY0ZFdGxQdjlqeUdocmx6NU44aWZVOVRZdnZkX01zQ1VlRG4xVWg2RXg5TEJHcVlzN25mTkZheU9lRWc1M01RckxyQll2S01XVkltY3gtcXRHdTRfQWxjdk1yRmZWdXluN2E0RHcwX0ZR?oc=5",
+      "source": "SSRN vaccine preprints",
+      "source_type": "preprint",
+      "source_tier": "Tier 3",
+      "source_priority": 6,
+      "published_at": "2026-12-26T04:30:49+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "pertussis"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "SSRN"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "SSRN"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "SSRN vaccine preprints"
+      ]
+    },
+    {
+      "id": "8b5efdba4d74a1e0",
+      "title": "Safety and Immunogenicity of Bivalent Respiratory Syncytial Virus Vaccine (RSVpreF) in Older Adults With HIV - Oxford Academic",
+      "summary": "Safety and Immunogenicity of Bivalent Respiratory Syncytial Virus Vaccine (RSVpreF) in Older Adults With HIV Oxford Academic",
+      "summary_ai": "Safety and Immunogenicity of Bivalent Respiratory Syncytial Virus Vaccine (RSVpreF) in Older Adults With HIV Oxford Academic",
+      "title_original": "Safety and Immunogenicity of Bivalent Respiratory Syncytial Virus Vaccine (RSVpreF) in Older Adults With HIV - Oxford Academic",
+      "summary_original": "Safety and Immunogenicity of Bivalent Respiratory Syncytial Virus Vaccine (RSVpreF) in Older Adults With HIV Oxford Academic",
+      "summary_ai_original": "Safety and Immunogenicity of Bivalent Respiratory Syncytial Virus Vaccine (RSVpreF) in Older Adults With HIV Oxford Academic",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONUQyeUMtNWR3c3ByV0R4TGZVVFlLaFNZdkJIbENaVndIRWtnbDRwaFEtN2pOUXp3Vkp0ZkVrUHFna0tObjZuZkNSY3RzZUZvSjZLRk9qY2JwM2Nsay1PWWxORkhJTklCaGZzOERWSHFuYUhJMDh1bjdFRERZakVJbER3UWZadw?oc=5",
+      "source": "Journal of Infectious Diseases",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 8,
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [
+        "safety"
+      ],
+      "vaccines": [
+        "rsv"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "Journal of Infectious Diseases"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "Journal of Infectious Diseases"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Journal of Infectious Diseases"
+      ]
+    },
+    {
+      "id": "88ca4b7aed7dbbbd",
+      "title": "Immunogenicity of 2 vs 3 Human Papillomavirus Vaccine Doses Among Young Females A Randomized Clinical Trial",
+      "summary": "Immunogenicity of 2 vs 3 Human Papillomavirus Vaccine Doses Among Young Females A Randomized Clinical Trial",
+      "summary_ai": "Immunogenicity of 2 vs 3 Human Papillomavirus Vaccine Doses Among Young Females A Randomized Clinical Trial",
+      "title_original": "Immunogenicity of 2 vs 3 Human Papillomavirus Vaccine Doses Among Young Females A Randomized Clinical Trial",
+      "summary_original": "Immunogenicity of 2 vs 3 Human Papillomavirus Vaccine Doses Among Young Females A Randomized Clinical Trial",
+      "summary_ai_original": "Immunogenicity of 2 vs 3 Human Papillomavirus Vaccine Doses Among Young Females A Randomized Clinical Trial",
+      "article_text_original": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrQ2JoTklPWnNKSFhVbmxJWVVsS3ZLUDVYYzdrSFJFMkxwRjV4OUFqbkpvRHU1VUVTUndLemtnd1B5SmlVUnNlYnhQTVpCcGNfazFISzRmd2sxS29ET2p6Z1BDUGFGRktOdnJuLXRtbnJKRW43eEtr?oc=5",
+      "source": "JAMA Network Open vaccines",
+      "source_type": "academic",
+      "source_tier": "Tier 3",
+      "source_priority": 9,
+      "published_at": "2026-12-23T20:42:58+00:00",
+      "topics": [
+        "research"
+      ],
+      "policy_tags": [],
+      "vaccines": [
+        "hpv"
+      ],
+      "variants": [],
+      "target_country": "不明",
+      "source_location": {
+        "key": "united states",
+        "name_ja": "米国",
+        "lat": 38.9072,
+        "lng": -77.0369,
+        "region": "North America",
+        "label": "JAMA Network Open"
+      },
+      "plot": {
+        "source": {
+          "key": "united states",
+          "name_ja": "米国",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "region": "North America",
+          "label": "JAMA Network Open"
+        },
+        "target": {
+          "key": "unknown",
+          "name_ja": "不明",
+          "lat": 20.0,
+          "lng": 0.0,
+          "region": "Unknown",
+          "label": "不明"
+        }
+      },
+      "location": {
+        "key": "unknown",
+        "name_ja": "不明",
+        "lat": 20.0,
+        "lng": 0.0,
+        "region": "Unknown",
+        "label": "不明"
+      },
+      "region": "Unknown",
+      "country": "不明",
+      "lat": 20.0,
+      "lng": 0.0,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "JAMA Network Open vaccines",
+        "JAMA Network vaccines"
+      ]
+    },
     {
       "id": "fef58ffb7bfef367",
       "title": "A US plan to again eliminate measles, a new surgeon general, and vaccine injury proposals: The State of US Vaccine Policy - CIDRAP",
@@ -817,75 +1021,6 @@
       ]
     },
     {
-      "id": "5929b9ca02d0cf2c",
-      "title": "Real-world Evidence on dengue vaccine effectiveness: a systematic review of post-licensure evidence and methodological gaps",
-      "summary": "Real-world Evidence on dengue vaccine effectiveness: a systematic review of post-licensure evidence and methodological gaps",
-      "summary_ai": "Real-world Evidence on dengue vaccine effectiveness: a systematic review of post-licensure evidence and methodological gaps",
-      "title_original": "Real-world Evidence on dengue vaccine effectiveness: a systematic review of post-licensure evidence and methodological gaps",
-      "summary_original": "Real-world Evidence on dengue vaccine effectiveness: a systematic review of post-licensure evidence and methodological gaps",
-      "summary_ai_original": "Real-world Evidence on dengue vaccine effectiveness: a systematic review of post-licensure evidence and methodological gaps",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQ29wTTVyVzE3bmtLandxZmd4TnNMaTl1eTJ3cGVGb05yRXFNdFpidjBKT3NFUE9qUmdBM3BMaUZYc1RYV2RHMENVQ2lKMXFZRzVRZmFSbUxBUWQ0TXN0Q2pUN2NiNU9hVUNMQkZ5eUFlN3M?oc=5",
-      "source": "International Journal of Infectious Diseases",
-      "source_type": "academic",
-      "source_tier": "Tier 3",
-      "source_priority": 7,
-      "published_at": "2026-12-19T01:33:47+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [
-        "approval"
-      ],
-      "vaccines": [
-        "dengue"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "netherlands",
-        "name_ja": "オランダ",
-        "lat": 52.3676,
-        "lng": 4.9041,
-        "region": "Europe",
-        "label": "IJID"
-      },
-      "plot": {
-        "source": {
-          "key": "netherlands",
-          "name_ja": "オランダ",
-          "lat": 52.3676,
-          "lng": 4.9041,
-          "region": "Europe",
-          "label": "IJID"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "International Journal of Infectious Diseases"
-      ]
-    },
-    {
       "id": "9c560166a39756d7",
       "title": "ノーミクロン優勢時の重篤な covid-19 に対する異種 3 回目の接種スケジュールの有効性の比較 -",
       "summary": "ノーザでのオミクロン優勢時の重篤な covid-19 に対する異種 3 回目の接種スケジュールの有効性の比較",
@@ -1021,20 +1156,20 @@
       ]
     },
     {
-      "id": "eb44504573d93bee",
-      "title": "Gateshead woman hails 'miracle' cancer vaccine trial - BBC",
-      "summary": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
-      "summary_ai": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
-      "title_original": "Gateshead woman hails 'miracle' cancer vaccine trial - BBC",
-      "summary_original": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
-      "summary_ai_original": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
+      "id": "21818141e807d871",
+      "title": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial - BBC",
+      "summary": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
+      "summary_ai": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
+      "title_original": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial - BBC",
+      "summary_original": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
+      "summary_ai_original": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tQjMtakpEajV3dE5fc1NFbHFscGhKMzFFX3g5XzNLTDhsdGlyVVZzbmRuRmY5ajZ1YkpwX1FoRkxLbkJrTTIyOUgwMGplSk1WVE56RTBELWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95MDFpUEx4M3lodHVRaHRpZ1hNWXROVC14ZmQ2MVgyUGl0d3N5ejVzeVlQSWRnMDVxSGJjMHIweEYtMnlxaEVsZi1Ib3JJZ3hDbDdkZy1hbkRDVWc?oc=5",
       "source": "BBC Vaccines / Immunization",
       "source_type": "media",
       "source_tier": "Tier 2",
       "source_priority": 7,
-      "published_at": "2026-12-18T06:13:04+00:00",
+      "published_at": "2026-12-18T08:00:00+00:00",
       "topics": [
         "research"
       ],
@@ -1086,20 +1221,20 @@
       ]
     },
     {
-      "id": "21818141e807d871",
-      "title": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial - BBC",
-      "summary": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
-      "summary_ai": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
-      "title_original": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial - BBC",
-      "summary_original": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
-      "summary_ai_original": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial BBC",
+      "id": "eb44504573d93bee",
+      "title": "Gateshead woman hails 'miracle' cancer vaccine trial - BBC",
+      "summary": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
+      "summary_ai": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
+      "title_original": "Gateshead woman hails 'miracle' cancer vaccine trial - BBC",
+      "summary_original": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
+      "summary_ai_original": "Gateshead woman hails 'miracle' cancer vaccine trial BBC",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95MDFpUEx4M3lodHVRaHRpZ1hNWXROVC14ZmQ2MVgyUGl0d3N5ejVzeVlQSWRnMDVxSGJjMHIweEYtMnlxaEVsZi1Ib3JJZ3hDbDdkZy1hbkRDVWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tQjMtakpEajV3dE5fc1NFbHFscGhKMzFFX3g5XzNLTDhsdGlyVVZzbmRuRmY5ajZ1YkpwX1FoRkxLbkJrTTIyOUgwMGplSk1WVE56RTBELWc?oc=5",
       "source": "BBC Vaccines / Immunization",
       "source_type": "media",
       "source_tier": "Tier 2",
       "source_priority": 7,
-      "published_at": "2026-12-18T06:01:47+00:00",
+      "published_at": "2026-12-18T08:00:00+00:00",
       "topics": [
         "research"
       ],
@@ -1164,7 +1299,7 @@
       "source_type": "media",
       "source_tier": "Tier 2",
       "source_priority": 8,
-      "published_at": "2026-12-17T21:46:00+00:00",
+      "published_at": "2026-12-17T08:00:00+00:00",
       "topics": [
         "policy"
       ],
@@ -1218,73 +1353,6 @@
       ]
     },
     {
-      "id": "6473195fc7553578",
-      "title": "1 Influenza Vaccine Effectiveness Against Influenza-Associated Co-infections 2 Among children: A Retrospective and Theoretical M - SSRN eLibrary",
-      "summary": "1 Influenza Vaccine Effectiveness Against Influenza-Associated Co-infections 2 Among children: A Retrospective and Theoretical M SSRN eLibrary",
-      "summary_ai": "1 Influenza Vaccine Effectiveness Against Influenza-Associated Co-infections 2 Among children: A Retrospective and Theoretical M SSRN eLibrary",
-      "title_original": "1 Influenza Vaccine Effectiveness Against Influenza-Associated Co-infections 2 Among children: A Retrospective and Theoretical M - SSRN eLibrary",
-      "summary_original": "1 Influenza Vaccine Effectiveness Against Influenza-Associated Co-infections 2 Among children: A Retrospective and Theoretical M SSRN eLibrary",
-      "summary_ai_original": "1 Influenza Vaccine Effectiveness Against Influenza-Associated Co-infections 2 Among children: A Retrospective and Theoretical M SSRN eLibrary",
-      "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFM2QzdGViZE01d1RwTmVBczZqa01kTVlYdS11dXFMX2ZpS3M4T2ZXaFhMR1VlOWZJazVheDV0czBDZGZqcXJIZjE2Zi1HbFctR2xJaTdiaXJGRmlRUDBIdWtoSVNjb3lmajdodTB5OFIwQlJ5LTl3?oc=5",
-      "source": "SSRN vaccine preprints",
-      "source_type": "preprint",
-      "source_tier": "Tier 3",
-      "source_priority": 6,
-      "published_at": "2026-12-17T19:51:51+00:00",
-      "topics": [
-        "research"
-      ],
-      "policy_tags": [],
-      "vaccines": [
-        "influenza"
-      ],
-      "variants": [],
-      "target_country": "不明",
-      "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "SSRN"
-      },
-      "plot": {
-        "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "SSRN"
-        },
-        "target": {
-          "key": "unknown",
-          "name_ja": "不明",
-          "lat": 20.0,
-          "lng": 0.0,
-          "region": "Unknown",
-          "label": "不明"
-        }
-      },
-      "location": {
-        "key": "unknown",
-        "name_ja": "不明",
-        "lat": 20.0,
-        "lng": 0.0,
-        "region": "Unknown",
-        "label": "不明"
-      },
-      "region": "Unknown",
-      "country": "不明",
-      "lat": 20.0,
-      "lng": 0.0,
-      "duplicate_count": 1,
-      "duplicate_sources": [
-        "SSRN vaccine preprints"
-      ]
-    },
-    {
       "id": "7dc15c090578b1a1",
       "title": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise - Reuters",
       "summary": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise Reuters",
@@ -1298,7 +1366,7 @@
       "source_type": "media",
       "source_tier": "Tier 2",
       "source_priority": 7,
-      "published_at": "2026-12-17T17:32:04+00:00",
+      "published_at": "2026-12-17T08:00:00+00:00",
       "topics": [
         "research"
       ],
@@ -1484,43 +1552,45 @@
       ]
     },
     {
-      "id": "c0513d9f520731a2",
-      "title": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models - bioRxiv",
-      "summary": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "summary_ai": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "title_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models - bioRxiv",
-      "summary_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
-      "summary_ai_original": "A scalable cell line-derived MVA vaccine induces robust immunogenicity and confers protection against monkeypox virus in preclinical models bioRxiv",
+      "id": "e0d25f8ca68c1194",
+      "title": "肺炎による死亡者の９７．８％が高齢者 ＲＳウイルス、肺炎球菌…４月以降の予防接種スケジュールは？ - 読売新聞",
+      "summary": "肺炎による死亡者の９７．８％が高齢者 ＲＳウイルス、肺炎球菌…４月以降の予防接種スケジュールは？ 読売新聞",
+      "summary_ai": "肺炎による死亡者の９７．８％が高齢者 ＲＳウイルス、肺炎球菌…４月以降の予防接種スケジュールは？",
+      "title_original": "肺炎による死亡者の９７．８％が高齢者 ＲＳウイルス、肺炎球菌…４月以降のワクチン接種スケジュールは？ - 読売新聞",
+      "summary_original": "肺炎による死亡者の９７．８％が高齢者 ＲＳウイルス、肺炎球菌…４月以降のワクチン接種スケジュールは？ 読売新聞",
+      "summary_ai_original": "肺炎による死亡者の９７．８％が高齢者 ＲＳウイルス、肺炎球菌…４月以降のワクチン接種スケジュールは？",
       "article_text_original": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zVUdPdUUtMTJNVGhWV0IxMHdncmM0M21OdV93S1E1bnVjRlNMT2cwbjdhX3F6ajE4TGJBWE03ZnhlRW84R1BUUGVjd3F2MG4yQ094akJMdy05U0ctbHhUQTVXeDVBZWJVVnlKbg?oc=5",
-      "source": "bioRxiv vaccines",
-      "source_type": "preprint",
-      "source_tier": "Tier 3",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZnpJUnNyVE9wNDZsVjhUM2wyNlJxWnRSOGFGNW1NeU10V1ZYSXRkMGtIeDNZQ2xuT2x0b2NRV0Z0VlhoZnZKS25JejdTMTgtVDB0ckJfYlBsREU5NEJPc3NJM1JkUExMRlBGQVNBS0pmbGdnWUx3LXByRE9BQlAwUU9pZHdnUzQ0ci1JNUpxTQ?oc=5",
+      "source": "読売新聞 ワクチン / 予防接種",
+      "source_type": "media",
+      "source_tier": "Tier 2",
       "source_priority": 7,
       "published_at": "2026-12-16T08:00:00+00:00",
       "topics": [
-        "research"
+        "policy"
       ],
-      "policy_tags": [],
+      "policy_tags": [
+        "schedule"
+      ],
       "vaccines": [],
       "variants": [],
       "target_country": "不明",
       "source_location": {
-        "key": "united states",
-        "name_ja": "米国",
-        "lat": 38.9072,
-        "lng": -77.0369,
-        "region": "North America",
-        "label": "bioRxiv"
+        "key": "japan",
+        "name_ja": "日本",
+        "lat": 35.6762,
+        "lng": 139.6503,
+        "region": "Asia",
+        "label": "読売新聞"
       },
       "plot": {
         "source": {
-          "key": "united states",
-          "name_ja": "米国",
-          "lat": 38.9072,
-          "lng": -77.0369,
-          "region": "North America",
-          "label": "bioRxiv"
+          "key": "japan",
+          "name_ja": "日本",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "region": "Asia",
+          "label": "読売新聞"
         },
         "target": {
           "key": "unknown",
@@ -1545,7 +1615,7 @@
       "lng": 0.0,
       "duplicate_count": 1,
       "duplicate_sources": [
-        "bioRxiv vaccines"
+        "読売新聞 ワクチン / 予防接種"
       ]
     },
     {
